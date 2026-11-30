@@ -1,0 +1,113 @@
+Good morning, and welcome to the Bank Credit Briefing for Monday the thirtieth of November. Banks in Europe, the U S and Asia, read through a credit lens, with three days of news to catch up on.
+
+Here are the headlines. S and P has moved France to a negative outlook, so all three big agencies now point the same way on the sovereign and, by extension, on the French banks. In the U S, regulators closed United Fidelity Bank on Friday, the largest American bank failure since twenty twenty-four, and an expensive one for the deposit insurance fund. UniCredit has cleared its last regulatory hurdle for Commerzbank, with settlement due a week today. And the Italian competition authority's deadline on Intesa and Monte dei Paschi falls today.
+
+Later in the show: Canadian bank results this week, the I P O watch, our F T review, the cross-asset wrap, a couple of market anecdotes, and a central bank rescue from this day in two thousand and eleven.
+
+Let us start in Paris.
+
+On Friday evening, S and P affirmed France at single A plus, but cut the outlook from stable to negative. The agency now sees the deficit at about five and a half percent of G D P this year and five point three percent next year, against a government target of five. It points to weak growth, a rising interest bill, and a polarised parliament that may struggle to deliver reforms, including after the twenty twenty-seven presidential election. Fitch and Moody's were already on negative outlook, so the full set of agencies now leans towards a downgrade. The economy minister, Roland Lescure, called it a warning.
+
+For credit, there are three things to say. First, this was the better of the two outcomes. A downgrade was possible, and the market got a reprieve, which is why the O A T to Bund spread, at about one hundred and fifty basis points last week, is well below its October peak near one hundred and eighty. Second, French bank senior and senior non-preferred spreads trade with a sovereign beta. B N P Paribas, Crédit Agricole, Société Générale and B P C E sit close to the sovereign ceiling for some agency methods, and a negative sovereign outlook makes a future one-notch move on the banks more likely, even if their standalone profiles do not change. Third, the French banks hold large stocks of government bonds, so the issue is less about capital and more about funding cost. If you own French bank paper, the next test is the budget in mid-December, not the rating.
+
+Now to the United States, and a bank failure.
+
+On Friday, the Office of the Comptroller of the Currency closed United Fidelity Bank, a federal savings bank based in Evansville, Indiana, and named the F D I C as receiver. The bank had about five point nine billion dollars of assets and five point four billion of deposits at the end of September. First Citizens has taken on substantially all the deposits and assets, and the twenty-two branches reopen as First Citizens today. The F D I C puts the cost to the deposit insurance fund at about one point eight three billion dollars. That is the seventh U S bank failure this year and the largest since twenty twenty-four.
+
+The number that matters is the loss rate. One point eight billion dollars on six billion of assets is a loss of roughly thirty percent. That is very high for a bank of this size, and it tells you the asset side had real problems, not just a liquidity run. One more detail: the deposits transferred to First Citizens excluded some brokered deposits, and the F D I C did not say how many. Brokered money is often the marginal funding source for weaker lenders, and holders of it are learning that it is not treated like a retail account.
+
+For the big U S banks, the direct read-across is limited. The indirect one is a likely special assessment debate at the F D I C to rebuild the fund, which lands mostly on the large banks. And for regional bank credit, it is a reminder that idiosyncratic failures have not stopped, even with higher margins. First Citizens, once again, is the consolidator of choice for failed banks.
+
+Now to Germany and Italy, and the two big European deals.
+
+UniCredit's exchange offer for Commerzbank is now unconditional. The Polish regulator, the K N F, gave its approval on Thursday, which was the last open condition. About seventeen point six percent of Commerzbank shares were tendered at zero point four eight five new UniCredit shares each. Combined with what it already held, UniCredit will end up just under half of Commerzbank, with reports putting it at about forty-six percent of the capital and nearly forty-eight percent of the votes. Settlement is expected on Monday the seventh of December. UniCredit also wants an extraordinary general meeting to replace most of Commerzbank's shareholder representatives on the supervisory board.
+
+The deal with Berlin, struck about ten days ago, removed the political overhang. Germany dropped its demand to name two board members, and UniCredit agreed to appoint German nationals to its own board. What is still open is the future of the German state's own stake, and employee concerns about job cuts.
+
+For credit, the question is now about structure. With just under fifty percent, UniCredit controls Commerzbank in practice, but minority shareholders remain. That means Commerzbank's senior and senior non-preferred bonds keep their own issuer, their own resolution entity and, for now, their own ratings. The upside case for Commerzbank bondholders is support from a larger, more profitable parent. The risk case is that a stronger parent wants to optimise capital and M R E L across the group, and that the German bank becomes a less frequent issuer. Expect the agencies to reassess Commerzbank's ratings with group support in mind once settlement is done.
+
+In Italy, today is the date most reports gave for the competition authority's ruling on Intesa Sanpaolo's offer for Monte dei Paschi. As of this morning we have not seen the decision. Earlier press reports suggested the authority would clear the deal with more remedies, asking Intesa to sell a few dozen branches on top of the six hundred and thirty-five Monte dei Paschi branches already promised to Unipol, and to deal with the stake that comes with Monte dei Paschi's holding in Generali. The acceptance period opened last week and runs to the twenty-second of January. A conditional clearance lets Intesa waive its condition for an unconditional yes, so the offer would keep moving.
+
+Meanwhile, Crédit Agricole's proposal to fold its Italian unit into Banco B P M, lifting its stake from about thirty percent to about forty-five, is still on the table, and the Banco B P M board is holding out for more. European bank stocks liked the backdrop on Friday: the sector rose about two percent, with UniCredit up more than four percent and Santander up more than four percent.
+
+Reporting today. There are no results from our watchlist banks this morning, and none after Friday's close. The results calendar picks up later in the week with the Canadians, which we will come to in a moment.
+
+Now to regulators and supervisors.
+
+The main supervisory item is from the Bank of England, and it is not about capital. Alongside last week's Financial Stability Report, the Bank told financial firms, for the first time, to prioritise moving to cryptography that can resist quantum computers and advanced A I. Reports describe a timetable of high-priority systems by the end of twenty thirty-one and everything else by twenty thirty-five. The Bank and the F C A also published joint cyber guidance on Thursday, and a survey found that eighty-eight percent of firms expect frontier A I to change their risk profile materially within two years. Governor Andrew Bailey also said A I labs were right to be cautious about releasing their most capable models. For credit, this is an operational risk story, and a cost story: multi-year technology spending that will sit in the cost line of every U K bank.
+
+Now to the European round-up.
+
+Beyond France, Commerzbank and Intesa, the European week starts with rates as the main theme. Markets price a quarter-point hike from the E C B on the seventeenth of December at more than ninety percent, which would take the deposit rate to two point seven five percent. For euro area banks, that means another leg of margin support, but also a test for borrowers in commercial property and for leveraged corporates. The Italian spread is calm, at about one hundred and five basis points over Bunds on Friday, which helps the Italian banks' sovereign-linked funding costs as both Intesa and UniCredit digest large deals.
+
+Across the Atlantic, the U S round-up.
+
+Apart from United Fidelity, it was a quiet holiday week for the big U S banks. The bigger story is the macro one. The ten-year Treasury yield rose about eight basis points on Friday to around four point nine three percent, and markets now price a Fed hike on the ninth of December as close to certain. For the large U S banks, higher front-end rates support net interest income, while the long end keeps pressure on unrealised losses in securities portfolios. This week brings the first data that could move that view: manufacturing surveys and job openings on Tuesday, private payrolls on Wednesday, and the jobs report at the end of the week.
+
+Now to Canada, which is the results story of the week. Bank of Montreal and Scotiabank report on Wednesday, with T D and C I B C on Thursday, and Royal Bank expected the same day, though not yet confirmed. National Bank is expected on Friday. These are fourth-quarter numbers, since the Canadian year ends in October. Watch credit provisions, especially for Canadian consumers and mortgage renewals at higher rates, and watch T D's progress on its U S anti-money-laundering remediation. Canadian banks are frequent issuers of senior and covered bonds in euros and dollars, so these numbers matter for the primary market in December.
+
+Now to Asia.
+
+There was no major bank-specific news from Asia in the window. The overnight session was a relief rally. The Nikkei rose between one and one and a half percent, but still finished November down about six percent. Korea's Kospi was the standout, up close to three percent, led again by chip stocks. The yen weakened to around one hundred and fifty-nine and a half to the dollar.
+
+The point that matters for Asian banks is the yen. Japan's megabanks, M U F G, S M B C and Mizuho, benefit from higher domestic rates, and their profits have been at records. But a yen close to one hundred and sixty keeps the risk of intervention alive, and it raises the dollar cost of their large overseas loan books, much of which is funded in dollars. The Bank of Japan meets on the eighteenth of December. For Korean banks, the volatility in equities matters less than the rate hike the Bank of Korea delivered last week, which should support margins.
+
+Time for the I P O watch, U S and Asia.
+
+The main story remains Anthropic, the A I company, which listed on Nasdaq on the nineteenth of November at eighty-three dollars a share, in the largest I P O on record. Its first week was a lesson in volatility. It closed its first day at ninety-seven dollars and seventeen cents, then fell below the issue price on the twenty-fourth and twenty-fifth. On Friday, in the shortened session, it jumped about eleven percent to close at ninety-one dollars and eighty-eight cents, about eleven percent above the offer price. For the underwriting banks, that matters: a deal that trades above issue is a deal that earns its fees cleanly and supports the next large technology listing.
+
+Otherwise, the U S calendar was empty over Thanksgiving. Six small companies filed for listings in the week, led by C S T S Enterprises, a Hong Kong-based travel agency for sporting events, which wants to raise about forty-six million dollars.
+
+In Hong Kong, the market remains active but price-sensitive. Earlier this month, all six listings launched in one week priced near the bottom of their ranges, and several fell on debut. The one name on our calendar is Yuen Kee Food, which is raising about forty-four million dollars. Its book closes on Wednesday the second of December, and the shares start trading on Monday the seventh. It is a small deal, but a useful test of appetite for consumer names outside the chip sector.
+
+For the banks, the read-across is simple. Hong Kong has been one of the best fee pools of the year for the Asian and global investment banks, with fundraising on track for its highest total in five years. A run of deals priced at the bottom of their ranges is a sign that pricing power is moving back to investors.
+
+Now, looking ahead.
+
+Today, the deadline for the Italian antitrust ruling on Intesa and Monte dei Paschi. Tuesday, U S manufacturing surveys and job openings. Wednesday, Bank of Montreal and Scotiabank results, and the close of the Yuen Kee book. Thursday, T D, C I B C and, probably, Royal Bank. Friday, National Bank of Canada and the U S jobs report. Monday the seventh, settlement of UniCredit's Commerzbank offer and the Yuen Kee debut. The Fed decides on the ninth, the E C B on the seventeenth, and the Bank of Japan on the eighteenth. The French budget deadline falls in mid-December, and the Intesa offer closes on the twenty-second of January.
+
+Now for our F T review. A word on method first. Our research tools could not reach the Financial Times directly this morning, either its site or its search pages. So what follows is built from F T stories that other outlets have relayed and credited, and we have kept it to what was publicly visible. Check the app for the full pieces.
+
+First, the Bank of England and encryption. The F T reported over the weekend on Andrew Bailey's view that A I developers are right to hold back their most powerful models, and on the Bank's instruction to financial firms to make cryptography upgrades a priority. We covered the substance earlier. The F T angle is that the Bank treats this as a financial stability issue, not just an I T one, which is new.
+
+Second, banks and private credit. Last week the paper reported that banks are winning back some corporate lending from the private credit funds. Bank of America data cited in the piece showed almost thirty billion dollars of private loans refinanced into the syndicated loan market so far this year. For bank credit, that is good for fees and balance sheet use, but it also means banks are taking back risk at a point in the cycle when rates are rising again.
+
+Third, the ratings of private credit. The F T interviewed the founder of Egan-Jones, a small agency that has rated a large number of private credit deals. The scrutiny of small agencies that rate private loans is growing, and it matters to banks because those ratings drive the capital treatment of many fund-finance and back-leverage facilities that banks provide to the funds.
+
+Fourth, a giant deal. The F T reported that directors from Tesla and SpaceX are discussing an all-stock combination that would value the group at around three and a half trillion dollars. People close to the talks said no agreement was near, though a deal by year-end was possible. For banks, an all-stock deal means advisory fees, not financing. But it shows how much of the A I and space build-out is now being funded with equity at very high valuations, rather than with debt.
+
+Fifth, private equity and A I. The F T reported that private equity investments in U S law firms are being delayed, as investors try to work out what A I will do to the hourly billing model. It is a small story, but the same question is now hitting the valuation of many professional-services and software businesses that sit in leveraged loan and private credit portfolios. If A I compresses those revenues, it is the lenders who will notice first.
+
+And a one-line reminder: the F T was also the source, earlier this month, for the terms of Crédit Agricole's proposal to Banco B P M, which we covered in the European section.
+
+Now the cross-asset wrap. Levels are from Friday's close unless stated.
+
+Rates. The ten-year Treasury yield rose about eight basis points on Friday to around four point nine three percent, and the two-year to about four point six nine. The rally in equities pulled money out of safe havens. The Bund ten-year was around three point two seven percent. So what for banks: higher yields support margins but keep the unrealised loss problem alive, especially for U S banks with large fixed-rate securities books.
+
+Spreads. The Italian ten-year spread over Bunds closed at about one hundred and five basis points. The French spread was about one hundred and fifty on Thursday, and we could not verify a Friday close. After S and P chose an outlook change rather than a downgrade, expect French spreads to open steady to slightly tighter. We could not verify closing levels for the iTraxx indices, so direction only: Friday's equity rally points to tighter credit indices.
+
+F X. The euro was around one dollar nine, close to its weakest in about nineteen months. Dollar-yen was around one hundred and fifty-nine and a half this morning in Asia. So what: a strong dollar raises the funding cost of dollar books at European and Japanese banks.
+
+Commodities. Brent crude is around ninety to ninety-two dollars a barrel. Gold has been weak, around three thousand six hundred and fifty dollars an ounce at the weekend, well below its January peak. Bitcoin is just under sixty thousand dollars.
+
+Equities. The S and P five hundred closed around seven thousand two hundred and ninety-seven on Friday, up about five and a half percent on the week, after the Nasdaq had dropped into a bear market the week before. The Stoxx six hundred rose about one percent on Friday to about six hundred and forty-four, with banks up about two percent. In Asia overnight, the Nikkei and the Kospi both rose.
+
+Central banks. Markets price a Fed hike on the ninth of December as close to certain, and an E C B hike on the seventeenth at more than ninety percent.
+
+Here is the view, and it is only a view. This week, three things came together. A sovereign came close to a downgrade, a regional bank failed with heavy losses, and markets rallied hard on the hope that the A I sell-off is over. The common thread is the cost of money. With both the Fed and the E C B about to raise rates, the cheapest risks in bank credit are those that depend on easy refinancing: weak sovereigns, small banks funded with brokered deposits, and borrowers whose business model A I may disrupt. The large European banks, with high capital and rising margins, still look like the safest seats in the room. The pricing of the weaker names does not yet reflect what Friday's failure in Indiana showed.
+
+Time for some market anecdotes.
+
+First, Anthropic again. In eight trading days, the largest I P O ever went from an opening jump, to two sessions below the issue price, to an eleven percent jump on Friday that left it comfortably above the offer. Few stocks have taught as many lessons about stabilisation, greenshoes and holiday liquidity in their first week.
+
+Second, a Hong Kong curiosity. Earlier this month, HOSIN Electronics, a maker of controller chips, raised about one hundred and thirty-seven million dollars in its Hong Kong listing with a free float of just one point seven seven percent. In other words, almost all of the company stayed in the hands of existing holders, and a tiny sliver traded. A thin float like that can make prices move a lot and say little about value.
+
+Third, the week that was on Wall Street. The Nasdaq fell into a bear market one week, and then the S and P five hundred rose about five and a half percent the next, in a week shortened by Thanksgiving. For bank trading desks, that kind of whipsaw is good business. For risk managers, it is a reminder that volatility comes in both directions.
+
+And now, this day in market history.
+
+On the thirtieth of November, two thousand and eleven, six central banks acted together to calm the money markets. The Federal Reserve, the European Central Bank, the Bank of England, the Bank of Japan, the Swiss National Bank and the Bank of Canada cut the price of their dollar swap lines by half, from one hundred basis points over the overnight index swap rate to fifty, and extended them to February twenty thirteen. The aim was to ease the dollar funding squeeze on European banks in the middle of the euro area debt crisis. The Dow rose about four hundred and ninety points, or more than four percent, to just over twelve thousand, its best day in about thirty-two months. Even then, many said the move did nothing to fix the underlying sovereign debt problem.
+
+The link to today is direct. The dollar is strong, the Fed is about to raise rates, and the euro and the yen are near multi-month lows. Non-U S banks again carry very large dollar balance sheets, much of them funded in the wholesale markets. The swap lines still exist, and they are the reason a dollar squeeze would now be met quickly. But two thousand and eleven also showed that a liquidity backstop buys time. It does not fix a sovereign's finances, which is worth remembering on the morning after S and P's warning to France.
+
+That is all for today's Bank Credit Briefing. Please check your terminal for late news, especially the Italian antitrust ruling on Intesa, which could land at any moment today. Have a good week, and we will be back tomorrow morning.
