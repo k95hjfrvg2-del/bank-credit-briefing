@@ -1,0 +1,117 @@
+Good morning, and welcome to the Bank Credit Briefing for Tuesday the first of December. Banks in Europe, the U S and Asia, read through a credit lens, plus the markets around them.
+
+Here are the headlines. Spain has voted, and the right has a majority. The People's Party and Vox together hold one hundred and eighty-four seats, and the Spanish bank levy is suddenly in play. In Italy, the press reports this morning that the competition authority has cleared Intesa Sanpaolo's offer for Monte dei Paschi, with conditions. In Japan, Governor Ueda has all but pencilled in a December hike, and that matters for the megabanks. And in the U S, the post-mortem on United Fidelity Bank shows how fast an apartment loan book can turn.
+
+Later in the show: the U K capital story, the I P O watch, our F T review, the cross-asset wrap, a pizza paid for by a robot, and a crash from this day in two thousand and eight.
+
+Let us start in Madrid.
+
+On Sunday, Spain held a general election, and it produced a clear change of government. The People's Party of Alberto Núñez Feijóo came first, with about one hundred and thirty-two seats on its own, or one hundred and thirty-four with its Navarrese ally. Vox, on the hard right, won fifty-two seats, up from thirty-three in twenty twenty-three. Together that is one hundred and eighty-four of three hundred and fifty, comfortably above the one hundred and seventy-six needed for a majority. The Socialists of Pedro Sánchez fell to one hundred and sixteen, and Sánchez has conceded.
+
+The deal is not done. Feijóo wants a confidence-and-supply arrangement with no Vox ministers. Vox wants cabinet seats in proportion to its votes. He then needs a confidence vote in the new Congress, and that could take weeks.
+
+For the banks, the story is the levy. Just before the vote, the outgoing government approved a one-year extension of the bank tax, worth about one point four billion euros, to fund housing policy. The top rate is seven percent, and it applies to banks with more than five billion euros of annual interest and fee income, which means Santander, B B V A and CaixaBank above all. A People's Party government is expected to rework the tax or scrap it. The market moved early. On Monday morning, Sabadell was up about two percent, Santander about one and a half, CaixaBank one point three and B B V A one percent, and one data provider had Santander up three percent at the close.
+
+The credit read-across is positive but modest. The levy is a cost to earnings, not to capital, and Spanish banks have absorbed it with returns on tangible equity in the high teens and above. Removing it would add a few tenths of a percent to profitability and support distributions. The bigger point is political risk. A government friendlier to the sector reduces the chance of new ad hoc taxes, and that matters for long-dated senior non-preferred and Additional Tier One paper, where tail risk is priced. Note that Spanish government bonds barely moved. Investors see stability, not a fiscal shift. One caution: Vox is not a pro-bank party by instinct, and housing affordability was a central theme of the campaign. Do not assume mortgage rules get softer.
+
+Now to Italy.
+
+The Italian press review this morning reports that the competition authority, the A G C M, has cleared Intesa Sanpaolo's public exchange offer for Monte dei Paschi, with conditions. We have not yet seen the authority's own text, so treat the details as reported. The conditions are said to cover two things. First, branches. Intesa's plan already includes the sale of six hundred and thirty-five Monte dei Paschi branches, together with the brand, to Unipol, which would pass them to B P E R Banca by twenty twenty-eight. Earlier reports suggested the authority wanted more branch sales on top. Second, Generali. The authority is said to want remedies on the links with the insurer, and Generali has taken its objections to Brussels.
+
+The offer itself is worth about thirty-one point eight billion euros, and the acceptance period runs from the twenty-fourth of November to the twenty-second of January.
+
+For credit, the deal is clearly positive for Monte dei Paschi bondholders. They move from a mid-sized bank with a long history of state support into the strongest balance sheet in Italy. Expect Monte dei Paschi senior and subordinated spreads to converge on Intesa's over time, and the ratings agencies to look at group support. For Intesa, the questions are about execution and capital. An exchange offer of this size, plus the cost of the remedies, will use some of its excess capital, and investors will want to see a pro forma core equity tier one ratio and a revised distribution plan. For B P E R, the branch transfer is a growth story that brings integration risk. And for Generali, the deal puts its own shareholder structure back in the spotlight.
+
+Now to Japan, and a central bank that has made up its mind.
+
+On Monday in Nagoya, Bank of Japan Governor Kazuo Ueda told business leaders the bank would decide policy at each meeting, including the next one. Markets read that as a strong signal for a hike at the meeting on the seventeenth and eighteenth of December. Overnight index swaps priced roughly an eighty-six percent chance. Reports put the likely move at a quarter point, to one and a half percent from one and a quarter. The ten-year government bond yield jumped, and the yen firmed after the speech, though dollar-yen is still close to one hundred and sixty, a level where traders watch for intervention.
+
+For M U F G, S M B C and Mizuho, higher short rates are good for net interest income, since their deposit bases are huge and sticky. The cost is on the bond book. Rising long-end yields mean mark-to-market losses on government bond holdings, which the megabanks have been managing down. For credit, the Japanese megabanks remain among the most resilient issuers in the dollar senior and T L A C market. A December hike is consistent with that view.
+
+Now to the United States, and a closer look at last week's failure.
+
+New detail on United Fidelity Bank, the Indiana savings bank closed on Friday, shows how quickly things went wrong. According to an analysis published by Fortune on Monday, nearly ninety percent of the bank's loans were secured by apartment buildings, much of it in affordable housing. Between June and September, loans that were ninety days overdue or on non-accrual rose from sixteen point seven million dollars to two point one six billion. That is not a deterioration, it is a cliff. The O C C issued a prompt corrective action directive on the seventeenth of September and, twelve days later, classed the bank as critically undercapitalised. The F D I C put the cost to its fund at about one point eight billion dollars.
+
+The lesson for credit is concentration. Multifamily lending is widely held on the balance sheets of regional and community banks, and it was long seen as the safest part of commercial real estate. Year-end call reports will show whether this was a one-off or the first of several. For the large U S banks, the main effect is a possible special assessment to rebuild the deposit insurance fund.
+
+On the day, the big U S banks were mixed. Goldman Sachs rose about two percent, Citi about one and a quarter, and Morgan Stanley under one. JPMorgan was flat, Bank of America lost about one percent, and Wells Fargo fell a little more than one percent. In other news, Wells Fargo has been hiring commodities traders, almost a dozen over the past year, including a new head of commodities trading for Europe, the Middle East and Africa, hired from Deutsche Bank.
+
+Now to the United Kingdom.
+
+Last Wednesday, the Bank of England's Financial Policy Committee announced a cut in capital requirements. The changes reduce requirements by about sixty basis points for the largest U K-focused lenders, and by about thirty basis points for the major banks in aggregate. The committee estimates the combined effect at around fifty basis points, which it says frees up lending capacity of about one hundred and seventy-five billion pounds. The leverage ratio requirement is also being cut, and the countercyclical buffer stays at two percent. The Prudential Regulation Authority will consult in the first half of next year. In the same report, the Bank flagged risks from A I-related debt and private credit.
+
+For bondholders, lower requirements mean more room for buybacks and dividends, not more capital. Lloyds and NatWest gain the most. The headroom to the maximum distributable amount, the point at which coupons on Additional Tier One can be restricted, stays large, so A T one risk does not change in practice. But the direction is clear: in the U K, the regulatory cycle has turned from building capital to releasing it.
+
+Also in the U K. Lloyds is reported to be the frontrunner to buy Aldermore, the specialist lender that South Africa's FirstRand is selling, for around one point four billion pounds. NatWest has named Luisa Gomez-Bravo as its next chief financial officer, replacing Katie Murray early next year. And HSBC apologised on Monday after customers could not make payments through its app on payday. Small events, but operational resilience is now one of the supervisors' priorities.
+
+Now the rest of Europe.
+
+UniCredit has asked Commerzbank to call an extraordinary general meeting, and it proposes to replace nine of the ten shareholder representatives on the supervisory board, with Andrea Orcel as chair. Berlin has backed two of UniCredit's independent candidates. Commerzbank shares fell more than three percent on Friday, and settlement of the offer is due on Monday the seventh. For Commerzbank bondholders, Orcel in the chair confirms that this is a control transaction, not a financial stake. That supports the case for group support in the ratings, but also for a group-wide approach to issuance and M R E L.
+
+On the regulators. We found no new supervisory capital action in the last twenty-four hours. The background remains the E C B's annual review, published on the nineteenth of November. Average core equity tier one requirements and guidance for twenty twenty-seven are broadly stable, at eleven point three percent, under a new Pillar Two method meant to reduce double counting. Commerzbank, for example, saw its Pillar Two requirement fall by five basis points to two point one percent. The E C B's priorities for the next three years include exposures to non-bank lenders and significant risk transfers, which brings us neatly to a theme in today's F T review.
+
+Now to Asia.
+
+Overnight, Asian markets were mixed. The Nikkei slipped about a fifth of a percent. Korea's KOSPI gained between a half and one and a half percent, helped by very strong November exports and a manufacturing survey at fifty-two point four. Hong Kong's Hang Seng fell about one percent, and mainland blue chips also lost about one percent, after a U S government warning about deteriorating business conditions in China. For the Hong Kong and Chinese banks, that is one more reason for caution on credit costs.
+
+Two A I financing stories in the region. Asian data-centre lenders have reportedly slowed about seven point eight billion dollars of loans after a new U S chip rule targeted projects with Chinese tenants. And United Overseas Bank in Singapore is seeking a significant risk transfer of around one billion dollars on data-centre and infrastructure loans. Separately, Japan's three megabanks are preparing to issue yen-backed stablecoins. In India, data from the Reserve Bank showed bank credit up nineteen percent from a year earlier in mid-November, well ahead of deposits at sixteen percent. That gap is the funding pressure to watch for H D F C Bank, I C I C I and S B I.
+
+Time for the I P O watch.
+
+In the U S, it is a quiet week. Renaissance Capital shows no significant listings set to price. The only names on other calendars are small, such as Regenlab U S A, aiming for a Nasdaq listing on Thursday at six to eight dollars a share.
+
+The big story remains Anthropic. It priced on the eighteenth of November at eighty-three dollars a share, selling nine hundred and eighty million shares and raising about eighty-one billion dollars, the largest I P O on record. It opened at one hundred and eleven dollars fifty, and closed its first day at ninety-seven seventeen. On Monday, it rose almost sixteen percent, to about one hundred and six dollars, as the tech trade recovered. For the underwriting banks, it is a large fee pool, and a signal that the equity window for A I is open again after a tough November.
+
+In Tokyo, Japan Home Shield was scheduled to list on Monday on the Standard Market. It does ground surveys, soil improvement work and building inspections for housing. The deal was small, around thirty-two million dollars, and we could not confirm its first-day performance.
+
+In Hong Kong, the frozen-dumpling maker Yuen Kee Food closes its books on Wednesday, raising around fifty million dollars, with a debut planned for Monday the seventh. Hefei Kuxin Microelectronics, a chip company, is seeking up to four hundred and fifty million dollars, with trading expected on Tuesday the eighth. A warning on sentiment: Sinotau Pharma fell twenty-three percent on its debut on the twenty-fourth of November. Hong Kong demand is selective.
+
+Now, looking ahead.
+
+Today, the euro-area flash inflation estimate, with consensus near three point eight or three point nine percent, down from four percent in October, and U S manufacturing surveys and job openings. Wednesday, Bank of Montreal and Scotiabank report, and the Yuen Kee book closes. Thursday, T D, C I B C and, probably, Royal Bank. Friday, National Bank of Canada and the U S jobs report. Monday the seventh, settlement of UniCredit's Commerzbank offer and the Yuen Kee debut. The Fed decides on the ninth, the E C B on the seventeenth, and the Bank of Japan on the eighteenth. The French budget deadline falls in mid-December, and the Intesa offer closes on the twenty-second of January.
+
+Now, our F T review.
+
+A note on method first. The F T's website was not reachable from our research tools this morning, so this review relies on how other outlets have reported F T stories, and some of these pieces date from the past week rather than the past day. We paraphrase throughout.
+
+First, private credit and the banks. The F T reports that banks are winning back some ground from private lenders, and are charging the funds more for leverage. Back-leverage spreads at the big U S banks are reported up to as much as two hundred basis points over SOFR, from about one hundred and seventy-five to one hundred and eighty. Private credit giants such as Blackstone and Blue Owl are said to be shifting towards smaller deals. For bank credit, this is a good trade: secured lending to funds, at wider margins. But it also increases the banks' exposure to the sector they compete with, which is exactly what supervisors now want to measure.
+
+Second, credit quality. The F T has highlighted that troubled loans at the biggest business development companies have reached their highest share since twenty seventeen, with non-accruals at the twenty largest listed vehicles at a median of about two point eight percent of cost. That is the loss data behind the leverage repricing.
+
+Third, private ratings. The F T profiled Egan-Jones, a small agency that rates many private credit deals. U S insurers held about five hundred and twelve billion dollars of privately rated bonds at the end of last year, and a Chicago Fed study found such bonds were roughly three notches riskier than publicly rated equivalents. For anyone thinking about Solvency Two style capital, the point is clear: the rating on a private deal is not always comparable to one on a public bond.
+
+Fourth, the U K bridging loan market. A series of failures there, after Market Financial Solutions went into administration earlier this year, is reported to be worrying U S private credit investors who funded those lenders. It is a reminder that the weakest links in property finance are now outside the banks, but funded by them.
+
+Fifth, data-centre debt. The F T reported earlier this year that big lenders, including JPMorgan, Morgan Stanley and S M B C, were looking to offload part of their A I data-centre loans as they near internal limits. The trend has accelerated. In the past week, B B V A was reported to be weighing a deal on about five hundred million euros of data-centre loans, H S B C is discussing one on more than a billion dollars, and Citi and JPMorgan are marketing portfolios. For bank credit, risk transfers lower capital use, but the supervisors, including the E C B and the Bank of England, have now named this market as a priority.
+
+Sixth, the money keeps coming. Despite retail outflows from private credit funds, the F T reports that large institutions are still committing billions. So the competition for the banks does not go away. It just gets more selective.
+
+Now for the cross-asset wrap.
+
+Equities first. On Monday, the S and P five hundred rose about two thirds of a percent, to around seven thousand three hundred and forty-five, and the Nasdaq rose about one and a half percent, led by A I and memory chip stocks. The Dow was flat, above fifty thousand eight hundred. Even so, November was the S and P's worst month since March, down about three percent. For banks, a calmer tech tape means fewer forced sellers in credit.
+
+Rates. The U S ten-year Treasury ended Monday near four point nine three percent, and traded near four point nine seven in Asia. Markets fully price a quarter-point Fed hike on the ninth of December. In Europe, the Italian to German ten-year spread closed at about one hundred and one to one hundred and two basis points. The French to German spread is around one hundred and forty to one hundred and fifty, after S and P's negative outlook on Friday. For banks, Italy trading inside France for the long term is a structural point. It supports Italian bank senior spreads relative to French ones.
+
+Credit. The most recent weekly data, to Friday, had the iTraxx Crossover near three hundred and seven basis points, seventeen tighter on the week, and the C D X investment grade index near sixty-three. Global high yield spreads tightened by nine basis points. Credit has recovered faster than equities.
+
+Currencies. The dollar is near a twenty-month high. Dollar-yen trades close to one hundred and sixty, even after Ueda's speech.
+
+Commodities. Brent is around ninety dollars, depending on the contract, and fell close to a fifth in November. That matters for the inflation outlook and for energy lenders. Gold is around three thousand six hundred and twenty dollars an ounce. And bitcoin slipped below sixty thousand dollars at one point.
+
+Here is the view, and it is only a view. The common thread today is that the political and regulatory cycle is turning in the banks' favour, just as the monetary cycle turns against borrowers. Spain may drop its bank tax. The Bank of England is releasing capital. Rome has cleared the biggest Italian deal in years. At the same time, the Fed, the E C B and the Bank of Japan may all hike this month. That is good for bank margins, but it is exactly the environment in which concentrated books fail, as United Fidelity showed. The best credit in this market is diversified and well capitalised. The worst risk sits in single-sector lenders and in the private credit chain that the banks are now financing.
+
+Time for some market anecdotes.
+
+First, a pizza. In a test run in the Financial Conduct Authority's sandbox, an A I agent paid for an order of Papa John's pizza by bank transfer, with Lloyds involved and strict spending limits set in advance. At the same time, according to a press report on Monday, the big British banks, including H S B C, Barclays, Lloyds, NatWest and Nationwide, are blocking A I agents from customer accounts over liability concerns. So the robot can buy dinner in the sandbox, but not yet in real life.
+
+Second, a streak. Gold has now closed below its two hundred-day moving average for sixty-four sessions in a row. For an asset that many saw as the ultimate hedge against fiscal risk, that is a long time out of favour. Higher real yields, with the U S real ten-year near two point eight percent, are the reason.
+
+Third, a yen coin. In an interview published on Monday, the chief executive of J P Y C, a Japanese issuer of yen stablecoins, said the company aims to issue ten trillion yen of them within four years, and that the three megabanks preparing their own coins would help to streamline the rules. Japan, home of some of the world's largest pools of deposits, may end up with the most competitive stablecoin market of all.
+
+Now, this day in market history.
+
+On the first of December two thousand and eight, the National Bureau of Economic Research officially declared that the United States had been in recession since December two thousand and seven, a full year earlier. The Dow Jones fell nearly six hundred and eighty points that day, or seven point seven percent, to eight thousand one hundred and forty-nine. Markets had of course been falling for months, and the announcement only confirmed what bank balance sheets already showed.
+
+The lesson for today is about the lag. Official confirmation comes late, and credit losses arrive later still. Last week's failure in Indiana showed loans going from almost no problems to two billion dollars of non-performing loans in a single quarter. When rates rise as they are now, do not wait for the official data to reassess concentrated lenders.
+
+That is all for today. Thank you for listening to the Bank Credit Briefing. As always, check your terminal for late news, especially this morning's inflation data from the euro area, and any official statement from the Italian competition authority. Have a good day.

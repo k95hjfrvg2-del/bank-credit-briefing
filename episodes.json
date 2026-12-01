@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-01.mp3",
+  "title": "Tuesday 01 December: Spain votes, levy in play",
+  "desc": "Spain's new right-wing majority puts the bank levy in play, Italy's antitrust authority reportedly clears Intesa's Monte dei Paschi offer with conditions, and Ueda signals a December BoJ hike.",
+  "date": "2026-12-01",
+  "pub": "Tue, 01 Dec 2026 05:16:23 +0000",
+  "bytes": 11274493,
+  "dur": 1409
+ },
+ {
   "file": "Bank_Briefing_2026-11-30.mp3",
   "title": "Monday 30 November: France outlook turns negative",
   "desc": "S&P moves France to a negative outlook, United Fidelity becomes the largest US bank failure since 2024, and UniCredit clears the last hurdle for Commerzbank.",
@@ -115,14 +124,5 @@
   "pub": "Thu, 12 Nov 2026 05:05:51 +0000",
   "bytes": 11108354,
   "dur": 1388
- },
- {
-  "file": "Bank_Briefing_2026-11-11.mp3",
-  "title": "Wednesday 11 November: Hot CPI, Fed hike talk",
-  "desc": "Hot US inflation and Waller's half-point hint push Treasuries toward 5%, Commonwealth Bank posts a solid quarter with rising arrears, and Anthropic launches a record IPO roadshow.",
-  "date": "2026-11-11",
-  "pub": "Wed, 11 Nov 2026 05:04:05 +0000",
-  "bytes": 11568736,
-  "dur": 1446
  }
 ]
