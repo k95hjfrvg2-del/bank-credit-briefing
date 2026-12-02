@@ -1,0 +1,113 @@
+Good morning, and welcome to the Bank Credit Briefing for Wednesday the second of December. Banks in Europe, the U S and Asia, read through a credit lens, plus the markets around them.
+
+Here are the headlines. UniCredit says every condition of its Commerzbank exchange offer is now met, and it wants control of the supervisory board. Warren Buffett has died, at ninety-six. The U S ten-year yield is back above five percent, with a Fed hike all but priced for next week. And at the F T's banking summit in London, the boss of Lloyds says American investors simply do not believe the U K bank tax rise will be temporary.
+
+Later in the show: Bank of Montreal reports today, a quiet I P O watch after a historic November, our F T review, the cross-asset wrap, and a bankruptcy from this day in two thousand and one with a lesson for the data-centre boom.
+
+Let us start in Frankfurt.
+
+UniCredit says all the conditions of its exchange offer for Commerzbank are now satisfied, after the Polish regulator, the K N F, gave its approval. That was the last regulatory hurdle in a pursuit that began more than two years ago. In the offer, shareholders tendered about seventeen point six percent of Commerzbank's shares. Once the offer settles, which UniCredit expects by the seventh of December, it should own about forty-six point three percent of the share capital and about forty-seven point six percent of the voting rights.
+
+The next fight is over governance. UniCredit has asked for an extraordinary general meeting to replace nine of the ten shareholder representatives on Commerzbank's supervisory board, with Andrea Orcel himself proposed as chair. Commerzbank said last week it is checking the legal basis of that request. The German state still holds roughly thirteen percent and remains unhappy. Press reports talk of about seven thousand job cuts in a combined plan, but nothing official has been put on the table. Commerzbank shares rose about two percent on Monday.
+
+What does this mean for credit? For Commerzbank bondholders, it is a slow but steady move toward a stronger parent. UniCredit is one of the best capitalised large banks in Europe, with core equity tier one well into the mid-teens. Over time, expect Commerzbank's senior non-preferred and tier two spreads to trade more like UniCredit paper, and expect the rating agencies to start talking about group support. But the near-term story is messier. A contested board, a hostile shareholder in Berlin and a restructuring bill that has not been sized yet all mean execution risk. Watch the distribution policy too. Commerzbank has just finished a buyback of about one point two billion euros and promised at least two billion euros of payouts for twenty twenty-six. A controlling shareholder may prefer to keep that capital inside the group. That is fine for creditors, less fine for minority equity holders.
+
+For UniCredit's own bonds, the question is capital consumption. An exchange offer uses shares rather than cash, so the direct hit to core equity tier one is limited. The risks are integration cost and goodwill. The Italian bank has also been busy at home, so investors will want a clear pro forma capital ratio when Orcel presents the combined plan.
+
+Now to Omaha, and the end of an era.
+
+Berkshire Hathaway announced on Tuesday that Warren Buffett has died, aged ninety-six. He had already handed the chief executive role to Greg Abel at the start of this year, and his son Howard chairs the board, so there is no succession question. Berkshire gave no cause of death. His remaining shares are due to go to four family foundations over time.
+
+For bank credit, Buffett mattered in two ways. First, as a shareholder. Berkshire has at times been the largest holder of Bank of America and has owned big stakes in Wells Fargo, Goldman Sachs and others. Second, as a lender of last resort with a cheque book. In two thousand and eight he put five billion dollars into Goldman Sachs in preferred stock and warrants, and in twenty eleven another five billion dollars into Bank of America. Both deals were signals of confidence as much as capital. The market will now watch whether Berkshire, under Abel, keeps or trims its remaining bank holdings. More broadly, the era of the private backstop for a wobbling bank may be over. Next time, it will be resolution plans, bail-in debt and central bank facilities, not a phone call to Omaha.
+
+Now to the summit, and the U K.
+
+The F T's Global Banking Summit runs in London this week, and several bank bosses spoke on Tuesday. The most quoted was Charlie Nunn of Lloyds. The government's recent budget doubles the bank surcharge on profits from three percent to six percent, from the first of January until the end of March twenty twenty-eight. The Office for Budget Responsibility estimates it will raise about one and a half billion pounds over those fifteen months. Nunn said most U S investors he meets do not believe the increase will be temporary, and that this affects how investable the U K looks. His finance director had already called the extra taxes unhelpful.
+
+For credit, the surcharge is an earnings item, not a capital item. A three-point rise on top of twenty-five percent corporation tax trims returns by a little, at banks that are generating high-teens returns on tangible equity. It does not threaten core equity tier one or the M D A headroom. The bigger point is the one Nunn made himself: tax becomes a recurring political lever. That supports the case for a modest risk premium on U K domestic bank equity, but it is a much smaller issue for senior holding company debt.
+
+There is a partial offset. Late last month the Bank of England proposed lower capital charges for banks whose business is concentrated in one country. Analysts estimate that this cuts core capital requirements for domestic lenders like Lloyds and NatWest by roughly a third of a percentage point. Barclays, HSBC and Standard Chartered, with more business abroad, gain less. Meanwhile, U K corporate lending grew about twelve percent year on year in October, faster than in the first half. So the domestic banks face more tax, less capital and stronger loan growth. Net, still a comfortable place for a creditor.
+
+Also at the summit, Sergio Ermotti said U B S is focused on running the bank from Switzerland and is not thinking about moving its headquarters abroad. That was in answer to a question on the stricter Swiss capital rules. The background: the Swiss government's plan would force U B S to hold around twenty billion dollars of extra equity, which Ermotti says would cost about three billion dollars a year. A parliamentary compromise would let part of that be met with Additional Tier One, cutting the new capital need to around thirteen billion dollars. No final vote yet.
+
+For credit, a Swiss-headquartered U B S with more capital is good news for senior bondholders. The compromise, if it passes, would mean more A T One issuance from U B S, which matters for supply in that market. Watch the vote.
+
+Reporting today: Bank of Montreal.
+
+B M O publishes its fiscal fourth-quarter results this morning, at about six a m Eastern, with a call at eight fifteen. Consensus is for adjusted earnings of about three dollars and seventy-three Canadian cents a share, on revenue of about nine point nine billion Canadian dollars. Last quarter, B M O beat comfortably, helped by capital markets. This time, analysts expect normalising trading income, restructuring costs and higher provisions for credit losses. The credit focus is the U S business, where commercial real estate and the B M O Harris book are the swing factors, plus the core equity tier one ratio and the pace of buybacks. The big Canadian banks have been building provisions all year as unemployment edges up. If B M O raises them again, read it as a signal for the rest of the sector this week.
+
+We found no other watchlist bank reporting today.
+
+On the regulators. No new bank-specific capital action came through in the last twenty-four hours. On Monday, the E C B's top supervisor appeared before the European Parliament's economics committee and repeated the main numbers from last month's annual review. Average core equity tier one requirements and guidance for twenty twenty-seven are about eleven point three percent of risk-weighted assets, against an actual average ratio of around sixteen percent. That is a big buffer. The supervisor's priorities for the next three years include credit underwriting, exposures to non-bank lenders and significant risk transfers. Those last two themes return in our F T review.
+
+Now to the U S.
+
+The big U S bank story this week is the calendar. The Goldman Sachs financial services conference runs next week. Citi's finance chief, Gonzalo Luchetti, presents on Tuesday the eighth. JPMorgan's Jeremy Barnum and Wells Fargo's Charlie Scharf speak on Wednesday the ninth, the same day as the Fed decision. Mid-quarter guidance on net interest income, trading and credit costs usually comes out at this event. With the Fed hiking again, expect the banks to sound positive on margins and more careful on commercial real estate and consumer credit. Bank of America shares were up modestly before Tuesday's open.
+
+Now to Asia.
+
+The overnight story in Asia is the bond market. Japanese government bonds sold off broadly in Tokyo on Wednesday, following the move in Treasuries. The ten-year J G B yield rose about seven and a half basis points to around two point seven three percent. The yen weakened past one hundred and sixty to the dollar, reaching around one sixty point seven five, which keeps intervention risk alive. Overnight index swaps now price about twenty-four basis points of tightening at the Bank of Japan meeting that ends on the eighteenth of December, almost a full quarter point. Despite that, the Nikkei rallied, up close to two percent, as Asian stocks extended their winning run to a fifth session.
+
+For M U F G, S M B C and Mizuho, higher short rates help net interest income, while the long end costs them on their bond books. Watch Thursday's ten-year J G B auction. A weak result would push yields higher again.
+
+In India, Federal Bank hit a record high on Tuesday, for a fourth straight day. On Wednesday morning, India's bank shares were mixed, and HDFC Bank fell about one and a half percent. We found no new bank-specific news from China, Hong Kong, Singapore, Korea or Australia in the last twenty-four hours.
+
+Time for the I P O watch.
+
+This is a quiet week, and that is not surprising. The U S market is still digesting Anthropic, the developer of the Claude A I models, which priced its listing on the eighteenth of November at eighty-three dollars a share, above its range. It sold nine hundred and eighty million shares and raised about eighty-one point three billion dollars, by far the largest I P O on record. The stock opened on Nasdaq at one hundred and eleven dollars fifty, closed its first day at ninety-seven seventeen, up about seventeen percent, and slipped about nine percent in early trading the next day. Reported valuations at the first close range from about one point three trillion dollars to one point eight trillion on a fully diluted basis. For the underwriting banks, it is a large fee event in the fourth quarter. It also soaked up a lot of investor cash.
+
+Since then, the calendar has emptied. Renaissance Capital had no I P Os scheduled for this week. Two filers could still launch before the holiday break: Core Specialty, a property and casualty insurer, and American Barrick Gold, the gold unit of Barrick Mining. Its I P O index was down about seven percent this year at the end of November, against a gain of almost six percent for the S and P five hundred. So, a strong market for a few giant deals, and a weak one for everyone else.
+
+In Hong Kong, the last week of November saw six debuts, all priced at or near the bottom of their ranges, as institutions held back. November's eight listings had a median first-day gain of about fourteen percent, but four of them closed lower on day one. The next name in the pipeline is Yuen Kee Food, which is reportedly looking to raise more than fifty million dollars.
+
+In India, Matangi Rubber's offer is open until Thursday, with a price band of one hundred and sixty-three to one hundred and seventy-two rupees, and a listing planned for the eighth of December. Monomark Engineering opened its book on Wednesday.
+
+Looking ahead. Monday the seventh: settlement of UniCredit's Commerzbank offer. Friday: the U S jobs report. Tuesday the eighth and Wednesday the ninth: the Goldman Sachs financial services conference, and the Fed decision on the ninth, where markets price a quarter-point hike to four to four and a quarter percent. Thursday: the Japanese ten-year auction. The seventeenth of December: the E C B, where a quarter-point hike is almost fully priced. The eighteenth: the Bank of Japan. And the twenty-second of January: the end of the acceptance period for Intesa's offer for Monte dei Paschi.
+
+Now, our F T review.
+
+A note on method first. As yesterday, the F T's website was not reachable from our research tools this morning. So this review is built from how other outlets have reported F T events and F T stories. Some pieces are from the past week rather than the past day, and we say so. We paraphrase throughout.
+
+First, the F T's own Global Banking Summit, which is the main F T event of the week for this audience. We have already covered Charlie Nunn on the U K bank tax and Sergio Ermotti on keeping U B S in Switzerland. Among the other speakers listed are the chief executives of Barclays, NatWest and Société Générale. If they say anything on capital, distributions or the French budget, it will be on the F T today and tomorrow. Investec's U K boss argued that the U K is a market where a mid-sized bank can still compete on service. And a speaker from the Chartered Banker Institute made the point, in a few words, that technology cannot replace trust.
+
+Second, the financing of the A I build-out, where the F T has been setting the agenda. According to an F T report relayed by other outlets, I N G and Société Générale have put up to about eight hundred million dollars of data-centre loans up for sale in recent weeks. A separate F T-sourced report says syndicate banks quoted around eighteen billion dollars of loans tied to an Oracle-leased data centre in New Mexico at roughly eighty-nine to ninety-one cents on the dollar. And a large construction loan for Oracle-leased sites in Texas and Wisconsin, led by JPMorgan and M U F G, has reportedly taken more than six months to sell down, with some pieces offered to non-bank buyers at a discount.
+
+Why does that matter? It tells you that banks have reached their appetite for single-tenant, long-dated data-centre risk, and are trying to move it to private credit and insurers. A loan trading around ninety cents is not distressed, but it is not par either. For bank creditors, it is a concentration issue, not a solvency one. Still, it is exactly the sort of exposure supervisors flag, and it links to the E C B's priority on non-bank lenders.
+
+Third, private credit as the other side of that trade. The F T previously reported that Meta was in talks with private credit investors for up to twenty-nine billion dollars for its data-centre programme, building on its earlier off-balance-sheet structure with Blue Owl. One industry estimate puts private credit's share of data-centre funding at about seven hundred billion dollars between twenty twenty-six and twenty twenty-eight. The question for banks is their indirect exposure, through lending to the funds themselves, and through significant risk transfers.
+
+Fourth, a reminder of the U K tax debate. The F T had reported ahead of the budget that banks were bracing for a tax hit. They got one. The surcharge rise is now a fact, and Nunn's comments suggest the industry will keep lobbying against it until twenty twenty-eight.
+
+That is our F T review.
+
+Now to the cross-asset wrap.
+
+Rates first. The U S ten-year yield rose about thirteen basis points on Tuesday to around five point zero five percent, its first close above five percent in almost two weeks. Strong manufacturing data drove it. The Fed funds target is three and three quarters to four percent, and futures and prediction markets price a hike next week with more than ninety percent probability. For banks, a steeper and higher curve helps net interest income. It hurts bond portfolios and the commercial property borrowers who need to refinance.
+
+In Europe, euro-area inflation for November came in below expectations, yet markets still price a quarter-point E C B hike on the seventeenth of December with near certainty. We do not have a reliable reading for French or Italian spreads this morning, so we will not guess. Japan, as we said: ten-year J G Bs around two point seven three percent.
+
+Credit. A market wrap this morning shows the iTraxx Europe Main index around sixty-two, senior financials around sixty-nine and subordinated financials around one hundred and thirteen, all a few basis points tighter. In the U S cash market, high-yield spreads were around three hundred and seventy-seven basis points last week, near a twelve-month wide, while investment grade sat near ninety-nine basis points. So financials are tightening, but the high-yield market is still showing stress. That gap matters for banks with leveraged loan and private credit exposure.
+
+F X. Dollar-yen above one hundred and sixty, with the yen weaker. Intervention risk is real.
+
+Commodities. Oil rose on Tuesday after attacks on Middle East shipping. Gold slipped to around three thousand six hundred dollars an ounce after the strong U S data.
+
+Equities. The S and P five hundred rose about eight tenths of a percent, the Nasdaq led on a rebound in chip stocks, and the Dow gained a fraction. The S and P is trying to put its worst November since two thousand and eight behind it. In Europe, the Stoxx six hundred rose about seven tenths of a percent to around six hundred and forty-nine, its fourth straight gain, and euro-area banks led with a rise of about one point four percent.
+
+Here is our view, and it is only a view. Markets have accepted that central banks are tightening again, in Washington, Frankfurt and Tokyo at the same time. Bank equity and bank credit like that: higher rates mean higher margins, and capital ratios are strong. But the pain of higher rates shows up elsewhere: in high-yield spreads near their wides, in data-centre loans that banks cannot sell at par, and in commercial property. For a bank credit investor, the trade is to stay comfortable on the large, diversified issuers, and to be selective on banks with concentrated exposure to the most rate-sensitive borrowers.
+
+Time for some market anecdotes.
+
+First, Buffett's investing lessons are about to be quoted everywhere today, so here is one that suits bank credit. He liked to say, in effect, that you only find out who has been swimming without trunks when the tide goes out. With rates rising in three major economies at once, the tide is going out. Expect the market to find out who has been funding long-dated assets with short money.
+
+Second, the Anthropic listing was so large that it reshaped the I P O league tables for the whole year in one day. At around eighty-one billion dollars, it raised more than most full years of U S I P O activity in the previous decade. Yet Renaissance's own I P O index is still down for the year. One deal can make the totals look spectacular while most new issues struggle.
+
+Third, from the F T summit: Lloyds' chief said the tax was a matter for the government and acknowledged the Chancellor faced difficult choices, before explaining why investors do not believe it. A banker's way of saying both things at once.
+
+Now, this day in market history.
+
+On the second of December two thousand and one, Enron filed for Chapter Eleven bankruptcy protection in New York. With about sixty-three billion dollars of assets, it was at the time the largest bankruptcy in U S history. Only a year earlier, Enron had been one of America's most admired companies. The collapse came from off-balance-sheet special purpose vehicles that hid debt and inflated earnings, and from a market that trusted the numbers because the share price kept going up. The fallout destroyed Arthur Andersen, brought the Sarbanes-Oxley Act, and cost several banks dearly in settlements over the structured deals they had arranged.
+
+The lesson for today is direct. The A I build-out is being funded partly through special purpose vehicles and off-balance-sheet structures, with private credit as the lender and big tech as the tenant. These are not frauds, and the disclosure today is far better than in two thousand and one. But the question a credit analyst should ask is the same as it was then: who really holds the risk, and what happens if the tenant leaves? When banks are already selling data-centre loans at ninety cents, it is a question worth asking now.
+
+That is the Bank Credit Briefing for Wednesday the second of December. Please check your terminal for late news, especially Bank of Montreal's numbers this morning and any further moves on the Commerzbank board. Thank you for listening, and have a good day.
