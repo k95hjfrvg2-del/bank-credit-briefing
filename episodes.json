@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-02.mp3",
+  "title": "Wednesday 02 December: UniCredit closes on Commerzbank",
+  "desc": "UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.",
+  "date": "2026-12-02",
+  "pub": "Wed, 02 Dec 2026 05:04:58 +0000",
+  "bytes": 10943887,
+  "dur": 1367
+ },
+ {
   "file": "Bank_Briefing_2026-12-01.mp3",
   "title": "Tuesday 01 December: Spain votes, levy in play",
   "desc": "Spain's new right-wing majority puts the bank levy in play, Italy's antitrust authority reportedly clears Intesa's Monte dei Paschi offer with conditions, and Ueda signals a December BoJ hike.",
@@ -115,14 +124,5 @@
   "pub": "Fri, 13 Nov 2026 05:07:20 +0000",
   "bytes": 11539061,
   "dur": 1442
- },
- {
-  "file": "Bank_Briefing_2026-11-12.mp3",
-  "title": "Thursday 12 November: ABN Amro beats, Treasuries reopen",
-  "desc": "ABN AMRO beats with 940 million euros of profit and higher NII guidance, the US bond market reopens after a hot CPI print with a December Fed hike priced, and Credit Agricole's Banco BPM merger proposal plus the UniCredit-Commerzbank EU deadline drive Italian and German bank M&A.",
-  "date": "2026-11-12",
-  "pub": "Thu, 12 Nov 2026 05:05:51 +0000",
-  "bytes": 11108354,
-  "dur": 1388
  }
 ]

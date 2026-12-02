@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Wednesday 02 December: UniCredit closes on Commerzbank</title>
+   <description>UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.</description>
+   <itunes:summary>UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-02.mp3" length="10943887" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-02</guid>
+   <pubDate>Wed, 02 Dec 2026 05:04:58 +0000</pubDate>
+   <itunes:duration>00:22:47</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Tuesday 01 December: Spain votes, levy in play</title>
    <description>Spain's new right-wing majority puts the bank levy in play, Italy's antitrust authority reportedly clears Intesa's Monte dei Paschi offer with conditions, and Ueda signals a December BoJ hike.</description>
    <itunes:summary>Spain's new right-wing majority puts the bank levy in play, Italy's antitrust authority reportedly clears Intesa's Monte dei Paschi offer with conditions, and Ueda signals a December BoJ hike.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-13</guid>
    <pubDate>Fri, 13 Nov 2026 05:07:20 +0000</pubDate>
    <itunes:duration>00:24:02</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Thursday 12 November: ABN Amro beats, Treasuries reopen</title>
-   <description>ABN AMRO beats with 940 million euros of profit and higher NII guidance, the US bond market reopens after a hot CPI print with a December Fed hike priced, and Credit Agricole's Banco BPM merger proposal plus the UniCredit-Commerzbank EU deadline drive Italian and German bank M&amp;A.</description>
-   <itunes:summary>ABN AMRO beats with 940 million euros of profit and higher NII guidance, the US bond market reopens after a hot CPI print with a December Fed hike priced, and Credit Agricole's Banco BPM merger proposal plus the UniCredit-Commerzbank EU deadline drive Italian and German bank M&amp;A.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-12.mp3" length="11108354" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-12</guid>
-   <pubDate>Thu, 12 Nov 2026 05:05:51 +0000</pubDate>
-   <itunes:duration>00:23:08</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
