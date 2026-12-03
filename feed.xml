@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Thursday 03 December: Intesa clears Siena hurdle</title>
+   <description>Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.</description>
+   <itunes:summary>Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-03.mp3" length="11530075" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-03</guid>
+   <pubDate>Thu, 03 Dec 2026 05:16:59 +0000</pubDate>
+   <itunes:duration>00:24:01</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wednesday 02 December: UniCredit closes on Commerzbank</title>
    <description>UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.</description>
    <itunes:summary>UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-16</guid>
    <pubDate>Mon, 16 Nov 2026 05:24:15 +0000</pubDate>
    <itunes:duration>00:23:49</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Friday 13 November: Bonds Bite, Nvidia Shock</title>
-   <description>Ten-year Treasury closes near 5.1% as cash bonds reopen; Jensen Huang quits Nvidia, jolting the AI-lending trade; Banco BPM opens talks with Credit Agricole on control-premium terms.</description>
-   <itunes:summary>Ten-year Treasury closes near 5.1% as cash bonds reopen; Jensen Huang quits Nvidia, jolting the AI-lending trade; Banco BPM opens talks with Credit Agricole on control-premium terms.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-13.mp3" length="11539061" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-13</guid>
-   <pubDate>Fri, 13 Nov 2026 05:07:20 +0000</pubDate>
-   <itunes:duration>00:24:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

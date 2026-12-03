@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-03.mp3",
+  "title": "Thursday 03 December: Intesa clears Siena hurdle",
+  "desc": "Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.",
+  "date": "2026-12-03",
+  "pub": "Thu, 03 Dec 2026 05:16:59 +0000",
+  "bytes": 11530075,
+  "dur": 1441
+ },
+ {
   "file": "Bank_Briefing_2026-12-02.mp3",
   "title": "Wednesday 02 December: UniCredit closes on Commerzbank",
   "desc": "UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.",
@@ -115,14 +124,5 @@
   "pub": "Mon, 16 Nov 2026 05:24:15 +0000",
   "bytes": 11439795,
   "dur": 1429
- },
- {
-  "file": "Bank_Briefing_2026-11-13.mp3",
-  "title": "Friday 13 November: Bonds Bite, Nvidia Shock",
-  "desc": "Ten-year Treasury closes near 5.1% as cash bonds reopen; Jensen Huang quits Nvidia, jolting the AI-lending trade; Banco BPM opens talks with Credit Agricole on control-premium terms.",
-  "date": "2026-11-13",
-  "pub": "Fri, 13 Nov 2026 05:07:20 +0000",
-  "bytes": 11539061,
-  "dur": 1442
  }
 ]
