@@ -1,0 +1,115 @@
+Good morning, and welcome to the Bank Credit Briefing for Thursday the third of December. Banks in Europe, the U S and Asia, read through a credit lens, plus the markets around them.
+
+Here are the headlines. Italy's competition authority has cleared Intesa Sanpaolo's takeover of Monte dei Paschi, with light conditions. The U S ten-year yield closed above five percent again, with a Fed hike priced for next Wednesday, and the Fed's Michelle Bowman says the final Basel capital rules land before year-end. Bank of Montreal posted a record year with core equity tier one at thirteen percent, and Royal Bank, T D and C I B C report today. And in Asia, the Nikkei and the Kospi rallied while Hong Kong went nowhere.
+
+Later in the show: the I P O watch, with Anthropic now well above its issue price and a thin December pipeline, our F T review, the cross-asset wrap, a couple of market anecdotes, and a bailout signed on this day in nineteen ninety-seven that every Asian bank treasurer still remembers.
+
+Let us start in Rome.
+
+Italy's antitrust authority, the A G C M, cleared Intesa Sanpaolo's share-and-cash offer for Monte dei Paschi on Wednesday. The terms are broadly in line with the remedies Intesa had already put forward. The big one was known: Intesa has agreed to sell six hundred and thirty-five Monte dei Paschi branches to the insurer Unipol. The authority asked for only one tweak, that up to ten of those branches go to a buyer other than Unipol.
+
+The more interesting condition is about Generali. Monte dei Paschi, through its earlier Mediobanca deal, carries influence over the insurer. Under the remedy, Intesa can name no more than three of Generali's thirteen board members, and an independent monitoring trustee will police the flow of information between the two groups. Reports put the offer at around thirty-four and a half billion euros. The acceptance period runs to the twenty-second of January, with a two-thirds acceptance threshold that Intesa can lower to fifty percent.
+
+What does this mean for credit? For Monte dei Paschi bondholders, this is the cleanest possible outcome. Senior preferred, senior non-preferred and tier two from Siena move toward the Intesa curve, which trades among the tightest in European banking. Antitrust was the main execution risk outside the acceptance level, and it has now largely gone. Expect the remaining spread gap to keep compressing, with the agencies likely to signal positive watch once control is assured.
+
+For Intesa's own paper, the questions are capital and complexity. A deal of this size, partly in cash, will cost core equity tier one, and Intesa has run one of the most generous distribution policies in Europe. Investors will want a clear pro forma ratio and a word on whether buybacks slow. The Generali angle adds governance complexity, and the trustee structure means supervisors will be watching closely. For Italian bank spreads more broadly, consolidation keeps doing the heavy lifting.
+
+Now to Washington, and the rates backdrop that sits over every bank story this week.
+
+The U S ten-year Treasury yield closed at about five point oh seven percent on Wednesday, up about two basis points on the day, and back above the five percent line. The two-year rose about three and a half basis points to around four point eight seven percent, and the thirty-year sits near five point four three percent. Markets treat a quarter-point Fed hike next Wednesday, the ninth, as all but certain. J P Morgan's economists now expect quarter-point hikes in December, January and March. Torsten Slok at Apollo called a hike a possible big mistake. That tells you how divided the debate has become.
+
+On the same Hill, the Fed's vice chair for supervision, Michelle Bowman, told Congress on Tuesday that she expects the Fed to finalise the Basel capital rules by year-end. The March proposal would trim capital requirements for the largest Wall Street banks by roughly five percent. Reports differ on timing: one says a Fed board vote on the eighteenth of December, another that the vote follows soon after the rate meeting, and Bowman herself gave no date.
+
+The credit read is two-sided. Lower requirements free capital for buybacks and balance sheet growth, which equity likes. For bondholders, the comfort is that the big U S banks run well above their minimums and the cuts come off a high base. The risk is a rate path that keeps rising while capital buffers are trimmed. Higher-for-longer helps net interest income, but it is less kind to unrealised losses on securities and to commercial real estate and leveraged borrowers refinancing at these levels. Watch U S regional banks most.
+
+Time for reporting today, and yesterday's numbers from Canada.
+
+Bank of Montreal reported on Wednesday. Fourth-quarter reported net income was about two point five two billion Canadian dollars, up roughly ten percent. Adjusted earnings per share were three dollars seventy-four, up fourteen percent. The total provision for credit losses fell to seven hundred and eighteen million Canadian dollars from seven hundred and fifty-five million a year earlier, mostly on lower charges in Canadian commercial banking. The impaired provision was six hundred and ninety-five million. Revenue came in below expectations, so the beat was on costs and credit, not on the top line.
+
+Capital: core equity tier one was thirteen percent, flat on the quarter and down from thirteen point three a year ago. Internal generation added twenty-nine basis points, but buybacks took thirty-eight and risk-weighted assets grew. That leaves the bank at the top of its operating range of twelve and a half to thirteen percent. Full-year adjusted net income was ten point nine billion Canadian dollars, up eighteen percent, and return on equity reached thirteen point three percent. Credit takeaway: falling provisions are good news, but with capital at the top of the range and buybacks running, there is little spare room if credit turns. Senior and N V C C spreads should be steady.
+
+Today it is the turn of Royal Bank of Canada, T D and C I B C. The consensus earnings per share are about four dollars fourteen for Royal Bank, two forty-nine for T D and two fifty-two for C I B C, all up on a year ago. Analysts expect provisions to rise at all three. The results land after this episode is published, so check the terminal. The things to watch are commercial real estate and trade-exposed books, given the tariff backdrop, and whether T D gives a cleaner picture of its U S business after its anti-money-laundering penalties.
+
+Now to Europe.
+
+European bank shares have been on a recovery run. Euro area banks rose about one and a half percent on Tuesday, and the Stoxx six hundred posted a fourth straight gain. The trigger was softer inflation. Eurostat's flash estimate put November inflation at three point seven percent, down from four percent in October and below forecasts. Core eased to two point four percent, services to three point one. Energy inflation is still running at about eighteen percent, though.
+
+None of that has shaken the pricing for the E C B. A quarter-point hike on the seventeenth of December is close to fully priced, with one or two more expected next year. For bank credit, that combination is not bad. Higher policy rates support margins, and softer core inflation lowers the risk of a hard landing that would hit asset quality. The flip side is refinancing pressure for highly indebted corporate and property borrowers, which feeds into stage two loans next year.
+
+A quick update on Frankfurt, which we covered in detail yesterday. UniCredit expects to settle its Commerzbank exchange offer by Monday the seventh, taking it to about forty-six point three percent of the shares and forty-seven point six percent of the voting rights. Commerzbank is still reviewing whether the legal conditions are met for the extraordinary meeting UniCredit wants, to replace most of the supervisory board. Nothing new on the German government's thirteen percent stake.
+
+In Sweden, a reminder of why supervisors matter for capital returns. S E B is still living with the Swedish regulator, F I's, model add-on from October. Including the earlier add-on, total risk exposure rises about fifteen percent from the thirty-first of December, which S E B says takes about one hundred and twenty basis points off its capital buffer. Buybacks are paused, and new models will not even be submitted until the third quarter of twenty twenty-seven at the latest. For bondholders, a bank forced to keep capital in is a better credit, not a worse one.
+
+And in Germany's property lenders, pbb is pressing on with its exit from American commercial real estate, about four point one billion euros of loans to wind down, sell or securitise, with a significant risk transfer under discussion. Aareal is still carrying about one point one seven billion euros of non-performing loans. Both are lending more, but to a narrower field of borrowers. Pfandbrief investors are protected by the cover pools; the unsecured senior is where the risk sits.
+
+Now to the U S round-up.
+
+It was a quiet day for the big six on news. Wells Fargo said Charlie Scharf will present at the Goldman Sachs financial services conference next Wednesday, the ninth. That conference, on the eighth and ninth, is where we usually get the first fourth-quarter guidance on investment banking fees, trading and expenses. With an Anthropic-sized I P O fee pool in the quarter and a busy M and A tape, expect upbeat noises on capital markets.
+
+There is a theme worth flagging. A Bloomberg piece on Wednesday described global banks cutting back-office support staff in places like India, using Goldman's Bengaluru operation as an example, as they try to show a return on their artificial intelligence spending. For credit analysts, cost cuts from automation are a positive for earnings resilience, but watch the operational risk side. Several banks, J P Morgan among them, have warned customers about giving outside A I agents access to their accounts.
+
+Now to Asia.
+
+Japanese stocks led the region on Thursday. The Nikkei rose about nine-tenths of a percent to around sixty-one thousand one hundred and eighty-seven. South Korea's Kospi was the best performer, up about one and a half percent to around five thousand four hundred and thirty. Hong Kong's Hang Seng was roughly flat near twenty-two thousand seven hundred, and the Shanghai composite slipped about two-tenths of a percent.
+
+For the Japanese megabanks, M U F G, S M B C and Mizuho, the share price has become a bet on the ten-year Japanese government bond yield. The ten-year peaked above three point one percent in October and had eased to about two point seven percent by late November. One analysis based on finance ministry data found that every ten basis point drop in the ten-year has knocked roughly two percent off M U F G and Sumitomo Mitsui, and about three percent off Mizuho. M U F G and S M B C have said they will cautiously rebuild bond holdings if long rates look close to a peak. With a Bank of Japan meeting on the eighteenth, that trade stays live. From a credit angle, the megabanks' unrealised bond losses remain small relative to their profits.
+
+In Hong Kong, the deposit war is a sign of liquidity still looking for a home. D B S Hong Kong is advertising up to eighteen percent annualised on one-week foreign currency deposits, a promotional teaser rate, alongside savings offers of up to six point eight percent. Teaser rates like that are marketing, but they tell you competition for deposits is intense. In Bangladesh, the central bank on Wednesday told lenders to monitor clients who keep export earnings abroad, a reminder that dollar scarcity remains the binding constraint in frontier Asian banking.
+
+Time for the I P O watch.
+
+The U S calendar is thin after the Thanksgiving break, so the story is still Anthropic. The A I company priced its Nasdaq listing on the nineteenth of November at eighty-three dollars a share, raising a record eighty-one point three billion dollars, more than SpaceX's seventy-five billion in June. It opened at one hundred and eleven dollars fifty, closed its first day at ninety-seven seventeen, then slid for three sessions into Thanksgiving. Since then it has bounced hard. On Wednesday it closed at about one hundred and eleven dollars seventy-eight, about thirty-five percent above the issue price, with a market value of about one and a half trillion dollars, according to Stock Analysis. Why does it matter for banks? It is the largest fee event of the year for the underwriting syndicates, and a stable aftermarket reopens the window for other large A I and infrastructure listings into the new year.
+
+Pipeline: Renaissance Capital lists the specialty insurer Core Specialty, around two hundred and fifty million dollars, and American Barrick Gold, the gold unit of Barrick Mining, which could raise about six billion dollars, as eligible to launch. Neither has set terms yet.
+
+In Asia, Hong Kong's listing boom has cooled since October, with several recent debuts closing below their offer price. Three listings are pencilled in: the industrial robotics firm Microintelligence on the fourth, the restaurant chain Yuen Kee on the seventh, and the chip designer Hefei Kuxin Microelectronics on the eighth. Treat the dates as provisional. In Mumbai, Swara Baby Products opened its roughly eight hundred crore rupee offering on Wednesday, with a price band of one hundred and five to one hundred and eleven rupees, and Monomark Engineering's offering of about one hundred and seventy-five crore rupees closes on Friday.
+
+Looking ahead. Monday the seventh: settlement of UniCredit's Commerzbank offer. Friday: the U S jobs report. Tuesday the eighth and Wednesday the ninth: the Goldman Sachs financial services conference, and the Fed decision on the ninth. The seventeenth: the E C B and the Bank of England. The eighteenth: the Bank of Japan, and possibly the Fed board vote on the Basel rules. And the twenty-second of January: the end of the acceptance period for Intesa's offer for Monte dei Paschi.
+
+Now, our F T review.
+
+A word of method first. This morning we could not get the F T's own pages, so this review is built from F T stories as reported and cited elsewhere in the past couple of days. Everything here is our paraphrase.
+
+First, OpenAI. The F T reports that OpenAI is having trouble closing a round of up to twenty billion dollars at a one and a quarter trillion dollar valuation, down from an earlier target of thirty billion. Reuters said it could not immediately verify the story. Why it matters for credit: the A I build-out is being financed with a mix of equity, private credit and bank project lending. If the equity tap at the top of the stack gets stickier, the leverage underneath, data-centre loans, G P U-backed facilities, leases to hyperscalers, has a thinner cushion. That is a question to put to every bank with a data-centre book.
+
+Second, Nscale. The F T reported on Monday that the British A I cloud company's leasing arrangements with Chinese customers are broader than previously understood, against a background of tighter U S chip export controls. To be clear, scrutiny is not proof of any breach. But for lenders to neo-cloud operators, export-control risk is now a credit risk, because it can freeze revenue contracts or the collateral itself.
+
+Third, a related thread the F T has been pulling on: how banks lay off data-centre risk. The paper has reported that Deutsche Bank is putting together a significant risk transfer on about two billion euros of project finance loans that include data-centre lending, its first such deal backed by project finance. It has also reported that banks including Barclays have bought credit insurance on A I data-centre loans, and that several insurers are now close to their sector limits. For bank credit investors, that is the signal to watch. When the insurance capacity fills up, banks either hold more of the risk or slow lending. Either way, concentration in the A I build-out is becoming a supervisory topic.
+
+Fourth, the F T Global Banking Summit in London, which wraps up today. Monzo's chief executive, Diana Layfield, confirmed the digital bank is raising a growth round from venture and institutional investors rather than pursuing a sale. For the U K mid-tier, that keeps a well-funded challenger competing for deposits, which matters for Lloyds' and NatWest's margins. Investec's chief executive argued that U K banks can differentiate on service. Yesterday we covered Lloyds' boss on investor scepticism about the bank tax; the summit theme is clear, U K banks want a lighter touch and more certainty.
+
+Fifth, the Bank of England. The F T reports that four of the nine members of the Monetary Policy Committee are due to step down within the same week in twenty twenty-seven. That is a lot of turnover at a moment when the Bank is weighing hikes against a weak economy. For gilts, and so for the U K banks' structural hedges and their funding costs, a less predictable committee can mean more term premium. Gilts are already yielding around five and a quarter percent at ten years.
+
+Sixth, private credit and the banks. Following an F T story in October, the Bank of England has been examining a complaint that Barclays traders understated the risk of illiquid private credit loans financed through derivatives. There is no new development this week, but with the Fed now collecting data on bank funding to private credit, expect this theme to feature in the year-end financial stability reports.
+
+Now, the cross-asset wrap.
+
+Rates first. The U S ten-year closed around five point oh seven percent, the two-year around four point eight seven. Ten-year Bunds were near three point three percent, and ten-year gilts around five point two five. So what for banks: steeper, higher curves help reinvestment yields, but every basis point higher squeezes commercial property and leveraged borrowers.
+
+Credit. U S high-yield spreads on the I C E index were about three hundred and fifty-one basis points on Tuesday, tighter on the day, and investment grade about ninety-five. Heavy A I-related issuance has been the swing factor, with hyperscalers a small slice of the index but a much bigger share of new supply. So what: cash spreads are holding up despite five percent Treasuries, which keeps bank funding windows open into year-end.
+
+F X. The dollar index is near one hundred and four point seven, euro-dollar near one point oh eight six, close to multi-month lows for the euro. So what: dollar funding costs for non-U S banks stay elevated.
+
+Commodities. Oil is volatile on tanker incidents around the Strait of Hormuz, with Brent somewhere in the low to mid nineties depending on the print and W T I around eighty-seven dollars. Gold rose about one and a half percent to around three thousand six hundred and eighty-five dollars an ounce. So what: energy is what keeps euro-area headline inflation high, and that keeps the E C B hiking.
+
+Equities. On Wall Street, the Dow gained about six-tenths of a percent to just over fifty-one thousand two hundred and fifty, while the S and P five hundred was flat at around seven thousand four hundred and the Nasdaq fell about half a percent. Nvidia dropped about three percent after its chief executive's congressional testimony on chip flows to China. So what: the Dow's outperformance points to rotation away from the A I leaders, which helps financials.
+
+Here is our view, and it is a view. The market is pricing central banks that hike into an energy shock while A I capital spending keeps running. That is a good mix for bank net interest income and a poor one for the most leveraged borrowers. The gap between strong bank balance sheets and their weakest corporate and property clients is widening, and the A I financing chain, from OpenAI's equity round down to the insurers' sector limits, is where we would look first for the next surprise.
+
+Now, a couple of market anecdotes.
+
+First, the Anthropic round trip. Between its pre-Thanksgiving low and Wednesday's close, the stock rose about fifty percent, including one session up nearly sixteen percent. For a company worth about one and a half trillion dollars, that is a swing in value of around half a trillion dollars, more than the market value of any European bank. Index funds and options desks have had a very busy fortnight.
+
+Second, the price of a sale. Monzo spent much of the year being talked about as a takeover target. At the F T summit this week, its chief executive called a growth round the right way to fund the bank. In banking, a challenger that chooses fresh equity over an exit is usually betting that its valuation will look better a year from now.
+
+Third, the teaser of the week. Eighteen percent annualised on a one-week foreign currency deposit at D B S Hong Kong. Do the maths and on a modest deposit, the interest earned in one week barely buys lunch. It is a reminder that the headline rate is the marketing, and the tenor is the catch.
+
+And now, this day in market history.
+
+On the third of December, nineteen ninety-seven, South Korea's finance minister and the governor of the Bank of Korea signed a letter of intent with the International Monetary Fund, in Seoul. The next day, the I M F board approved a three-year standby credit of about twenty-one billion dollars, part of a total package of about fifty-seven billion dollars with other lenders. At the time, it was the largest rescue the Fund had ever put together.
+
+The cause was simple and brutal. Korean banks and conglomerates had borrowed short-term in dollars and lent long-term in won. When foreign lenders stopped rolling over credit lines, the reserves ran out within weeks. The conditions that followed included bank closures, foreign ownership of banks and deep restructuring of the chaebol.
+
+The link to today: a strong dollar and five percent Treasury yields are once again testing anyone funding long assets with short dollar liabilities. The big Asian banks are far better hedged and capitalised than in ninety-seven, but the deposit wars in Hong Kong and the dollar shortages in Bangladesh show that the lesson about funding mismatches never goes out of date.
+
+That is all for today's Bank Credit Briefing. Royal Bank, T D and C I B C report after this episode was produced, and markets move fast, so please check your terminal for late news before acting on anything you heard here. Thanks for listening, and have a good Thursday.
