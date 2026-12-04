@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-04.mp3",
+  "title": "Friday 04 December: Encryption scare hits banks",
+  "desc": "An encryption scare knocks European bank shares, UniCredit meets all conditions for its Commerzbank offer and seeks no-confidence votes on the board, and Canada's big three close the year with misses at RBC and TD and a beat at CIBC.",
+  "date": "2026-12-04",
+  "pub": "Fri, 04 Dec 2026 05:14:18 +0000",
+  "bytes": 11068230,
+  "dur": 1383
+ },
+ {
   "file": "Bank_Briefing_2026-12-03.mp3",
   "title": "Thursday 03 December: Intesa clears Siena hurdle",
   "desc": "Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.",
@@ -115,14 +124,5 @@
   "pub": "Tue, 17 Nov 2026 05:03:18 +0000",
   "bytes": 11260282,
   "dur": 1407
- },
- {
-  "file": "Bank_Briefing_2026-11-16.mp3",
-  "title": "Monday 16 November: New World tests its banks",
-  "desc": "New World Development's deeply discounted rights issue and bank loan extension, record first halves and buybacks at the Japanese megabanks, and the Fed's warning on nearly one trillion dollars of bank exposure to the AI build-out.",
-  "date": "2026-11-16",
-  "pub": "Mon, 16 Nov 2026 05:24:15 +0000",
-  "bytes": 11439795,
-  "dur": 1429
  }
 ]

@@ -1,0 +1,109 @@
+Good morning, and welcome to the Bank Credit Briefing for Friday the fourth of December. Banks in Europe, the U S and Asia, through a credit lens, and the markets around them.
+
+Here are the headlines. An encryption scare hit bank shares on Thursday, as the U S National Security Agency urged a faster move to quantum-resistant codes and Europe's big lenders led the losers. UniCredit says every condition of its Commerzbank offer is met, and it now wants confidence votes on all seven of Commerzbank's management board. Canada's big three closed their year with misses at Royal Bank and T D, and a beat at C I B C. And the U S ten-year sits near five point oh nine percent, with the November jobs report due this afternoon, five days before an expected Fed hike.
+
+Later in the show: the I P O watch, with a Hong Kong debut where retail was two thousand times covered and institutions were not, our F T review, the cross-asset wrap, a couple of market anecdotes, and a day in twenty eighteen when bank stocks taught everyone about the yield curve.
+
+Let us start with the story that moved the sector.
+
+On Thursday, European bank shares fell while the wider market finished flat. The Stoxx six hundred closed up about a tenth of a percent, but UniCredit lost about two and a half percent, Deutsche Bank about two and a half, Intesa Sanpaolo about one point six, Santander about one and a half, B B V A just over one, B N P Paribas about one, and I N G just under one. In New York, J P Morgan was down more than one percent in the afternoon and Citi slipped too.
+
+The trigger was cryptography, not credit. Earlier this week Anthropic published research crediting an unreleased Claude model with a theoretical attack on the lattice mathematics behind post-quantum encryption, the very standards banks and governments are now adopting. On Wednesday the N S A urged agencies and suppliers to speed up their move to quantum-resistant systems, and a group of large tech companies backed the call. On Tuesday, the head of the Bank of England's Prudential Regulation Authority, Katharine Braddick, told M Ps that banks and insurers should have contingency plans for A I-driven threats to encryption. Lloyds' chief executive said he saw no immediate security concern.
+
+Let us keep proportion. Officials and the new review group set up to assess the claim say the attack falls short of breaking current standards. Nobody has shown that online banking is exposed today. What has changed is the timetable. Global authorities had pencilled in twenty thirty-five for the financial sector's migration, with the most critical systems protected by twenty thirty-one. One estimate puts the bill for global banks at about twenty-five billion dollars on a compressed schedule, against roughly twelve billion for an orderly one.
+
+The credit read. This is an operational-risk and cost story, not a solvency story. Twenty-five billion dollars spread across the global system is a rounding error against annual pre-provision profits. But three things matter for bond investors. First, supervisors now have a reason to ask for evidence of migration plans, and supervisory findings on I T resilience can feed into Pillar two scores. Second, technology budgets get re-prioritised, which pressures cost-income targets in twenty twenty-seven. Third, and most important, this is tail risk that rating agencies cannot model, so it argues for a slightly higher risk premium in the names with the oldest legacy systems. I would not chase the equity sell-off into senior spreads. If anything, Thursday was a reminder that the sector's beta to headlines is high when shares sit near record valuations.
+
+Now to Germany, and the endgame at Commerzbank.
+
+UniCredit said on Thursday that every regulatory clearance and condition of its exchange offer for Commerzbank has been satisfied. The final piece was the Polish regulator's approval of the indirect change of control at m Bank. New UniCredit shares should be credited to custodian banks by Monday the seventh. On settlement, UniCredit's stake rises from about twenty-eight percent to about forty-six point three percent of Commerzbank's share capital.
+
+At the same time, UniCredit has widened its request for an extraordinary general meeting. It now wants separate votes withdrawing confidence from each of the seven members of Commerzbank's management board. Reports say Commerzbank has agreed to call the meeting for February. UniCredit says it has not yet decided how it will vote on the individual motions, which is a polite way of keeping the pressure on. Commerzbank shares were about two percent lower on Thursday evening.
+
+What does it mean for credit? At forty-six percent, UniCredit does not own Commerzbank, but in practice it will control the agenda. For Commerzbank bondholders, the main risk has shifted from deal risk to integration and governance risk. A no-confidence vote does not remove a German management board by itself, but it makes the board's position hard to sustain. Expect Commerzbank's senior non-preferred and tier two to trade more and more off UniCredit's curve, which helps the subordinated paper. Watch three things: whether UniCredit seeks a domination agreement, how Berlin reacts with its remaining stake, and what the E C B says about the group's combined capital and M R E L. For UniCredit's own paper, the question is the pro forma core equity tier one ratio once Commerzbank is consolidated, and whether distributions slow. So far, management has said they will not.
+
+Time for results. Canada's banks closed fiscal twenty twenty-six yesterday.
+
+Royal Bank of Canada reported adjusted earnings per share of four dollars and thirteen cents, up seven percent on the year, but one cent short of consensus. Revenue of eighteen point two five billion Canadian dollars was about three hundred million light. Full-year net income was a record twenty-three point one billion, up thirteen percent. Adjusted return on equity was seventeen point one percent. Credit was the good part: provisions on loans fell to thirty-three basis points, down three from the previous quarter. The dividend rose by thirteen cents. The credit takeaway: a revenue miss driven by softer capital markets and wealth, not by credit. Royal Bank remains one of the highest-quality senior names in the market.
+
+T D reported adjusted earnings per share of two dollars and forty-four cents, against about two forty-six expected, a rare miss. Provisions rose to about one point oh five billion Canadian dollars, from nine hundred and seventeen million in the third quarter, mostly in Canadian retail. Core equity tier one ended at fourteen percent, down thirty basis points, as T D bought back about fifteen million shares, and still a full point above its thirteen percent target. The dividend went up four percent. The credit takeaway: rising Canadian retail provisions are the line to watch as unemployment and mortgage resets bite, but T D still carries a big capital cushion while it works through its U S anti-money-laundering remediation.
+
+C I B C was the outlier. Adjusted earnings per share of two dollars and fifty-eight cents beat estimates of about two fifty-two to two fifty-four, helped by lower provisions and higher net interest income, although revenue of eight point one eight billion was below forecasts. Core equity tier one fell twenty basis points to thirteen point two percent, after buybacks and risk-weighted asset growth. For credit, thirteen point two percent is comfortable, but the trend in all three banks is the same: capital ratios drifting down as buybacks run. That is a choice, and a reversible one, which bondholders should welcome.
+
+And today, National Bank of Canada reports its fourth quarter, with a strategy update and a new segment split that separates personal banking, commercial banking and its Cambodian subsidiary, A B A Bank. Consensus is about three dollars and twenty-seven cents a share.
+
+Now to the regulators.
+
+Beyond the encryption warnings, two items. In Washington, the Fed's Michelle Bowman said earlier this week that the final U S Basel capital rules will land before year-end. The expectation is a far lighter version than the original endgame proposal, which would free capital at the big six U S banks and support buybacks. For bondholders, lighter rules are mildly negative at the margin, because the cushion shrinks, but the effect is gradual and the banks already run well above minimums.
+
+And in the Gulf, U S authorities have proposed cutting the United Arab Emirates branches of Pakistan's United Bank Limited off from the U S financial system, over alleged transactions linked to Iranian networks. The bank says it has launched an internal investigation. It is not one of our names, but it is a reminder that correspondent banking access is the real sanction, and that sanctions enforcement on Iran-related flows has become more aggressive.
+
+Now a quick European round-up.
+
+In France, the bond market had a good week. The ten-year O A T yield fell about eleven basis points on Wednesday and eased further on Thursday, to around four point five eight percent. The spread over Bunds is somewhere between one hundred and twenty-four and one hundred and twenty-eight basis points, depending on the source, its tightest since early October and about fifty basis points inside the October peak. The driver is politics: polls showing David Lisnard, the pro-business mayor of Cannes, gaining in the race for twenty twenty-seven. One poll by Ifop put him at fifteen percent in the first round. For French banks, B N P Paribas, Credit Agricole, Societe Generale and B P C E, the sovereign spread is the single biggest driver of their senior spreads. A tighter O A T spread helps funding costs directly. But this is a poll-driven rally, and his program, with two hundred billion euros of promised savings, is not yet detailed. I would treat it as a relief move, not a regime change.
+
+In Italy, the B T P-Bund spread hovered just around one hundred basis points, about ninety-eight at the close on one source and a touch above one hundred on another. That is close to the tightest in years, and it keeps the tailwind behind Italian bank spreads, including Monte dei Paschi, where Intesa's offer runs to the twenty-second of January.
+
+Now to the U S round-up.
+
+The big U S banks have no results in the window. Their shares slipped with the encryption headlines, and the story for them this week is rates. The ten-year Treasury closed at about five point oh nine percent on Thursday, the thirty-year near five point four three, and the two-year about four point eight seven. Markets put the odds of a quarter-point Fed hike on Wednesday the ninth at well over ninety percent. Today's payrolls report, at half past one London time, is expected to show only about eighty to ninety thousand jobs added in November, with unemployment at four point one percent. A D P was weak, at seventy-six thousand. A strong print, say above one hundred and fifty thousand with firm wages, would revive talk of a half-point move. For U S banks, a positive and steepening curve supports net interest income, but higher long rates keep unrealised losses on securities books in focus, and that matters most for the regionals.
+
+Now to Asia.
+
+In Japan, Mizuho pays its interim dividend today, one hundred yen a share, and has lifted its full-year dividend forecast to two hundred yen from one hundred and fifty. Through a trust, it spent about thirty-five billion yen buying back shares in late November, within a program of up to two hundred billion yen running to the end of February. M U F G is expanding its Japanese equities alliance with Morgan Stanley, focusing on principal trading and equity financing, and it has chosen Amazon Web Services as a main A I provider. For credit, Japanese megabanks are in rude health: higher domestic rates are lifting margins, and shareholder returns are rising. The risk to watch is the yen. Dollar-yen near one hundred and sixty-one keeps the possibility of intervention alive, and a sharp yen move hits their foreign bond portfolios.
+
+In India, unions at state-owned banks staged a one-day strike on Thursday against the planned sale of a majority stake in I D B I Bank to Fairfax Financial. Services were disrupted at I D B I branches, while State Bank of India was largely unaffected. For credit, the sale is a step toward privatisation, which is good for I D B I's standalone profile, but the politics remain noisy.
+
+Overnight, Asian markets were mixed. Tokyo's Nikkei traded around sixty-one thousand, with early moves either side of flat after a strong Thursday, and Korea's Kospi rose about three percent on Thursday. Hong Kong's Hang Seng was slightly lower, around twenty-two thousand four hundred. For Hong Kong banks, the important point is property and H I B O R, and there was no new data this morning.
+
+Time for the I P O watch.
+
+In the U S, nothing priced this week, as expected with the Fed meeting ahead. The story is still Anthropic, which listed on Nasdaq in November at eighty-three dollars a share, the largest I P O ever. On Thursday the shares jumped about nine percent to a record of one hundred and twenty-two dollars and eighteen cents, roughly forty-seven percent above the issue price. For the underwriters, it is a fee and league-table year to remember, but the debate about whether banks priced the big deals of twenty twenty-six too cautiously will not go away. Next week, watch the lock-up expiry on SpaceX on Tuesday the eighth, which can put pressure on the share price.
+
+In Hong Kong, Changzhou Microintelligence debuted on Friday. It sold about thirty-seven point three million shares at twelve dollars and seven cents, the bottom of the range, raising about four hundred and fifty million Hong Kong dollars. The retail tranche was oversubscribed more than two thousand five hundred times. The international tranche was only about a third covered. The shares opened up about ninety percent and were about twenty percent higher, at fourteen dollars and fifty cents, by the midday break. Why it matters: Hong Kong's I P O market has cooled since October, with several recent debuts closing below their offer price. Pricing at the bottom of the range, with weak institutional demand, tells you where the professional money stands. Next week, two smaller listings, S S I New Material and Yuen Kee Food, are expected on Monday the seventh, and Hefei Kuxin Microelectronics on the eighth.
+
+In India, Encube Ethicals is taking subscriptions until the seventh, at a price band of six hundred and twenty-five to six hundred and fifty-seven rupees.
+
+Looking ahead. Today: the U S jobs report and National Bank of Canada's results. Monday the seventh: settlement of UniCredit's Commerzbank offer. Tuesday the eighth: the SpaceX lock-up expiry, and the start of the Goldman Sachs financial services conference, where the U S chief executives traditionally guide on the fourth quarter. Wednesday the ninth: the Fed decision. The seventeenth: the E C B and the Bank of England. The eighteenth: the Bank of Japan. And the twenty-second of January: the end of the acceptance period for Intesa's offer for Monte dei Paschi.
+
+Now, our F T review.
+
+A word of transparency first. Our tools could not reach the F T's own pages this morning, so I cannot give you a full list of today's stories. What follows is what we could verify of the F T's coverage through syndication and reports this week. Check your F T app for the overnight run.
+
+First, the F T Global Banking Summit in London on Wednesday. The headline came from Goldman Sachs's Rob Kaplan, who told the conference that the recent widening in credit spreads is healthy, as investors start to price in risks from A I disruption and rising leverage. For a credit investor, that is a useful signal from the sell side. The large banks are comfortable with a bit more risk premium, because it brings discipline to the private credit and data-centre lending boom that they finance on the other side.
+
+Second, from the same summit, a panel on tokenisation. The view was that A I and tokenisation will change how financial services work, but that there is little real demand today for tokenised private credit or real assets. Take that as a reality check on one of the industry's favourite themes.
+
+Third, a theme the F T has been running in recent days: banks winning back market share from private credit lenders. Bank of America data cited in the paper show almost thirty billion dollars of private debt refinanced into broadly syndicated loans across more than seventy deals this year. For bank credit, it matters in two ways. Leveraged finance fees are recovering, which supports investment banking revenue. And it suggests the private credit market is less of a one-way threat to bank lending than it looked two years ago.
+
+Fourth, and briefly, the F T's sister title The Banker handed out its Bank of the Year awards this week, with Alpha Bank named for Greece. Not a credit event, but Greek banks' journey from bailouts to awards is one of the better recovery stories in European bank credit.
+
+Finally, the French bond rally and the encryption scare, which we covered earlier, were also prominent in the paper's markets coverage this week.
+
+Now the cross-asset wrap.
+
+Rates. The U S ten-year closed near five point oh nine percent, the thirty-year near five point four three. Bunds are around three point three percent, gilts around five point two four percent. So what for banks: a positive curve helps margins, but long-end yields this high keep the pressure on securities portfolios and on commercial property valuations.
+
+Spreads. The O A T-Bund spread has tightened to the mid one hundred and twenties, and the B T P-Bund spread sits near one hundred. U S high-yield spreads tightened over the past week, according to one tracker, after a widening in November. I do not have verified closing levels for i Traxx or C D X this morning, so direction only: calmer. So what: sovereign spreads are doing the heavy lifting for French and Italian bank paper.
+
+Currencies. The dollar index pushed above one hundred and five for the first time since March twenty twenty-five. The euro is around one point oh eight one seven against the dollar, and dollar-yen near one hundred and sixty point eight. So what: a strong dollar tightens global dollar funding conditions at the margin, and yen weakness keeps Tokyo's intervention risk in play.
+
+Commodities. Brent fell about two and a half percent to just under ninety-three dollars a barrel. Gold jumped about two and a half percent to around three thousand seven hundred and seventy dollars an ounce for the February contract, a classic haven move on the encryption scare. Bitcoin fell about twelve percent to around fifty-two thousand dollars.
+
+Equities. The S and P five hundred fell early on Thursday and then recovered to finish near seven thousand four hundred, led by cybersecurity names, while European banks underperformed.
+
+My view, and it is a view: Thursday showed a market that is calm on credit, nervous on technology, and fully priced for a Fed hike. Sovereign spreads in Europe are tightening for political reasons, which supports bank paper. But the encryption scare showed how fast an operational story can move bank equities. For bondholders, the message is to stay up in quality and to be paid properly for subordination, especially in names where the I T estate is old.
+
+Now, a couple of market anecdotes.
+
+The first is about bitcoin. An asset built entirely on cryptography fell about twelve percent in a day on a research paper about cryptography. The catch is that the paper concerned the lattice-based schemes designed for the post-quantum future, not the elliptic-curve signatures that bitcoin actually uses. It is a good illustration of how markets trade the headline before they read the footnote.
+
+The second is from the Hong Kong debut. Retail investors asked for more than two thousand five hundred times the shares on offer, while the institutional book was barely a third covered. Usually, the professionals crowd the book and the public gets scraps. Here, it was the opposite, and the deal still priced at the bottom of the range. When the smart money and the retail money disagree that much, pay attention to the price, not the headlines.
+
+And this day in market history.
+
+On the fourth of December twenty eighteen, the Dow Jones fell about eight hundred points, or around three percent, in one of the worst sessions of a brutal quarter. The trigger was a combination of trade-war worries and a bond market signal: part of the U S Treasury curve, between the two-year and the five-year, had just inverted for the first time in more than a decade. Banks led the fall. Bank of America, Morgan Stanley, Citigroup and Wells Fargo each lost more than four percent, as investors worried that a flat or inverted curve would squeeze net interest margins and signal recession.
+
+The lesson for today. Back then, the curve was flattening and banks suffered. Today, the U S curve is positive, with the ten-year about twenty basis points above the two-year, and the Fed is hiking rather than preparing to cut. That is a better mix for bank margins. But twenty eighteen also showed how quickly the market can reprice bank earnings on the shape of the curve alone. If next week's hike is followed by a hawkish message and long-end yields fall, the curve could flatten again, and bank shares would feel it first.
+
+That is all for today's Bank Credit Briefing. Thanks for listening. Please check your terminal for late news, especially the U S jobs report this afternoon and National Bank of Canada's results. Have a good weekend, and we will be back on Monday.
