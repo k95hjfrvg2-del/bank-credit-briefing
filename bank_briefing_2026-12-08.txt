@@ -1,0 +1,113 @@
+Good morning, and welcome to the Bank Credit Briefing for Tuesday, the eighth of December. The last twenty-four hours on the big banks of Europe, America and Asia, read through a credit lens. Let's get into it.
+
+Here is what matters this morning. First, the A I financing trade is wobbling again. Nvidia's late quarterly filing is due by Wednesday, tech led Wall Street lower, and the banks that lend to data centres are quietly trimming what they hold. Second, Standard Chartered's digital shutdown has now run into a third day in some markets, with mobile apps back but online banking still dark in Singapore, Hong Kong and India. Third, the Fed decides tomorrow evening, London time, with a quarter-point hike close to fully priced and the Treasury ten-year sitting around five per cent. And fourth, Japan: growth revised into contraction, the yen near one hundred and sixty to the dollar, and a regulator opening the door to foreign lenders and credit funds.
+
+Later in the show: the regulators, our round-ups from Europe, America and Asia, the I P O watch, our review of what the F T has been running, then the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start with A I credit.
+
+Nvidia said late last week that it could not file its quarterly report with the S E C on time, the first late quarterly filing since two thousand and six. Its board has opened an independent investigation. The shares fell almost eight per cent on Friday, after their worst month since twenty twenty-two. The filing should arrive by Wednesday, the same day as the Fed. On Monday, tech took the S and P five hundred and the Nasdaq lower again, and the selling followed into Asia before fading.
+
+Why does a chipmaker's paperwork matter for bank credit? Because the whole data-centre build-out is being financed on the assumption that the demand chain is sound, and Nvidia sits at the top of that chain. Any doubt about governance at the top feeds straight into the risk premium lenders demand further down, on construction loans, on leases and on the private credit and securitised structures behind them.
+
+And lenders are already acting. Over the past two weeks, H S B C was reported to have sold around three hundred million dollars of its slice of the eighteen billion dollar construction loan for Oracle's Project Jupiter campus in New Mexico, at roughly eighty-five cents on the dollar. Société Générale was reported to be looking for buyers for about three hundred million dollars of financing tied to two Oracle-linked projects, and I N G to be auctioning around half a billion dollars of data-centre loans. In Singapore, the deadline for banks to commit to a two point four billion dollar loan for the K K R-backed operator S T T G D C has slipped from the fourth to the eighteenth of December, as banks take longer over their credit work.
+
+The credit read-across. None of this is a default story. These are banks repricing construction and concentration risk and moving it off balance sheet, which is what a prudent originate-to-distribute model should do. But the clearing price is now visibly below par, which becomes a mark for everyone still holding the paper. And the exposure does not vanish, it migrates, often to private credit funds that borrow from banks. The question for every bank at year-end is how much data-centre risk sits in back leverage and fund finance, not just in the loan book. M U F G, a lead arranger in the sector, said last week it is reviewing its A I exposure for concentration risk. Expect more of that language in January.
+
+Now to Standard Chartered.
+
+On Friday, the fifth, Standard Chartered suspended internet and mobile banking across markets in Asia and Africa, citing a group decision to add cybersecurity controls. Mobile banking came back in eleven markets by Monday, according to local reports, but online banking was still unavailable in India, Hong Kong and Singapore. Bloomberg reported the shutdown followed attempted cyberattacks, while noting it is unclear whether any attempt breached the bank's defences. The bank has not confirmed an attack or a breach, and has given no time for full restoration. The Singapore regulator is following up on the root causes.
+
+For credit, this is an operational risk event, not a solvency event. But the longer it runs, the more it matters. Regulators can impose remedial plans, operational risk capital add-ons or limits on new business, as Singapore did with D B S after its outages in twenty twenty-three. Transaction banking clients, the core of Standard Chartered's franchise and deposit base, value reliability above almost anything. And a confirmed breach would bring fines and litigation. We would expect little movement in senior and tier two spreads for now, but it is one to watch this week.
+
+Now to the reporting calendar. We checked the diaries, and none of the banks on our watchlist reports results today, Tuesday. It is the quiet season between third-quarter numbers and the January round. The Canadian banks closed their fiscal year last week: T D's fourth-quarter net income rose to around four point two billion Canadian dollars, five of the big six raised dividends, and the market's focus was on rising mortgage arrears. Solid earnings with a slow build in consumer delinquencies is the North American pattern into twenty twenty-seven.
+
+The diary item this week is the Goldman Sachs U S financial services conference tomorrow, Wednesday. Wells Fargo's Charlie Scharf, U S Bancorp's Gunjan Kedia and B N Y's Robin Vince are among the speakers. Mid-quarter updates there often carry guidance on fourth-quarter net interest income, trading and investment banking fees.
+
+To the regulators and supervisors.
+
+In Washington, the Fed Board meets in open session on Thursday, the tenth, to discuss and possibly vote on the final rules for the Basel three endgame and a rework of the standardised approach. The joint proposal from March is widely read as capital-reducing for the largest banks. For bondholders, that means more room for buybacks and a thinner equity cushion beneath senior and preferred paper. Elsewhere, the F D I C has ended its consent order against the fintech partner Cross River Bank, and the O C C now lets banks invest in fintechs through venture funds: a lighter supervisory touch all round. Hanging over the card lenders, the White House's call for a one-year ten per cent cap on card rates remains on the table.
+
+In Tokyo, an advisory panel to the Financial Services Agency has broadly backed a draft that would make it easier for overseas banks and debt funds to finance Japanese companies. The main change would let qualifying foreign institutions and funds join syndicated loans arranged by Japan-licensed lenders without a local office, and would lighten registration for lenders to sophisticated corporate borrowers. It would not allow open-ended direct lending. The motive is demand: Japanese companies need large amounts of foreign currency for overseas acquisitions, and the authorities worry the megabanks cannot carry it all on their own balance sheets.
+
+For credit, this is an opening for private credit in a market that has been almost entirely bank-intermediated. In the near term it is mildly helpful for the megabanks, because it gives them a deeper pool of participants to distribute big-ticket loans to, which eases single-name concentration. Over time, it is competition for the best corporate assets.
+
+And in Seoul, banks' lending to card companies, capital firms and other non-bank lenders has topped one hundred trillion won for the first time. It is a reminder that bank exposure to non-bank finance is rising everywhere, not just in America.
+
+Now the Europe round-up.
+
+European shares were steady on Monday, with banks the best-performing sector in the morning, up around half a per cent, led by Banco B P M and Société Générale, up about two and a half and two per cent. We could not find a single catalyst for either; Banco B P M continues to trade on the Crédit Agricole proposal to fold its Italian business into the bank, with a possible closing in the second half of twenty twenty-seven.
+
+In Germany, Monday was the deadline for UniCredit to deliver its new shares to Commerzbank investors who tendered into the exchange offer, at zero point four eight five UniCredit shares per Commerzbank share. On settlement UniCredit expects to hold roughly forty-six per cent of the share capital. The boardroom fight continues: UniCredit wants an extraordinary meeting to replace most of the shareholder representatives on the supervisory board, and has added no-confidence votes against all seven management board members to the agenda, at a meeting expected in February. For Commerzbank bondholders, the trajectory towards subsidiary status within a larger, more diversified group is credit-positive; the transition, with a hostile board and a resolution strategy to redraw, is the risk.
+
+In France, the spread of ten-year O A Ts over Bunds has tightened to around one hundred and twenty-eight to one hundred and thirty basis points, the tightest since early October and some fifty basis points inside the late-October peak. The market is looking for a twenty twenty-seven budget to pass before the thirty-first of December deadline, possibly by the constitutional route that bypasses a vote and invites a no-confidence motion. For French bank senior and covered bonds, which trade off the sovereign, every basis point of O A T tightening helps. The risk is a failed budget and a special law, which would put the spread back in play into January.
+
+In Britain, reports say Barclays is cutting around five thousand jobs. And the E C B meets on the seventeenth, with a quarter-point hike priced as close to certain: good for euro area bank margins a while longer, harder on commercial real estate and mid-sized corporate borrowers.
+
+Now the U S round-up.
+
+American bank stocks followed the market lower on Monday, as the A I selling hit risk appetite. Mortgage rates were broadly flat as lenders wait for the Fed. The two-year Treasury yield fell around seven basis points after a negative payrolls print on Friday, yet the market still treats tomorrow's hike as all but done, from three point seven five to four per cent. A Fed hiking into a negative jobs number is an unusual combination, and for the banks it means higher-for-longer funding costs at the same time as a weakening consumer. That is the combination that tends to show up first in card and auto charge-offs.
+
+Now to Asia.
+
+Tokyo opened weak, with the Nikkei down almost one per cent early on as Wall Street's tech slide carried over, but it recovered to trade around fifty-nine thousand six hundred, roughly flat to slightly higher, while the broader Topix lagged. Japan's third-quarter G D P was revised to a contraction of zero point eight per cent annualised, but the market still expects the Bank of Japan to hike when it meets on the seventeenth and eighteenth. The ten-year J G B yield fell several basis points to around two point seven per cent, and dollar-yen held near one hundred and sixty point two, close to the level where the Ministry of Finance has intervened before.
+
+For the Japanese megabanks, the steeper yield curve and a likely hike remain supportive for margins. M U F G, S M B C and Mizuho all raised their full-year profit targets in November, and M U F G and S M B C have more than four hundred billion yen of buybacks under way between them. The risk is the one we discussed at the top: they are among the biggest arrangers of A I and data-centre debt globally.
+
+Chinese shares led the region on Tuesday. The People's Bank of China has kept its loan prime rates unchanged for eighteen months, and there is no sign of relief for bank margins, which remain near record lows. In Australia, the Reserve Bank held its cash rate at four point eight five per cent and said policy must stay restrictive for some time, which keeps funding costs high for the big four but supports their margins.
+
+Time for the I P O watch.
+
+In Hong Kong, Hefei Kuxin Microelectronics, a chip designer from Anhui province, more than doubled on its debut on Tuesday. The shares opened at two hundred and sixty-one point six Hong Kong dollars, ninety-nine per cent above the offer price of one hundred and thirty-one point two, and were up as much as one hundred and nine per cent in early trading. The deal raised four hundred and fifty million Hong Kong dollars, about fifty-seven million U S dollars. We have this from a single report, so treat the intraday figures as indicative. Why it matters: strong demand for Chinese semiconductor stories is keeping Hong Kong's small and mid-cap I P O pipeline open, and fees flowing to the Chinese brokers and the international banks on those deals.
+
+Also in Hong Kong, the hot-pot ingredients maker Yuen Kee Food listed on Monday. It opened three per cent higher but slipped back to its offer price of twenty-four point four eight Hong Kong dollars by the midday break. And Chinese apparel brand Tanboer opened its books on Monday, offering shares at nine to eleven Hong Kong dollars to raise up to around six hundred and thirteen million Hong Kong dollars, roughly seventy-eight million U S dollars, with a listing expected on the fifteenth.
+
+In New York, it is a quiet week. The calendars show no operating-company I P O scheduled to price between the sixth and the thirteenth, only blank-cheque companies, such as Research Alliance Corp Five, which raised sixty-two million dollars last week. The shadow over the market is still November's record deal, Anthropic, priced at eighty-three dollars a share to raise about eighty-one point three billion dollars; one report says it joins the Nasdaq one hundred on the twenty-first of December. For the underwriting banks, that single deal will show up in fourth-quarter equity capital markets fees in January.
+
+Looking ahead.
+
+Tomorrow, Wednesday, the Fed decision, with a quarter-point hike to four per cent priced near certain, plus Nvidia's delayed filing and the Goldman Sachs financials conference. Thursday, the Fed Board's open meeting on the capital rules. Tuesday the fifteenth, Tanboer's listing in Hong Kong. Thursday the seventeenth, the E C B, expected to hike by twenty-five basis points, and the Bank of Japan meets on the seventeenth and eighteenth. The eighteenth is also the new commitment deadline on the Singapore data-centre loan. And the thirty-first of December is the French budget deadline.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A word on method. The F T's own site was not reachable for us this morning, so this is our paraphrase of the F T's reporting as relayed by other outlets and by the Reuters digest of its headlines, and some of it dates from the past week rather than the past day.
+
+First, U K housing credit. The F T reported that the big three trade credit insurers, Allianz Trade, Coface and Atradius, have told brokers they are winding down existing policies that cover suppliers to the housebuilder Vistry. This comes after Vistry warned of full-year adjusted pre-tax losses above three hundred and forty-five million pounds and announced a five hundred million pound equity raise. Vistry says it is not aware of any supplier walking away, and at least one insurer is still writing cover. Why it matters: trade credit insurers are often the first to pull back, ahead of banks and bond markets. For U K lenders, housebuilder exposure is modest, but it is a live signal on the health of the construction and building-materials supply chain, and on the outlook for development finance.
+
+Second, sanctions compliance. The F T has been investigating A7, the Kremlin-backed payments network built to get around sanctions. Its reporting says the network moved several billion dollars through the global banking system, including at least two billion dollars of foreign-currency revenue from traders linked to Rosneft. On Monday, other outlets picked up a further F T report that A7 discussed a deal with Ghana to swap gold for Russian oil. Why it matters: correspondent banks, especially in Europe and the Gulf, are the pipes these schemes use. Sanctions breaches are among the few events that can still produce a ten-figure fine, and supervisors are watching closely.
+
+Third, the A I loan sell-off we led with. It was the F T that reported Société Générale was seeking buyers for around three hundred million dollars of financing tied to Oracle-linked data centres in Wisconsin and Texas. Separately, the French bank has said it has passed on more than half of this year's data-centre lending to investors, and described it as a stop-loss on concentration, not a view on credit quality. Why it matters: it shows the European banks are using distribution to cap their A I exposure, and it is a useful question to put to every arranger.
+
+Fourth, the turf war with private credit. The F T reported recently that banks are winning back corporate lending share from private credit managers, with the American super-regionals driving growth in commercial and industrial loans this year. Put that next to Blackstone's flagship private credit fund, where withdrawal requests eased to around nine per cent of shares in the fourth quarter from about ten, and the picture is of a private credit industry still growing, but with retail money less patient and banks more willing to compete on price. For bank credit, more lending means more risk-weighted assets, but at better terms than five years ago.
+
+Fifth, Westminster. The Reuters digest of this morning's F T leads on a vote in the Commons on Monday night: by three hundred and ninety-seven votes to one hundred and sixteen, M Ps passed a bill that lets Britain copy new E U rules onto the U K statute book with little parliamentary scrutiny. The scope for financial services is not yet clear from what we can see. But for U K banks, a general shift towards dynamic alignment with Brussels would be the opposite of the post-Brexit divergence the Treasury promised in the City, and is worth watching for its effect on the timing of the U K's own Basel rules.
+
+And one line on the F T's weekend story that everyone is still talking about: senior bankers, Jamie Dimon among them, resent paying the A I labs to fix the cyber weaknesses those same models expose. Standard Chartered's week gives it fresh weight.
+
+Now the cross-asset wrap.
+
+Rates. The Treasury ten-year is sitting around five per cent and the two-year around four point eight, after a seven basis point rally at the front end following the weak jobs data. So what for banks: the curve is positively sloped, which supports net interest income, but five per cent long yields keep unrealised losses on securities books in the headlines.
+
+In Europe, Bunds yield around three and a quarter per cent and O A Ts around four and a half, with the spread near one hundred and thirty basis points. Japanese ten-year yields are around two point seven per cent. So what: French bank funding costs are easing at the margin, and Japanese banks get a steeper curve.
+
+Credit. A I-linked investment grade debt has been widening against the rest of the market, with one measure of the gap at its widest since twenty sixteen. So what: the A I discount is now a distinct factor, and the biggest arrangers will be asked about it.
+
+F X. The dollar index is around one hundred and four and a half, slightly softer after the jobs data. Dollar-yen is near one hundred and sixty, in intervention territory. Euro-dollar is holding around one point zero eight. So what: a sudden yen reversal would hit carry positions and could move Japanese banks' foreign securities books.
+
+Commodities. Brent is around ninety-two to ninety-three dollars a barrel, after reported attacks on tankers off Fujairah. Gold is around three thousand seven hundred and eighty dollars an ounce. So what: oil above ninety keeps headline inflation sticky, which is why both the Fed and the E C B are still hiking.
+
+Equities. The S and P and the Nasdaq fell on Monday on the A I worries, while European banks held up better than tech.
+
+Our view, and it is a view: the market is being asked to price two hiking central banks, a late filing at the world's most important chipmaker, and an oil shock, all in the same week. Through that, bank credit has been the calm corner, because the core earnings engine, margin, is helped by exactly the higher rates that are hurting everything else. The vulnerability is concentrated in one place: the A I lending chain. That is where we would look for the first crack, not in the core capital of the big banks.
+
+Now, some market anecdotes.
+
+First, the bitcoin weekend. A drop to just above forty thousand eight hundred dollars, the lowest since January twenty twenty-four, then a rebound to around forty-eight thousand on Monday. For a market that boasts of trading around the clock, a reminder that weekend liquidity is thin and the moves are violent.
+
+Second, Nvidia's late filing is its first since two thousand and six. That earlier delay came during the wave of stock-option backdating reviews that swept Silicon Valley. This time, according to C N B C, the investigation centres on a former head of sales and a relationship with a customer. Different decade, same lesson: governance questions at the top of a hot sector get priced fast.
+
+This day in market history.
+
+On the eighth of December nineteen ninety-one, the leaders of Russia, Ukraine and Belarus met in a hunting lodge in the Belovezha forest and signed the agreement that declared the Soviet Union had ceased to exist. The formal dissolution followed later that month. For markets, it opened a decade of transition that included the voucher privatisations, the loans-for-shares deals, and eventually the Russian default of nineteen ninety-eight, which brought down Long-Term Capital Management.
+
+The link to today: financial plumbing follows political change. The sanctions-busting money that A7 pushes through correspondent banks, which we covered in the F T review, is a late chapter of a story that began in that forest lodge.
+
+That's the Bank Credit Briefing for Tuesday, the eighth of December. Tomorrow, the Fed, Nvidia's filing and the Goldman conference. As always, check your terminal for anything that has broken since we recorded. Thanks for listening, and have a good day.
