@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Tuesday 08 December: AI lending chain wobbles</title>
+   <description>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</description>
+   <itunes:summary>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-08.mp3" length="11443975" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-08</guid>
+   <pubDate>Tue, 08 Dec 2026 05:20:34 +0000</pubDate>
+   <itunes:duration>00:23:50</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Monday 07 December: UniCredit settles Commerzbank offer</title>
    <description>UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.</description>
    <itunes:summary>UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-19</guid>
    <pubDate>Thu, 19 Nov 2026 05:07:00 +0000</pubDate>
    <itunes:duration>00:23:41</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Wednesday 18 November: Deutsche Bank files leak</title>
-   <description>Leaked files hit Deutsche Bank shares, ING and SocGen sell data-centre loans as US chip curbs freeze a ByteDance-linked loan, and UBS looks set to lose its Swiss capital fight.</description>
-   <itunes:summary>Leaked files hit Deutsche Bank shares, ING and SocGen sell data-centre loans as US chip curbs freeze a ByteDance-linked loan, and UBS looks set to lose its Swiss capital fight.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-18.mp3" length="11701438" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-18</guid>
-   <pubDate>Wed, 18 Nov 2026 05:07:01 +0000</pubDate>
-   <itunes:duration>00:24:22</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

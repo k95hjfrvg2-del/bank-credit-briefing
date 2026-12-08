@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-08.mp3",
+  "title": "Tuesday 08 December: AI lending chain wobbles",
+  "desc": "Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.",
+  "date": "2026-12-08",
+  "pub": "Tue, 08 Dec 2026 05:20:34 +0000",
+  "bytes": 11443975,
+  "dur": 1430
+ },
+ {
   "file": "Bank_Briefing_2026-12-07.mp3",
   "title": "Monday 07 December: UniCredit settles Commerzbank offer",
   "desc": "UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.",
@@ -115,14 +124,5 @@
   "pub": "Thu, 19 Nov 2026 05:07:00 +0000",
   "bytes": 11371877,
   "dur": 1421
- },
- {
-  "file": "Bank_Briefing_2026-11-18.mp3",
-  "title": "Wednesday 18 November: Deutsche Bank files leak",
-  "desc": "Leaked files hit Deutsche Bank shares, ING and SocGen sell data-centre loans as US chip curbs freeze a ByteDance-linked loan, and UBS looks set to lose its Swiss capital fight.",
-  "date": "2026-11-18",
-  "pub": "Wed, 18 Nov 2026 05:07:01 +0000",
-  "bytes": 11701438,
-  "dur": 1462
  }
 ]
