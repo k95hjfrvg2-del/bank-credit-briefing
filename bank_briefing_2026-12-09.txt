@@ -1,0 +1,117 @@
+Good morning, and welcome to the Bank Credit Briefing for Wednesday, the ninth of December. The last twenty-four hours on the big banks of Europe, America and Asia, read through a credit lens. Let's get into it.
+
+Here is what matters this morning. First, it is decision day. The Fed announces this evening, London time, with a quarter-point hike all but fully priced, the Treasury ten-year sitting right around five per cent, and Nvidia's delayed quarterly filing due the same day. Second, Citigroup. The F T reported that U S regulators will not lift Citi's twenty-twenty consent orders this year, and the shares fell between two and three per cent. Third, the capital rules. Tomorrow the Fed Board meets in public to discuss, and possibly vote on, the final Basel three endgame and the G SIB surcharge, and Goldman's finance chief told a conference yesterday he expects the package to be roughly capital neutral. And fourth, Europe: bank stocks led the market higher on Tuesday, French lenders in front, while UniCredit now sits just short of half the votes at Commerzbank.
+
+Later in the show: our round-ups from Europe, America and Asia, the I P O watch, with a Hong Kong debut that more than doubled, what's coming up, our F T review, then the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start with the Fed.
+
+The Federal Open Market Committee ends its two-day meeting today. The decision lands at seven in the evening in London, followed by Chair Kevin Warsh's press conference. A twenty-five basis point hike, taking the funds rate to a range of four to four and a quarter per cent, is close to fully priced. CME FedWatch had it at around ninety-five per cent, and all ninety-three economists in the Reuters poll expect it. The odd part: November payrolls actually fell, by six thousand. The Fed is hiking into a softening labour market because inflation will not come down.
+
+What matters more than the hike is the path. Futures put roughly a two-in-three chance on another move in January, and Goldman Sachs economists expect one in March. So the dot plot tonight is the real event. On Tuesday, the two-year Treasury rose to about four point eight three per cent, the thirty-year to around five point three nine, and the ten-year traded either side of five per cent.
+
+The credit read-across. For U S banks, higher front-end rates are still helpful for asset yields, but the mix is getting less friendly. Deposit costs reprice, unrealised losses on securities books widen again, and commercial real estate refinancing gets harder. And a hawkish dot plot would test the A I financing trade, the other big event of the day.
+
+Because Nvidia's quarterly report is due today, inside the five-day extension it took last week. Recall: the company filed a late-filing notice, and said its board's investigation into chief executive Jensen Huang had uncovered material weaknesses in its financial reporting controls. It is also reviewing some shipments in Taiwan for compliance with U S export rules.
+
+Why it matters for bank credit: banks have spent the past month trimming their data-centre loan exposure, and secondary prices on some of the big construction loans have slipped below par. A clean filing today would calm that market. Any new surprise in the filing would widen the risk premium on every layer of A I financing, from construction loans to the private credit and securitised deals behind them.
+
+Now to Citigroup.
+
+The Financial Times reported on Tuesday that U S regulators have told Citi it has not made enough progress to have its consent orders lifted by year end. The orders date from twenty twenty, after the botched nine hundred million dollar payment to Revlon's lenders, and they cover risk management, data governance and controls. Lifting them needs both the Fed and the O C C. Citi said in response that the decision is entirely for its regulators, and that it has made significant progress. The shares fell between two and three per cent in the afternoon, to around one hundred and twelve dollars.
+
+The credit read. This is not a capital event. But it is a cost and an execution story. The remediation spending continues, management attention stays tied up, and the reported thirty-five billion dollar risk-weighted asset error from last month suggests the data problems are not yet behind the bank. For Citi senior and preferred holders, the spread impact should be modest; the real risk is that the turnaround story slips into twenty twenty-seven.
+
+Next, the U S capital rules.
+
+The Fed Board holds an open meeting tomorrow, Thursday, at ten in the morning in Washington, three in the afternoon in London. On the agenda: final rules revising risk-based capital requirements for the largest banks, effectively the Basel three endgame, and adjustments to the G SIB surcharge.
+
+At Goldman Sachs's own financial services conference on Tuesday, chief financial officer Denis Coleman said he expects the Basel three finalisation and the G SIB reforms to be roughly capital neutral for the firm, and talked up stronger capital returns into twenty twenty-seven.
+
+The credit read-across. A final rule that is neutral or slightly capital-releasing for the U S majors, at a time when Europe is implementing C R R three in full, widens the transatlantic gap in capital requirements. For bondholders of the U S banks, that is mildly negative at the margin: freed capital goes to buybacks, not to bigger buffers. For European banks, it sharpens the competitive pressure in markets businesses.
+
+Now to Europe.
+
+European banks led the market higher on Tuesday. By mid-morning, the sector was up about one point six per cent, with Société Générale up around three per cent and B N P Paribas up about two and a half. That followed a gain of around half a per cent on Monday, led by Banco B P M and SocGen. The Stoxx six hundred sits within about one per cent of last month's record. Traders are pricing close to a hundred per cent chance of a twenty-five basis point E C B hike on the seventeenth. That is the simplest explanation for the bid: higher rates for longer, with credit quality so far holding up, is still good for euro-area bank earnings.
+
+In Germany, UniCredit's grip on Commerzbank tightened. A regulatory filing on Monday showed UniCredit's total voting rights at forty-nine point six five per cent, up from thirty-seven point eight. About forty-six per cent is in shares, the rest through instruments.
+
+For credit, two points. First, with just under half, UniCredit effectively controls general meetings but is still far short of the seventy-five per cent needed for a domination agreement, a merger or a squeeze-out. So Commerzbank remains a separate issuer and a separate resolution entity for now, and its senior preferred and non-preferred bonds should keep trading on their own credit. Second, the end-game, a full merger with UniCredit's German unit, H V B, would leave Commerzbank paper inside a larger, more diversified group. That is, on balance, supportive for Commerzbank bondholders, and a mild negative for UniCredit's on concentration in Germany and integration risk.
+
+In Italy, one German financial site reports that Crédit Agricole's advisers are sounding out Banco B P M shareholders on the merger plan, with investors focused on valuation, control and the proposed special dividend, and that the B P M board is due to meet on the fifteenth. Treat that with some caution; it is a single source. The proposal itself is from November: fold Crédit Agricole Italia into B P M, lift the French stake to about forty-five per cent from just under thirty, offer a twenty per cent premium and a one billion euro special dividend. B P M's board pushed back on price. For credit, the key point is control without a mandatory offer. If it goes ahead, B P M bonds would sit inside a group with a strong French parent, which would support spreads. The one billion euro dividend is a small cost to capital.
+
+In the U K, gilts are the story for the banks: the two-year gilt pushed above five per cent last week for the first time since twenty twenty-three, and markets price around an eighty to eighty-five per cent chance that the Bank of England hikes again on the seventeenth.
+
+Over to the U S round-up.
+
+Beyond Citi, the main source of colour was the Goldman Sachs conference. Citizens Financial's chief executive flagged market volatility, political uncertainty and some near-term pressure on fee timing. Synchrony said fourth-quarter results should land within about a hundred million dollars of guidance, and said it would be active in lobbying against caps on interest rates and late fees.
+
+The common thread: credit quality in U S consumer books is holding, fee pipelines are being pushed rather than cancelled, and managements are more nervous about politics and policy than about borrowers. For bondholders, that is a steady picture. The thing to watch is whether a third and fourth Fed hike start to show up in card and auto delinquencies early next year.
+
+Now to Asia.
+
+The overnight session was risk-off ahead of the Fed and the Nvidia filing. The Nikkei fell about one per cent, to around fifty-nine thousand three hundred, as chip names were hit: Tokyo Electron down more than eight per cent, Kioxia down more than six. The Hang Seng was down about three quarters of a per cent, and H S B C fell more than two per cent at the Hong Kong open.
+
+Japan's megabanks had rebounded on Tuesday, after Monday's slide: Mizuho up two and a half per cent, S M F G up one point two, M U F G up about one. Remember that all three raised their full-year profit targets in November, and M U F G and S M F G announced around four hundred and twenty billion yen of buybacks between them. They have also tightened data-centre lending standards, with S M F G's chief executive saying the focus is on the hyperscalers. They remain the cleanest beneficiaries of higher yen rates, but also among the most exposed to the A I lending chain.
+
+Standard Chartered says its digital banking is back in its main markets, after a suspension of up to forty-five hours that began on the weekend of the fifth and sixth. The bank says it shut services to add security controls. Reports citing people familiar with the matter link it to attempted cyber attacks; it is not clear whether anything was breached. For credit, the risk is supervisory rather than financial: expect follow-up from regulators in Singapore, Hong Kong and India on resilience and incident reporting, and possibly capital add-ons for operational risk.
+
+In India, the context is last week's surprise: the Reserve Bank raised its repo rate by fifty basis points, to six per cent, twice what most economists expected. Good for margins, a headwind for unsecured retail credit.
+
+Time for the I P O watch.
+
+In the U S, there is no I P O scheduled for pricing this week. Renaissance Capital counts one hundred and twenty-four U S I P Os so far this year, raising about two hundred and thirty billion dollars. On file and eligible to launch before Christmas: American Barrick Gold, Barrick's gold carve-out, which could raise around six billion dollars, plus the insurer Core Specialty, SB Energy, Aggreko, Wella and Tailored Brands. With less than three weeks before the holiday, anyone wanting to price this year has to launch within days.
+
+In Hong Kong, the standout was Hefei Kuxin Microelectronics, which designs the video transmission chips used in drones. It priced at the top of its range, at one hundred and thirty-one Hong Kong dollars and twenty cents a share, raising about four hundred and fifty million Hong Kong dollars, or around fifty-seven million U S dollars, before costs. Huatai International was sole sponsor. On its debut on Tuesday, it opened about ninety-nine per cent higher and closed at the day's high of two hundred and eighty-three Hong Kong dollars, up nearly one hundred and sixteen per cent. That was the best first day for a Hong Kong listing this quarter.
+
+Also in Hong Kong, Yuen Kee Food debuted on Monday, opened three per cent higher and closed flat at its offer price: the retail tranche was heavily oversubscribed, but the international book was not. And Tanboer Group opened its books on Monday for up to six hundred and thirteen million Hong Kong dollars, around seventy-eight million U S dollars. Pricing is due by Friday, and trading is expected to start on the fifteenth.
+
+Why it matters. Hong Kong is having its best year in a while, with K P M G expecting fundraising above four hundred and ten billion Hong Kong dollars, which supports fee income for the Chinese brokers and for H S B C and StanChart's markets businesses. But the pattern this week, retail mania in small deals and thin institutional demand, is a late-cycle signal. In the U S, the quiet December means the fourth-quarter equity capital markets fees for the Wall Street banks are largely in the bag.
+
+Looking ahead.
+
+Today, Wednesday, the Fed decision at seven p m London time, and Nvidia's quarterly filing. Tomorrow, Thursday, the Fed Board's open meeting on the final capital rules, at three p m London. Friday the eleventh, Tanboer prices in Hong Kong. Saturday the twelfth is the U S government funding deadline; the Senate has released the text of a stopgap bill. Tuesday the fifteenth, the Banco B P M board meeting, as reported, and Tanboer's listing. Wednesday the sixteenth, U K inflation. Thursday the seventeenth, the E C B and the Bank of England, both with hikes priced, and the Bank of Japan meets on the seventeenth and eighteenth. The eighteenth is also the new commitment deadline for the Singapore data-centre loan to S T T G D C. And the thirty-first is the French budget deadline.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A word on method. The F T's own site was again not reachable for us this morning, so this is our paraphrase of the F T's reporting as relayed by Reuters and other outlets, and one item dates from last week.
+
+First, Citi, which we covered at the top: regulators keeping the consent orders in place past year end. That was an F T scoop, and it moved the stock.
+
+Second, A I chips and sanctions compliance. The F T reported that Nvidia's top-end chips are now being bought in the U K, France, Germany and Denmark and routed through Hong Kong into mainland China. The shift follows new licence requirements in Singapore, Thailand, Malaysia and Indonesia, which disrupted the old South-east Asian route. Other outlets citing the report say the price of one banned graphics card in China is up about one hundred and fifty per cent in five months. Why it matters: trade finance and payments for this flow pass through European and Hong Kong banks. Export-control breaches are now a live compliance risk for those banks, and the story lands on the same day Nvidia must file a quarterly report that includes its own review of shipments in Taiwan.
+
+Third, leveraged finance. The F T reported that Saudi Arabia's Public Investment Fund is close to folding Electronic Arts into its Savvy Games Group, with an announcement possible in the coming weeks and no final decision yet. Recall the E A buyout this year: around fifty-five billion dollars, the largest leveraged buyout ever, with twenty billion dollars of debt committed by J P Morgan. Why it matters: a combination would change the credit group behind that debt. For loan and bond holders, the questions are whether the new group guarantees the debt or sits outside the restricted group, and whether the deal triggers change-of-control or portability provisions.
+
+Fourth, critical minerals and project finance. The F T reported that the U S government is negotiating with Glencore and First Quantum to build a third copper smelter in Alabama, potentially with Commerce Department money. Why it matters: copper is the hidden bottleneck in the data-centre and grid build-out. State-backed smelter projects create new project-finance and export-credit opportunities, which European banks with strong commodity franchises, such as Société Générale, I N G and B N P Paribas, will want to compete for, with lower risk than lending straight into data centres.
+
+Fifth, from last week, private credit documentation. The F T reported that Cinven's drinks company Vitamin Well tried to write a counsel blacklist into a two point two billion dollar loan, a clause that would have stopped lenders from hiring a particular restructuring law firm, widely understood to be Gibson Dunn. Lenders rejected it before signing. It was a first in Europe, after a similar attempt in the U S. Why it matters: sponsors are trying to weaken creditor co-ordination before the next default cycle, and this one was pushed back. For bank lenders and C L O investors, it is a reminder to read the small print on lender lists and co-operation agreements, because that is where recoveries are now decided.
+
+And one line on a story we covered yesterday: the F T's report that the big trade credit insurers are pulling cover for suppliers to the U K housebuilder Vistry.
+
+Now the cross-asset wrap.
+
+Rates first. The U S two-year closed Tuesday around four point eight three per cent and the ten-year around five, ahead of the Fed. Bunds were steadier, with the ten-year yield at about three point one nine per cent, a touch lower on the day. The ten-year gilt traded around five point one three, close to a week-and-a-half low. The French O A T spread over Bunds was last seen around one hundred and twenty-five to one hundred and thirty basis points in early December, its tightest since the autumn. So what for banks: higher curves support margins, but the long end at five per cent in dollars and sterling keeps pressure on bank securities books and on commercial real estate refinancing.
+
+Credit. We do not have a verified close for the iTraxx and C D X indices for Tuesday, so direction only: cash spreads were stable in a quiet pre-Fed session. The stress remains concentrated in names tied to A I infrastructure, where credit default swaps on Oracle and CoreWeave hit records in late November.
+
+F X. The dollar is firm, close to its strongest in about a year and three quarters by some measures. Dollar-yen is around one hundred and sixty point six, and euro-dollar was trading around one point zero eight five. So what: yen weakness keeps intervention risk alive, and with it the risk of a sharp move in Japanese rates, which matters for the megabanks' bond books.
+
+Commodities. Brent's February contract traded between about eighty-nine and ninety-one dollars a barrel on Tuesday. Gold slipped, ending a three-day advance. So what: energy is why central banks are still hiking.
+
+Equities. The S and P five hundred rose half a per cent to seven thousand two hundred and fifty-seven, the Nasdaq rose eight tenths of a per cent to about twenty-four thousand and twenty-six, and the Dow added six tenths, to fifty thousand seven hundred and thirty-nine. Overnight, Tokyo and Hong Kong fell, led by chips.
+
+Our view, and it is a view: markets are pricing a world where central banks keep hiking into a slowing economy, and bank equities are still treating that as good news. That works as long as credit losses stay low. The two events today, the Fed's dot plot and Nvidia's filing, are the two most likely things to change that, because one sets the cost of money and the other sets the confidence in the biggest borrowing theme of the cycle. We would rather own senior bank paper than A T one into that combination.
+
+Time for some market anecdotes.
+
+First, demand. The retail tranche of Kuxin Microelectronics' Hong Kong I P O was covered about four thousand five hundred times, with more than one hundred and ten thousand applicants chasing a deal that raised less than sixty million U S dollars. In a market where the international book was thin for other deals this week, that tells you who is buying.
+
+Second, the merger that wasn't. On Monday, Tesla and SpaceX ended their merger talks after special committees at both companies failed to agree on valuation and terms, according to Tesla's filing. Tesla's shares fell more than ten per cent on the day. A reminder that a merger premium priced on a single person's enthusiasm can vanish in one session.
+
+And now, this day in market history.
+
+On the ninth of December, nineteen ninety-nine, VA Linux Systems listed on the Nasdaq. The shares were priced at thirty dollars, raising about one hundred and thirty-two million dollars. They opened at around two hundred and ninety-nine dollars and closed the first day at two hundred and thirty-nine dollars and twenty-five cents, a gain of six hundred and ninety-eight per cent. It was the biggest first-day jump on record at the time, and the record stood for a quarter of a century. Three years later, the stock traded at just over a dollar.
+
+And on the ninth of December, twenty fourteen, the Athens stock exchange fell about twelve per cent in a day, its worst drop in nearly three decades, after the Greek government brought forward a presidential vote that raised the risk of a snap election.
+
+The links to today. A hundred per cent first-day pop in Hong Kong this week is not nineteen ninety-nine, but the combination of retail frenzy, a hot theme and a high multiple is worth remembering. And the Greek episode is a reminder that an early election call can reprice a sovereign and its banks in a single session, which is worth keeping in mind with France's budget deadline three weeks away and an election in twenty twenty-seven.
+
+That's the Bank Credit Briefing for Wednesday, the ninth of December. Tonight's Fed decision and Nvidia's filing could move everything we have discussed, so check your terminal for the late news before you trade. Thanks for listening, and have a good day.

@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-09.mp3",
+  "title": "Wednesday 9 December: Fed Day, Citi Stays Constrained",
+  "desc": "Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.",
+  "date": "2026-12-09",
+  "pub": "Wed, 09 Dec 2026 05:16:23 +0000",
+  "bytes": 11213679,
+  "dur": 1401
+ },
+ {
   "file": "Bank_Briefing_2026-12-08.mp3",
   "title": "Tuesday 08 December: AI lending chain wobbles",
   "desc": "Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.",
@@ -115,14 +124,5 @@
   "pub": "Fri, 20 Nov 2026 05:05:27 +0000",
   "bytes": 11145343,
   "dur": 1393
- },
- {
-  "file": "Bank_Briefing_2026-11-19.mp3",
-  "title": "Thursday 19 November: Anthropic prices record IPO",
-  "desc": "Anthropic prices the biggest IPO ever at 83 dollars, Fed hawks lift the dollar and yields, and Deutsche Bank faces a data-protection probe as UniCredit settles Commerzbank terms with Berlin.",
-  "date": "2026-11-19",
-  "pub": "Thu, 19 Nov 2026 05:07:00 +0000",
-  "bytes": 11371877,
-  "dur": 1421
  }
 ]

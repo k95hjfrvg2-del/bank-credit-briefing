@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Wednesday 9 December: Fed Day, Citi Stays Constrained</title>
+   <description>Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.</description>
+   <itunes:summary>Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-09.mp3" length="11213679" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 05:16:23 +0000</pubDate>
+   <itunes:duration>00:23:21</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Tuesday 08 December: AI lending chain wobbles</title>
    <description>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</description>
    <itunes:summary>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-20</guid>
    <pubDate>Fri, 20 Nov 2026 05:05:27 +0000</pubDate>
    <itunes:duration>00:23:13</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Thursday 19 November: Anthropic prices record IPO</title>
-   <description>Anthropic prices the biggest IPO ever at 83 dollars, Fed hawks lift the dollar and yields, and Deutsche Bank faces a data-protection probe as UniCredit settles Commerzbank terms with Berlin.</description>
-   <itunes:summary>Anthropic prices the biggest IPO ever at 83 dollars, Fed hawks lift the dollar and yields, and Deutsche Bank faces a data-protection probe as UniCredit settles Commerzbank terms with Berlin.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-19.mp3" length="11371877" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-19</guid>
-   <pubDate>Thu, 19 Nov 2026 05:07:00 +0000</pubDate>
-   <itunes:duration>00:23:41</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
