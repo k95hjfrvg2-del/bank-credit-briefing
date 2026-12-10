@@ -1,0 +1,127 @@
+Good morning, and welcome to the Bank Credit Briefing for Thursday, the tenth of December. The morning after the Fed: banks, capital, credit and markets across Europe, America and Asia.
+
+Here is what matters this morning. First, the Fed did what it said on the tin. A unanimous quarter-point hike, taking the funds rate to a range of four to four and a quarter per cent, and a dot plot pointing to more tightening next year. Yet long Treasury yields fell, the curve flattened, and the S and P five hundred finished almost exactly where it started.
+
+Second, today is capital day in Washington. The Fed Board meets in public at three p m London time to discuss final rules for the Basel three endgame and the G SIB surcharge. Third, a cyber warning from Australia: a denial-of-service attack knocked National Australia Bank's online and app banking over for hours, two other big four banks fought off similar attacks, and the industry has been called to an emergency briefing. And fourth, France: Prime Minister Lecornu forced the social security budget through without a vote, using article forty-nine three, yet the O A T to Bund spread sits near its tightest since late September.
+
+Later in the show: Europe, America and Asia, the I P O watch with a busy Hong Kong book, what's coming up, our F T review, the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start with the Fed.
+
+The decision was a twelve-nil vote for twenty-five basis points, the second hike of the year and the last meeting of twenty twenty-six. The projections signal at least two more hikes in twenty twenty-seven, and by one strategist's count, eight of the eighteen officials pencilled in three. On paper, that is hawkish.
+
+The market heard something else. Chair Kevin Warsh told reporters that, in his judgment, inflation had not got worse, and that the committee would deliver price stability. Yields spiked on the statement and then reversed during the press conference. By the close, the two-year was around four point seven nine per cent and the ten-year around four point nine five, both lower on the day, with the long end leading. The dollar's initial jump faded too.
+
+What does that mean for bank credit? A flatter curve with the front end anchored higher is a mixed picture. Deposit costs stay elevated, and the easy repricing tailwind on assets is behind the U S banks. But a ten-year back below five per cent helps unrealised losses on securities books and takes a little heat out of commercial real estate refinancing. For senior bank spreads, the bigger point is that the Fed is tightening into a market that still trusts it. That is a better backdrop than tightening into a loss of credibility.
+
+Now to the rule that matters more for bank capital than any single rate decision.
+
+At ten a m Washington time, three p m in London, the Fed Board holds an open meeting on final rules revising risk-based capital requirements for the largest banks and other banks under the capital rule, plus changes to the G SIB surcharge. Vice Chair for Supervision Michelle Bowman told the House Financial Services Committee on the first of December that the agencies expected to finalise both shortly.
+
+The March re-proposal was a long way from the twenty twenty-three version. The Fed's own estimates had G SIB surcharges falling by about forty basis points on average, roughly twenty-three billion dollars in aggregate, and a net decrease of about two point four per cent in core equity tier one requirements for the biggest firms. Goldman's finance chief said this week he expects the package to be roughly capital neutral for the firm.
+
+The credit read. A neutral to lighter final rule means more room for buybacks at the U S majors, so equity holders win first. For bondholders, watch three things this afternoon: whether operational risk and market risk calibrations moved from the proposal, how the surcharge method treats short-term wholesale funding, and the phase-in. A quick phase-in with lower requirements tends to accelerate capital returns, which slightly erodes the cushion beneath senior and preferred paper, even if the absolute levels remain comfortable.
+
+Now to Australia.
+
+National Australia Bank's online and app banking went down on Wednesday afternoon, Sydney time. The bank said the cause was a distributed denial-of-service attack, deliberately flooding its services with traffic, and stressed it was not a hack to steal data and that no customer data was compromised. Services were restored progressively and were back on Thursday morning. The A B C reported that two other major banks fended off similar attacks without disruption, and banks, super funds and insurers have since been called to an emergency cyber briefing. The head of the Australian Signals Directorate had already warned that outages like this would become the new normal.
+
+For credit, a single outage is not a ratings event. But operational resilience is now a supervisory theme everywhere, and a coordinated campaign against a country's major banks is exactly the scenario supervisors test. If attribution points to a state actor, expect more pressure on operational risk capital and third-party oversight.
+
+And to France.
+
+On Tuesday, Prime Minister Sébastien Lecornu used article forty-nine three to push the social security financing bill through the National Assembly without a final vote. The Socialists filed a no-confidence motion, and France Unbowed said it would follow. But with the National Rally signalling it would abstain, the government is not expected to fall.
+
+The bond market has been oddly calm. Spreads narrowed after a shift in twenty twenty-seven election polling earlier in the week, and the ten-year O A T to Bund spread reached about one hundred and twenty-five basis points on Wednesday morning, the tightest since late September, with the ten-year O A T near four point four seven per cent, against an October peak above five per cent. Yields ticked up again after the forty-nine three news. I N G strategists see the spread between one hundred and one hundred and twenty-five basis points in the coming months.
+
+The read-across for B N P Paribas, Crédit Agricole, Société Générale and B P C E is straightforward. Their senior spreads trade off the sovereign. A tighter O A T spread supports funding costs and the mark on domestic sovereign holdings. But the full twenty twenty-seven budget still has to clear by the thirty-first of December. The fiscal problem has not gone away; the market has simply decided it does not need to be solved for spreads to compress.
+
+
+
+Reporting today: no watchlist bank publishes results this Thursday, normal for mid-December.
+
+Regulators and supervisors, briefly. Beyond the Fed meeting, two items from the last fortnight still frame the U K and U S picture. In London, the Bank of England is cutting capital requirements for the largest U K-focused lenders, by about sixty basis points, with a thirty basis point cut for the major banks in aggregate, through a review of Pillar two A. Lloyds and NatWest gain most. In Washington, Citigroup remains under its twenty twenty consent orders into next year, after regulators judged progress insufficient. We covered that yesterday.
+
+Now the Europe round-up.
+
+European bank stocks led the market higher on Wednesday ahead of the Fed. The sector gained between seven and eight tenths of a per cent through the day. At the close, Santander and Deutsche Bank were each up nearly one and a half per cent and B N P Paribas just under one per cent, while Commerzbank had been up more than two per cent at midday. The Stoxx six hundred closed about half a per cent higher.
+
+On Commerzbank, UniCredit's voting position has now reached forty-nine point six five per cent, including instruments, with a direct shareholding of about forty-six point three per cent. Adjusting for Commerzbank's treasury shares, that is around forty-seven point six per cent of exercisable votes: effective control at a general meeting, but well short of the seventy-five per cent needed for a merger vote, which is expected in February. Commerzbank wants an orderly transition, and some investors are reportedly exploring whether a lawsuit against UniCredit could succeed.
+
+The credit view on Commerzbank has two layers. Under UniCredit control, Commerzbank senior and non-preferred debt should benefit from the stronger group and diversified earnings. The risk sits in the transition: a contested process, possible litigation and integration costs, and the question of how the resolution strategy and M R E L structure are designed once the German bank becomes a subsidiary. Until that is clear, legacy Commerzbank tier two and A T one carry more event risk than spreads suggest.
+
+In Italy, Crédit Agricole's plan to merge Banco B P M with Crédit Agricole Italia has moved into a shareholder consultation phase. Crédit Agricole already owns about twenty-nine point six per cent of Banco B P M, and would end up with roughly forty-five per cent of Italy's third-largest bank. The terms include a twenty per cent premium in the exchange ratio and a one billion euro special dividend. Advisers are sounding out investors, whose concerns are valuation, control, and that dividend. Banco B P M's board meets on the fifteenth. For bondholders, a one billion euro special dividend is capital walking out of the door just before a merger, so watch the pro forma core equity tier one and the M R E L plan.
+
+S and P has also published its Italian banks outlook for twenty twenty-seven. As reported in the Italian press, it expects Italian loan losses of roughly fifty to fifty-five basis points, against real G D P growth of only about half a per cent, with asset quality weakening in a manageable way, concentrated in chemicals, transport, autos, agriculture and commercial real estate. It describes the consolidation wave, including Intesa's moves on Monte dei Paschi and Mediobanca, as solid, while flagging integration risk.
+
+On that deal, Intesa's offer for Monte dei Paschi runs until the twenty-second of January, targeting two thirds of the shares, with B P E R taking a slice of the branch network. And there is a political edge: the government wants more tax from banks and insurers in the twenty twenty-seven budget, and Intesa's chief executive told Parliament those measures were not consistent with the Constitution. Bank taxes come straight out of internal capital generation. The B T P to Bund spread closed stable on Wednesday at ninety-nine basis points, with the ten-year B T P at about four point one six per cent.
+
+Now the U S round-up.
+
+Wall Street swung hard on the Fed. The S and P five hundred fell as much as one point four per cent after the statement, then clawed it all back to close up less than one point at seven thousand two hundred and fifty-eight. The Dow ended at fifty thousand seven hundred and thirty-five, down less than four points, and the Nasdaq rose thirty-seven points to twenty-four thousand and sixty-three.
+
+The other big story was Nvidia. The company filed its delayed quarterly report less than an hour before the extended deadline, after disclosing weaknesses in its financial reporting controls. The filing confirmed federal and state investigations, a grand jury subpoena and shareholder lawsuits, and said investors could no longer rely on the auditor's past assessment of its controls. The shares had fallen more than four per cent since the delay was announced, then rose in after-hours trading once the filing landed, helped by a bullish forecast from Broadcom.
+
+Why does that matter for bank credit? Because the A I build-out is now a balance sheet story. A trade finance report this week says U S banks are using syndicated and standby letters of credit to finance data-centre construction, with individual requests that have grown from around two hundred million dollars to as much as three billion. Private credit funds are active in the wider syndicates. And the two point four billion dollar loan for Singapore's S T T G D C has seen its commitment deadline pushed to the eighteenth of December, as banks scrutinise A I financing more closely. Contingent exposures like letters of credit are easy to overlook in a spread model, and they are worth asking about.
+
+Now to Asia.
+
+Asian markets staged a relief rally after the Fed. The Nikkei gained between one and two per cent through the session, the Kospi about two per cent, and Taiwan about two and a half per cent, led by chips after Nvidia's filing and Broadcom's forecast.
+
+Dollar-yen held around one hundred and sixty-one, a level that keeps intervention risk alive. The ten-year J G B yield was about two point six six per cent, well below the three point one per cent seen in early October. The Bank of Japan meets on the seventeenth and eighteenth, and most analysts in a Reuters poll expect a hike to one and a half per cent. For M U F G, S M B C and Mizuho, another hike supports net interest income, while the pullback in long J G B yields eases the pressure on their bond portfolios.
+
+Time for the I P O watch.
+
+In the U S, the calendar is empty this week. Aggregators list no operating company pricings, just funds, so the late-year window has effectively closed.
+
+Hong Kong is busier. Tanboer Group, an outdoor apparel maker, is offering just under fifty-six million H shares at nine to eleven Hong Kong dollars each, raising up to six hundred and thirteen million Hong Kong dollars, roughly seventy-eight million U S dollars. Pricing is due tomorrow, with trading expected on the fifteenth.
+
+Rayson Hi-Tech, a memory chip maker already listed in Shenzhen, opened its books to raise up to one point zero seven billion Hong Kong dollars, about one hundred and thirty-seven million U S dollars. It has three hundred and eighty million Hong Kong dollars of cornerstone commitments, including a joint venture of Tencent and Hillhouse. Listing is due on the eighteenth. Memory is the hottest corner of the A I trade, so this is a test of whether the dual-listing pipeline from the mainland still clears at a discount.
+
+In Mumbai, InCred Holdings, the non-bank lender, opened a fourteen hundred and ninety-four crore rupee I P O on Wednesday, at a price band of one hundred and twenty-three to one hundred and thirty rupees, with listing expected on the sixteenth. Veritas Finance, a small business lender, also opened, at three hundred and thirty-three to three hundred and fifty-one rupees. Indian non-banks raising equity is good news for the banks that fund them: more equity under their wholesale borrowing makes those exposures safer.
+
+Looking ahead.
+
+Today, the Fed Board's open meeting on final capital rules, at three p m London. Tomorrow, Friday, Tanboer prices in Hong Kong. Saturday the twelfth is the U S government funding deadline. Tuesday the fifteenth, the Banco B P M board meeting, and Tanboer's debut. Wednesday the sixteenth, U K inflation and InCred's listing. Thursday the seventeenth, the E C B and the Bank of England, both with hikes expected, and the Bank of Japan on the seventeenth and eighteenth. Friday the eighteenth, Rayson Hi-Tech lists and the S T T G D C loan commitments are due. Then the French budget deadline on the thirty-first.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A word on method. The F T's own site was not reachable for us again this morning, so this is our paraphrase of F T reporting as relayed by Reuters and other outlets.
+
+First, pensions and insurance balance sheets. The F T reported that Rothesay has completed a deal to insure eight and a half billion pounds of NatWest pension scheme liabilities, the largest single pension risk transfer in U K history, lifting this year's bulk annuity volumes by close to forty per cent according to data it cited. For NatWest, de-risking the scheme removes a source of capital volatility and potential deficit contributions. For credit investors, the bigger theme is where that money goes: insurers like Rothesay are among the largest buyers of private credit, infrastructure debt and long-dated bank paper. Every jumbo buy-out adds demand for exactly the assets we trade.
+
+Second, Japan. The F T reported that Tokyo has objected to American requests that it fund small modular nuclear reactors and critical mineral projects as part of the five hundred and fifty billion dollar investment package agreed with Washington, with Japan's trade minister writing to the U S Commerce Secretary to try to withdraw the request. Why it matters: Japan's state lenders and the megabanks are expected to carry much of that financing. Project-level risk on first-of-a-kind reactors is not what bank credit investors want concentrated on Japanese balance sheets.
+
+Third, Nvidia chips. The F T reported that smuggling of Nvidia's A I chips into China has shifted towards routes through Europe after a crackdown in Southeast Asia. Read that alongside the export-control penalties flagged in Nvidia's filing. For the banks, this is a compliance issue: trade finance and correspondent banking around dual-use goods is where sanctions fines come from, and European lenders with big trade finance books should expect closer questions.
+
+Fourth, prediction markets. The F T reported that Polymarket's planned raise of about one billion dollars has stalled, with investors worried about competition from Kalshi and about political backlash. A small story for bank credit, but a useful signal about how much risk appetite remains for the frothier corners of fintech.
+
+Fifth, U K and China. The F T reported that Chinese Premier Li Qiang is expected to visit Britain in January. For H S B C and Standard Chartered, whose earnings depend on the corridor between China and the West, a warmer diplomatic tone is a modest positive, though it does nothing for Hong Kong commercial property.
+
+And in one line, the story that led our show yesterday: the F T's report that U S regulators will keep Citigroup under its consent orders into next year.
+
+Now, the cross-asset wrap.
+
+Rates first. The U S two-year ended around four point seven nine per cent and the ten-year around four point nine five, both lower after the Fed. So what: a ten-year back under five per cent eases securities marks and C R E refinancing pressure. In Europe, Bund yields fell; the O A T spread was about one hundred and twenty-five basis points on Wednesday morning, and the B T P spread ninety-nine. So what: tight periphery and France spreads are supporting senior bank funding costs into year-end. Ten-year J G Bs at about two point six six per cent.
+
+Credit. We do not have a verified closing print for iTraxx or C D X this morning, so direction only: risk assets held up through the Fed, and nothing in the session suggested stress in bank paper.
+
+F X. The dollar jumped on the statement and then gave it back. Euro-dollar around one point zero eight eight, up a little on the day, and dollar-yen around one hundred and sixty-one. So what: yen weakness keeps Japanese inflation, and therefore the Bank of Japan, in play.
+
+Commodities. Brent settled at eighty-nine dollars seventy, down just over one per cent, and W T I at eighty-two dollars, after a bigger-than-expected U S crude inventory build. Gold was the standout. February futures had settled at three thousand eight hundred and two dollars before the decision, and spot gold traded around three thousand eight hundred and thirty-eight late in New York, about two per cent higher on the day, after a post-decision dip to around three thousand seven hundred and twenty. So what: a Fed hike that pushes gold higher tells you the market sees this as late-cycle tightening, not a regime change.
+
+And here is our view, clearly labelled as a view. Wednesday's price action says the market believes the Fed is close to the end, even as the dots say otherwise. Lower long yields, firmer gold and a flat equity close are what you see when investors price a hawkish central bank that is near its peak. For banks, that is a reasonable spot: rates high enough to sustain margins, long yields soft enough to ease marks, and capital rules getting lighter this afternoon. The risk is complacency. Tight sovereign spreads in France and Italy, lighter capital rules and rising A I-related contingent exposures all point the same way: buffers are being spent at the point in the cycle when they are cheapest to keep.
+
+Now, some market anecdotes.
+
+The flattest volatile day of the year. The S and P five hundred fell as much as one point four per cent after the Fed statement, a drop of roughly a hundred points, and still finished up less than a single point on the day. All that drama for a net change of less than one point.
+
+Fifty-something minutes to spare. Nvidia, the world's most valuable chipmaker, missed a quarterly filing deadline for the first time in some twenty years, then filed with less than an hour left on its extension. Somewhere in Santa Clara, a team of accountants has had a very long week.
+
+And from Australia: at the peak of the N A B outage, at four forty-six on Wednesday afternoon in Sydney, Down Detector logged more than two thousand three hundred reports from locked-out customers. In the age of instant payments, that is a mid-afternoon run on the patience of a whole country.
+
+And finally, this day in market history.
+
+On the tenth of December, two thousand and eight, Bernard Madoff told his two sons that his investment advisory business was a fraud, in his words, one big lie, and close to bankrupt. They went to the authorities, and he was arrested the next day. The Ponzi scheme showed paper account balances of around sixty-five billion dollars. It became the largest investment fraud on record.
+
+What made Madoff possible was not genius. It was returns that were too smooth, a structure that was too opaque, and an auditor nobody checked. The lesson for today is uncomfortable but obvious: when an asset class reports unusually stable marks, limited transparency and ever-growing demand, ask how the valuations are produced. That question applies to parts of private credit today, and it applies to the bank lines and letters of credit that sit underneath it.
+
+That's the Bank Credit Briefing for Thursday, the tenth of December. Watch the Fed Board at three this afternoon for the final capital rules, and as always, check the terminal for anything that lands after we recorded. Have a good day.

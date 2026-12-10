@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-10.mp3",
+  "title": "Thursday 10 December: Fed hikes, capital day",
+  "desc": "The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.",
+  "date": "2026-12-10",
+  "pub": "Thu, 10 Dec 2026 05:13:06 +0000",
+  "bytes": 11572288,
+  "dur": 1446
+ },
+ {
   "file": "Bank_Briefing_2026-12-09.mp3",
   "title": "Wednesday 9 December: Fed Day, Citi Stays Constrained",
   "desc": "Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.",
@@ -115,14 +124,5 @@
   "pub": "Mon, 23 Nov 2026 05:13:31 +0000",
   "bytes": 11170839,
   "dur": 1396
- },
- {
-  "file": "Bank_Briefing_2026-11-20.mp3",
-  "title": "Friday 20 November: Banks hit death cross",
-  "desc": "Wall Street sell-off drags US banks into a death cross, Anthropic closes 17% up after a faded debut, and the ECB keeps 2027 capital requirements broadly flat.",
-  "date": "2026-11-20",
-  "pub": "Fri, 20 Nov 2026 05:05:27 +0000",
-  "bytes": 11145343,
-  "dur": 1393
  }
 ]

@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Thursday 10 December: Fed hikes, capital day</title>
+   <description>The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.</description>
+   <itunes:summary>The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-10.mp3" length="11572288" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 05:13:06 +0000</pubDate>
+   <itunes:duration>00:24:06</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wednesday 9 December: Fed Day, Citi Stays Constrained</title>
    <description>Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.</description>
    <itunes:summary>Fed expected to hike as Nvidia's delayed filing lands; regulators keep Citi's consent orders in place; the Fed Board meets Thursday on final Basel III endgame and G-SIB surcharge rules.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-23</guid>
    <pubDate>Mon, 23 Nov 2026 05:13:31 +0000</pubDate>
    <itunes:duration>00:23:16</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Friday 20 November: Banks hit death cross</title>
-   <description>Wall Street sell-off drags US banks into a death cross, Anthropic closes 17% up after a faded debut, and the ECB keeps 2027 capital requirements broadly flat.</description>
-   <itunes:summary>Wall Street sell-off drags US banks into a death cross, Anthropic closes 17% up after a faded debut, and the ECB keeps 2027 capital requirements broadly flat.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-20.mp3" length="11145343" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-20</guid>
-   <pubDate>Fri, 20 Nov 2026 05:05:27 +0000</pubDate>
-   <itunes:duration>00:23:13</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
