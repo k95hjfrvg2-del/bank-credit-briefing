@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-11.mp3",
+  "title": "Friday 11 December: Wall Street rout, Fed capital relief",
+  "desc": "Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.",
+  "date": "2026-12-11",
+  "pub": "Fri, 11 Dec 2026 05:17:26 +0000",
+  "bytes": 11585245,
+  "dur": 1448
+ },
+ {
   "file": "Bank_Briefing_2026-12-10.mp3",
   "title": "Thursday 10 December: Fed hikes, capital day",
   "desc": "The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.",
@@ -115,14 +124,5 @@
   "pub": "Tue, 24 Nov 2026 05:07:13 +0000",
   "bytes": 11431018,
   "dur": 1428
- },
- {
-  "file": "Bank_Briefing_2026-11-23.mp3",
-  "title": "Monday 23 November: Wall Street enters correction",
-  "desc": "The S&P 500 falls into a correction as bank stocks post their worst week since April 2025, Anthropic's stock tests its IPO price, and HSBC refinances its AT1 at 7.625% while Asia rolls out market-support measures.",
-  "date": "2026-11-23",
-  "pub": "Mon, 23 Nov 2026 05:13:31 +0000",
-  "bytes": 11170839,
-  "dur": 1396
  }
 ]

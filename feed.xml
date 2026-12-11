@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Friday 11 December: Wall Street rout, Fed capital relief</title>
+   <description>Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.</description>
+   <itunes:summary>Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-11.mp3" length="11585245" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 05:17:26 +0000</pubDate>
+   <itunes:duration>00:24:08</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Thursday 10 December: Fed hikes, capital day</title>
    <description>The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.</description>
    <itunes:summary>The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-24</guid>
    <pubDate>Tue, 24 Nov 2026 05:07:13 +0000</pubDate>
    <itunes:duration>00:23:48</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Monday 23 November: Wall Street enters correction</title>
-   <description>The S&amp;P 500 falls into a correction as bank stocks post their worst week since April 2025, Anthropic's stock tests its IPO price, and HSBC refinances its AT1 at 7.625% while Asia rolls out market-support measures.</description>
-   <itunes:summary>The S&amp;P 500 falls into a correction as bank stocks post their worst week since April 2025, Anthropic's stock tests its IPO price, and HSBC refinances its AT1 at 7.625% while Asia rolls out market-support measures.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-23.mp3" length="11170839" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-23</guid>
-   <pubDate>Mon, 23 Nov 2026 05:13:31 +0000</pubDate>
-   <itunes:duration>00:23:16</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
