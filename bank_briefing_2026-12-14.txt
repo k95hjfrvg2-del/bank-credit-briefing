@@ -1,0 +1,117 @@
+Good morning, and welcome to the Bank Credit Briefing for Monday, the fourteenth of December. A weekend to catch our breath, a central bank week ahead, and banks, credit and markets across Europe, America and Asia.
+
+Here is what matters this morning. First, the A I financing question has moved from the market to the supervisors. The E C B is widening its review of what euro area banks have lent to the artificial intelligence build-out, from data centres to loans backed by chips, and new figures suggest borrowing secured on A I chips has passed two hundred billion dollars.
+
+Second, the big central bank week is here. The E C B and the Bank of England decide on Thursday, the Bank of Japan on Friday, and all three are expected to raise rates by a quarter point. Japan's Tankan survey, out this morning, showed big manufacturers at their most confident since nineteen ninety-one, which seals the case for Tokyo.
+
+Third, UniCredit now holds more than half of Commerzbank's voting rights, on a filing published on Friday. And fourth, oil had a dramatic Friday: Brent fell about six per cent after the House of Representatives voted to rein in the Iran war, helping Wall Street steady after its worst week in months.
+
+Later in the show: Europe, America and Asia, the I P O watch, the week ahead, our F T review, the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start with A I and the supervisors.
+
+Bloomberg reported late last week that the E C B is stepping up its work on banks' exposure to the A I industry. The review would go beyond data centre loans. Supervisors want information on loans backed by semiconductors, revolving credit facilities to A I companies, trade finance tied to the build-out, and how ready banks are for cyber attacks. The work could start in the first half of twenty twenty-seven, and the details are not final.
+
+The baseline numbers are modest. On E C B data, A I-related lending by euro area banks was about sixty-two billion euros at the end of the second quarter, roughly one point two per cent of corporate credit exposure. Supervisory board member Claudia Buch has put data centres at around one point two to one point three per cent of corporate exposures. The supervisor's worry is not the visible number. It is what the visible number leaves out: indirect exposures, lending to funds and special purpose vehicles, and subscription lines to the private credit vehicles that finance the same assets.
+
+The credit read. For European senior and non-preferred paper, this is not a capital event. One per cent of corporate books is not going to move a core equity tier one ratio. But it shapes next year's supervisory agenda. Expect the topic to appear in the supervisory priorities, in data requests, and possibly in Pillar two discussions for the most active lenders. The banks most exposed are the ones with big project finance and leveraged finance franchises, and the French and German names that have been most active in American data centre loans. Last week we reported that Societe Generale and I N G have been offering such loans for sale. Expect more of that distribution in the first quarter.
+
+And the market backdrop explains the urgency. Last week, Nscale began what it called a managed ramp-down of its campus in West Virginia, because full financing is not yet in place. It now expects the project financing to close in the first quarter. Separately, there are conflicting reports of a force majeure notice on a large construction project funded by an eighteen billion dollar loan from about twenty banks. We could not confirm who sent it, so treat that one with care. The direction is clear, though: high yield financing for data centre developers now costs more than ten per cent, and the debt has to be sold, not just signed.
+
+Now to the United States.
+
+The week began with the Fed's quarter-point hike, taking the funds rate to a range of four to four and a quarter per cent, on a unanimous vote. The projections point to two or three more hikes next year. On Thursday, the Fed Board finalised the Basel three endgame and the recalibrated surcharge for the largest banks, by four votes to three. The package lowers capital requirements for the biggest banks by about four per cent on the regulators' numbers. We covered that in detail on Friday.
+
+Then came Thursday's sell-off, with the S and P five hundred down almost three per cent, and Friday's partial rebound. On Friday the S and P five hundred rose zero point three per cent to seven thousand and sixty-six. The Nasdaq gained about one point one per cent, led by chipmakers, while the Dow slipped zero point three per cent. Over the week, the S and P lost a little over three per cent, the Dow about three and a half, and the Nasdaq about two and a half. Fed officials spent Friday pushing back on any hope of relief.
+
+For banks, one commentary noted the sector is now down about eighteen per cent from its highs. That is a recession trade, not a credit event. Funding markets are calm and there is no sign of deposit stress. But the mix is awkward for bank credit: a Fed still tightening, a flat curve, the two to ten year spread at only about thirteen basis points, and capital rules that let the largest banks hand more back to shareholders. For senior bondholders in the big six, the cushion is still thick. The direction of travel is not in their favour.
+
+Now to Europe, and to Frankfurt.
+
+A filing published on Friday showed that UniCredit now controls fifty point zero five per cent of Commerzbank's voting rights, up from forty-nine point six five. It is the first time the figure has crossed half. The detail matters: about forty-six point seven per cent comes from shares, and about three point four per cent from instruments. UniCredit has forced an extraordinary general meeting for the fourth of February, where it intends to replace the supervisory board. Commerzbank calls it an unnecessary escalation.
+
+The credit read. Moody's has already lifted UniCredit's standalone assessment by a notch. For Commerzbank bondholders, control by a stronger, more profitable parent is supportive for senior and tier two, and the market has priced that for months.
+
+The open questions are structural. Does the group keep Commerzbank as a separate issuer, or fold it into H V B? What happens to the resolution strategy, the M R E L stack and Commerzbank's additional tier one? Commerzbank bondholders could see an orphaned curve if issuance shifts to the parent or to H V B. The German government's response before February is the main political risk.
+
+In Italy, the map is still moving. Banco B P M's board meets tomorrow, Tuesday, and on the table is Credit Agricole's proposal to fold its Italian business into Banco B P M, leaving the French group with about forty-five per cent of the combined bank. Separately, Intesa Sanpaolo's cash and share bid for Monte dei Paschi, worth about thirty point six billion euros, has the E C B's approval, with competition clearance still pending. For credit, both deals point the same way: Italian mid-caps being absorbed by stronger, better-rated groups. That is positive for senior holders of the targets, and a modest dilution risk for the acquirers' capital ratios.
+
+To Paris. The French government has used the special constitutional procedure to push its budget through without a vote, which opens the door to no-confidence motions. The spread between ten-year French and German debt was about one hundred and twenty-five basis points in mid-week, its tightest since late September, helped by shifting presidential polls rather than by fiscal progress. Analysts reckon a signal that the National Rally will back a censure motion would push it back above one hundred and forty. For French banks, the link is direct: their spreads trade off the sovereign, and their large holdings of French government bonds tie capital to the outcome. The deadline for the budget is the thirty-first of December.
+
+Reporting today. It is the middle of December, and no bank on our watchlist reports results this morning. The next results season starts in mid-January with the American banks.
+
+Regulators and supervisors. Beyond the E C B's A I review, the main story is in Australia.
+
+Last week the Australian Signals Directorate, with the prudential regulator, A P R A, and the securities regulator, A S I C, pulled hundreds of banks, insurers and pension funds into an emergency cyber risk briefing. It followed a run of attacks, including a breach at Woolworths affecting about fourteen million customer records, and a denial of service attack that took N A B's online banking down for about five hours. No one has said publicly who is behind it. For bank credit, cyber is an operational risk, not a balance sheet one. But a five-hour outage at a major bank will bring capital and resilience questions from A P R A. Australia's big four banks were down between half a per cent and one per cent in Sydney this morning.
+
+And in Asia, Standard Chartered suspended digital banking services in a number of markets last weekend after abruptly tightening security. Regulators in Singapore have form here: after the long D B S outage in twenty twenty-one, the Monetary Authority imposed a capital add-on. Watch for a similar response.
+
+Now to Asia more broadly.
+
+The overnight session was a relief rally. The Nikkei rose about two per cent to around fifty-eight thousand seven hundred and sixty, and the Topix gained about one point two per cent. Korea's Kospi also rose after last week's sidecar drama. The driver was the Tankan. The index for big manufacturers rose to plus twenty-seven, from plus twenty-four, beating forecasts and reaching its highest level since nineteen ninety-one.
+
+That matters for Japan's megabanks. A Reuters poll found all seventy economists expect the Bank of Japan to raise rates by a quarter point to one point five per cent on Friday. That would be the third hike of the year and the highest policy rate in about three decades. For M U F G, S M B C and Mizuho, each hike lifts net interest income, as deposit rates lag loan pricing.
+
+The risk sits in their bond portfolios and in Japanese regional banks with long duration. The ten-year J G B yield was around two point eight per cent earlier this month. Dollar-yen sits at about one hundred and sixty-one and a half, and Tokyo has stepped up its warnings about excessive moves. Intervention risk is real this week.
+
+In Hong Kong, H S B C and Standard Chartered raised their prime rates by twelve and a half basis points on Friday, the first increase in three years. H S B C's prime rate is now five point one two five per cent and Standard Chartered's five point three seven five. That supports margins for Hong Kong lenders, including Hang Seng Bank and Bank of East Asia. But it also adds to pressure on borrowers in a commercial property market that is still weak. Higher prime rates and soft office values are the combination that has driven Hong Kong property impairments for two years.
+
+In China, there was no weekend policy move. The loan prime rates have been unchanged for well over a year, at three per cent for one year and three and a half per cent for five years. The next fixing is on Monday the twenty-first. Margins stay thin, but the state banks' credit rests on the state, not on earnings.
+
+Time for the I P O watch.
+
+In the United States, the calendar is empty. Renaissance Capital had already flagged that big names such as S B Energy, Aggreko, Wella and Tailored Brands were looking to early twenty twenty-seven, and that December could be the first completely quiet month for American I P O s since January twenty sixteen. Last week's volatility makes that more likely. For Goldman Sachs and Morgan Stanley, it means a weaker fourth-quarter equity capital markets line than the summer pipeline suggested.
+
+Hong Kong is still open, but it is a buyer's market. Six deals debuted the week before last, and all of them priced at or near the bottom of their ranges.
+
+Tanboer, a Chinese outdoor apparel brand, debuts tomorrow, Tuesday. It marketed fifty-five point eight million shares at nine to eleven Hong Kong dollars each, a quarter of the enlarged share capital, to raise up to six hundred and thirteen million Hong Kong dollars, about seventy-eight million American dollars. Three cornerstone investors took about two hundred and nineteen million Hong Kong dollars of the deal. At the top of the range, that implies a market value of about two point four five billion Hong Kong dollars. Early retail demand was thin, at about sixty per cent of the retail tranche on the first day. The final price was not yet confirmed when we went to air.
+
+Rayson Hi-Tech, a maker of embedded memory chips, is offering four point six four million H shares at two hundred and sixteen to two hundred and thirty Hong Kong dollars, to raise up to about one point zero seven billion Hong Kong dollars. A joint venture of Tencent and Hillhouse is a cornerstone investor. It lists on Friday the eighteenth. Why it matters: memory makers reported sharply lower gross margins in the third quarter, so this is a real test of appetite for chip names after last week's A I wobble. Also in the pipeline: J P J, a Chinese medicine maker, seeking up to two hundred and twenty-five million Hong Kong dollars, and Jingcun, due to list on Friday as well.
+
+The read-across for banks: fees in Asian equity capital markets are holding up better than in New York, but pricing is soft. Banks earn less per deal, and cornerstone investors are doing more of the work.
+
+Looking ahead. Tomorrow, Tuesday the fifteenth, Tanboer's debut and the Banco B P M board. Wednesday the sixteenth, British inflation. Thursday the seventeenth, the E C B and the Bank of England, both with hikes expected, the Bank of England seen as the closer call. The Swedish and Norwegian central banks are expected to hold this week. Friday the eighteenth, the Bank of Japan's decision, and the Hong Kong debuts of Rayson Hi-Tech and Jingcun. Monday the twenty-first, China's loan prime rates. Then the French budget deadline on the thirty-first of December, and Commerzbank's extraordinary meeting on the fourth of February.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A word on method. Our research tools could not reach the F T's own site again this morning, so this is our paraphrase of F T reporting as relayed by other outlets and newsletters. Treat the figures as second-hand until you check them in the paper.
+
+First, chips as collateral. The F T reported over the weekend that borrowing secured on A I chips, mainly graphics processors, has passed two hundred billion dollars, with one estimate at about two hundred and thirty billion. Why it matters: this is the collateral the E C B now wants to understand. Chips lose value fast, they are hard to repossess from a running data centre, and their resale value depends on the next generation not making them obsolete. A loan secured on a three-year asset to finance a fifteen-year building is a mismatch that a credit committee should price, and many have not. For bank lenders, the question is whether they hold this risk directly, or through lending to the private credit funds that do.
+
+Second, insurers buying ratings. The F T has reported that insurance companies are shopping for credit ratings on A I-related deals. Why it matters: insurers are among the biggest buyers of private investment grade debt, and capital charges depend on the rating. When buyers shop for ratings, it usually means the structure is complex and the rating is doing a lot of work. For European readers, this is a Solvency two question as much as a ratings one, and a reminder that the A I build-out is being financed through insurers' balance sheets as well as banks'.
+
+Third, Blackstone as Big Pharma's banker. The F T described how Blackstone has become a major source of financing for large drug makers, with names such as Merck, Pfizer and Teva among its clients, through structures such as royalty and development funding. Why it matters: this is private credit moving into investment grade corporate finance, the core business of the large banks. It takes high quality assets and fee income away from bank balance sheets, and it pushes banks towards lending to the funds rather than to the companies.
+
+Fourth, hedging data centre exposure. The F T has reported that Deutsche Bank has been exploring ways to hedge its data centre loans, including credit protection. This item is older, but it fits the theme of the week. Why it matters: when a large lender starts buying protection on a sector, risk transfer prices rise, and you can expect more synthetic securitisation of data centre books in twenty twenty-seven. That helps capital ratios, but it shows where banks think the tail risk sits.
+
+And in one line: the F T, like everyone else, covered the Fed's final Basel rules, which we discussed earlier.
+
+Taken together, the F T's coverage this weekend tells one story: the A I build-out is now financed by a chain of banks, private credit funds and insurers, and supervisors on both sides of the Atlantic are only starting to map that chain.
+
+Now, the cross-asset wrap.
+
+Rates first. The American ten-year yield ended the week at about four point eight eight per cent, its lowest since late November, as investors bought bonds during Thursday's sell-off. The two-year was around four point seven eight per cent earlier in the week. The curve is almost flat. So what for banks: a flat curve with a hiking Fed squeezes the carry on new securities, and keeps unrealised losses in bond portfolios large.
+
+Credit. American high yield spreads were around three hundred and fifty basis points early last week, still contained given the equity damage. The pressure is concentrated in A I-linked names and data centre developers, not in the broad market. So what: bank loan books are not seeing a general widening, but the sectors where banks were most eager to lend are the ones being repriced.
+
+F X. Dollar-yen is at about one hundred and sixty-one and a half, at the edge of intervention territory. So what: a stronger yen after a Bank of Japan hike would help Japanese importers, and weigh on the foreign earnings of the megabanks when translated back into yen.
+
+Commodities. Brent fell about six per cent on Friday to around eighty-five dollars, its lowest since August, after the House voted two hundred and thirteen to two hundred and eight to curb the Iran war. The Senate remains the real obstacle. So what: lower oil means lower headline inflation in a few months, the first piece of good news for central banks in a while, and less pressure on energy-heavy loan books.
+
+Equities. The S and P five hundred is at about seven thousand and sixty-six, down a little over three per cent on the week, and back below its two hundred day average. Asia bounced this morning, led by Tokyo.
+
+Our view, and it is a view. The market is trading two stories at once: central banks still tightening into slower growth, and a reassessment of how the A I build-out gets financed. Neither is a banking crisis. Bank capital is strong, and funding is calm. But both stories point in the same direction for bank credit in twenty twenty-seven: slower earnings growth, higher provisions in specific pockets, and supervisors asking harder questions about exposures that sit just outside the balance sheet. We would rather own the senior paper of diversified lenders with modest data centre books than chase the extra spread in names that lent hardest into the boom.
+
+Now, some market anecdotes.
+
+First, a number for the history books. Japan's Tankan for big manufacturers is at its highest since nineteen ninety-one. That is the year the Japanese bubble began to deflate. Japanese business confidence has needed thirty-five years to get back to where it was when the Nikkei was falling from its peak.
+
+Second, the quietest December in a decade. If no American I P O prices before the year end, December would be the first month without a single American I P O since January twenty sixteen. That is a remarkable turn for a market that was busy as recently as the summer.
+
+Third, Hong Kong's prime rate. H S B C had not raised it for three years. A twelve and a half basis point increase sounds small. But in a city where mortgages are priced off prime or the interbank rate, it is a reminder that the global tightening cycle has finally reached Hong Kong's homeowners.
+
+And now, this day in market history.
+
+On the fourteenth of December, two thousand and nine, Abu Dhabi gave Dubai ten billion dollars in a surprise rescue, on the very day that a four point one billion dollar Islamic bond issued by Nakheel, the property arm of Dubai World, was due. Dubai World had shocked markets three weeks earlier by asking creditors for a standstill on its debt. With Abu Dhabi's money, Nakheel paid the bond in full, and Dubai's stock market jumped more than ten per cent that morning. Dubai World's bank lenders, by contrast, were forced into a long restructuring.
+
+The lesson for today. Investors had assumed that anything tied to the Dubai government carried an implicit guarantee. It did, in the end, for the bondholders whose default would have been most embarrassing. But not for everyone, and not on the terms they expected. As banks and investors lend to the A I build-out on the assumption that a hyperscaler or a chip maker stands behind every project, it is worth remembering that implicit support is selective, and that the timing of rescue is set by the rescuer.
+
+That's the Bank Credit Briefing for Monday, the fourteenth of December. A big central bank week lies ahead, so check your terminal for anything that has broken since we recorded. Have a good week, and we'll talk tomorrow.
