@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-15.mp3",
+  "title": "Tuesday 15 December: Cyber fears hit banks",
+  "desc": "US bank shares lead a sell-off on cyber-risk worries, France's government survives censure votes with the OAT-Bund spread near 130bp, and Japan's megabanks slip ahead of an expected BoJ hike.",
+  "date": "2026-12-15",
+  "pub": "Tue, 15 Dec 2026 05:15:52 +0000",
+  "bytes": 11511266,
+  "dur": 1438
+ },
+ {
   "file": "Bank_Briefing_2026-12-14.mp3",
   "title": "Monday 14 December: Supervisors probe AI lending",
   "desc": "The ECB widens its review of banks' AI and data-centre exposures as chip-backed borrowing tops 200 billion dollars; the ECB, Bank of England and Bank of Japan are all expected to hike this week; UniCredit crosses 50 per cent of Commerzbank's voting rights.",
@@ -115,14 +124,5 @@
   "pub": "Thu, 26 Nov 2026 05:16:17 +0000",
   "bytes": 11387341,
   "dur": 1423
- },
- {
-  "file": "Bank_Briefing_2026-11-25.mp3",
-  "title": "Wednesday 25 November: AI trade cracks again",
-  "desc": "Nvidia and Asian chip stocks slide as Anthropic falls below its IPO price; FDIC shows US bank unrealised losses up almost 50% to $486bn; markets price a December Fed hike ahead of today's PCE.",
-  "date": "2026-11-25",
-  "pub": "Wed, 25 Nov 2026 05:07:01 +0000",
-  "bytes": 11312736,
-  "dur": 1414
  }
 ]

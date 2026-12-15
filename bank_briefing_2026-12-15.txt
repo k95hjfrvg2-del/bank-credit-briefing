@@ -1,0 +1,117 @@
+Good morning, and welcome to the Bank Credit Briefing for Tuesday, the fifteenth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, cyber risk has become a bank equity story. American bank shares led Wall Street lower on Monday, with JPMorgan down almost three per cent, as worries about attacks on the financial system fed on a weak tape for technology. The K B W bank index is now more than twenty per cent below its peak.
+
+Second, Paris bought itself some time. Prime Minister Lecornu survived Monday's censure motions because the National Rally abstained, and the ten-year spread between French and German debt sat around one hundred and thirty basis points. More motions could come from Wednesday.
+
+Third, central bank week. Japan's megabanks fell about two per cent this morning ahead of an almost certain Bank of Japan hike on Friday, while the E C B and the Bank of England decide on Thursday. And fourth, China's November data missed across the board, with property investment down more than twenty-two per cent so far this year.
+
+Later in the show: Europe, America and Asia, the I P O watch, the week ahead, our F T review, the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start with the banks and the cyber scare.
+
+Monday was an ugly session in New York. The S and P five hundred fell about one point two per cent to just under six thousand nine hundred and eighty-five. The Dow lost roughly five hundred points, or one per cent, and the Nasdaq dropped about one point two per cent. Banks led the decline. JPMorgan fell close to three per cent, Bank of America and Wells Fargo lost between two and three per cent, and Goldman Sachs about one point eight.
+
+The trigger was not a new event. It was an accumulation. On the eighth of December, an unverified online post claimed a breach at JPMorgan. The bank said it had found no evidence that this was true, and the shares recovered most of the drop that day. The next day, Jamie Dimon warned that fast progress in artificial intelligence is making cyber threats worse across finance, and said a recent JPMorgan service outage came from a failed software upgrade, not an attack. Banks also face an expensive overhaul of their encryption, with one estimate at around twenty-five billion dollars across the industry.
+
+Add the Australian episode we covered yesterday, when a denial of service attack took N A B's online banking down for about five hours, and investors are now putting a price on operational risk.
+
+The credit read. Cyber is an operational risk, not a balance sheet one, and nothing we have seen touches deposits, funding or capital. American bank senior spreads have widened far less than the shares. But two things matter for bondholders. First, operational risk capital: a major incident at a large bank would feed into the operational risk charge and into supervisory demands, at exactly the moment the Fed has finalised rules that free up capital. Second, the equity sell-off itself. The K B W index has fallen more than twenty per cent from its peak and hit a nine-month low last week, and eight of the ten largest American banks are in bear market territory. When equity is this weak, buybacks slow, and that is mildly good news for credit. A Fed still raising rates, with the Saint Louis Fed president, Alberto Musalem, saying a few more hikes are needed, keeps the pressure on.
+
+Treasuries rallied modestly on the sell-off. The two-year yield fell two basis points to about four point seven two per cent, the ten-year two basis points to four point eight six, and the thirty-year to about five point two four. That leaves the two to ten year curve at about fourteen basis points: still flat, still a headwind for net interest margins.
+
+One more American item for the bank credit desk. The F D I C has finalised its rules under the GENIUS Act on stablecoins, approved unanimously by its three-member board. Stablecoin reserves held at banks are treated as deposits of the issuer, insured up to two hundred and fifty thousand dollars, and the insurance does not pass through to the coin holders. In plain terms: banks can hold this money, but it is large, concentrated, uninsured and potentially fast-moving wholesale funding. Treat it like that in liquidity analysis.
+
+Now to Europe, and to Paris first.
+
+The French government survived. Prime Minister Lecornu faced a day of censure motions on Monday after forcing the social security budget through with the special constitutional procedure. The National Rally stuck to its line and abstained, so every motion failed. The ten-year spread over Bunds was roughly flat at about one hundred and thirty basis points, having touched one hundred and twenty-five last week, its tightest since late September.
+
+This is a reprieve, not a resolution. Further motions could follow from Wednesday on other parts of the social security bill, and the state budget still has to be in place by the thirty-first of December. Market commentary has suggested that any sign the National Rally would back a censure would push the spread back above one hundred and forty basis points quickly.
+
+The credit read for French banks. B N P Paribas, Credit Agricole, Societe Generale and B P C E trade off the sovereign. Their senior preferred and non-preferred spreads have tracked the French spread all autumn, and their large holdings of French government bonds tie their capital to the outcome. A calm Monday means the political premium is stable. It does not mean it is falling. Into year-end, with thin liquidity, we would not chase French bank senior tighter until the budget is done.
+
+To Italy. Banco B P M's board meets today on Credit Agricole's proposal to merge its Italian arm, Credit Agricole Italia, into Banco B P M. Under the plan, Banco B P M stays listed in Milan and Credit Agricole goes from about twenty-nine point six per cent to about forty-five per cent of the combined bank. Reports say the board has already authorised talks but wants better terms for the change of control. The numbers in circulation include a premium of about twenty per cent on expected twenty twenty-seven earnings multiples and a one billion euro special dividend. Completion would be in the second half of twenty twenty-seven.
+
+The credit read. For Banco B P M bondholders, a large, highly rated French parent at forty-five per cent is a positive, even without full control. Watch two things: the special dividend, which consumes capital at the target, and whether the merged bank keeps its own funding and M R E L strategy or leans on the parent's.
+
+Next door, Intesa Sanpaolo's offer for Monte dei Paschi is in its final stretch. The Italian competition authority cleared it on the second of December with heavy conditions, including the sale of hundreds of branches and limits on Intesa's influence over Generali through the Monte dei Paschi stake. Intesa has said it expects to close in December and to keep Mediobanca for wealth management and corporate and investment banking. For Monte dei Paschi senior and tier two, this is the end of a long journey toward a much stronger owner. For Intesa, the cost is a modest hit to its capital ratio, from a very high starting point.
+
+In Germany, the UniCredit and Commerzbank story is now about governance. UniCredit controls just over fifty per cent of Commerzbank's voting rights, counting instruments, and has asked for separate confidence votes on each member of Commerzbank's management board at the extraordinary general meeting on the fourth of February. Andrea Orcel has been put forward as future chair. Reports say Berlin will support two UniCredit-nominated independent members of the supervisory board. The credit view has not changed: a stronger parent supports Commerzbank senior and tier two, while the open question is what happens to Commerzbank's own curve, its additional tier one and its M R E L stack in an eventual merger with H V B.
+
+On Europe's subordinated debt market, a warning worth hearing. Bank additional tier one bonds are priced very tight. Figures cited from Bloomberg data show the yield gap between additional tier one and tier two narrowing from about one hundred and thirty-eight basis points in late October to about ninety-five basis points on the seventh of December. The I C E contingent convertible index was recently around two hundred and six basis points over benchmarks, against a long-run median of about three hundred and eighty-five. A Morgan Stanley strategist, writing late last week, argued that investors are underpricing the risk that banks skip calls, especially on bonds with low reset spreads, which have never been tested in a downturn.
+
+Our read: with rates rising on both sides of the Atlantic, the economics of calling a low-reset bond are less obvious than they were. Extension risk is real and it is not in the price. In the additional tier one market, we prefer high-reset paper from strong issuers.
+
+One supervisory note. On Monday the E C B extended, to the end of twenty twenty-seven, the transitional arrangement that lets banks use external ratings which assume government support when they set capital requirements on exposures to other banks. That avoids a jump in risk weights on interbank exposures next year. It is technical, but it is supportive at the margin for capital ratios.
+
+Reporting today. It is mid-December and no bank on our watchlist publishes results this morning. Results season starts with the American banks in the middle of January.
+
+Now to private credit, where the weather is turning.
+
+Two data points from the last fortnight. Investors asked to redeem about nine per cent of Blackstone's flagship private credit fund, worth about seventy-four and a half billion dollars, slightly less than the ten per cent of the previous quarter. But new sales in December have reportedly been below one hundred million dollars, against roughly a billion dollars a month before. And Cliffwater's corporate lending fund capped withdrawals for a fourth straight quarter, with about fifteen per cent of investors asking to leave and the fund paying out only up to its five per cent limit.
+
+Why it matters to banks. American banks have lent more than one and a half trillion dollars to non-bank lenders and funds, on call report data, with about another trillion committed and undrawn. That is the channel through which a private credit squeeze reaches bank balance sheets: subscription lines, back leverage, and revolvers. Today those loans are senior and well collateralised. But when inflows dry up and redemptions are gated, managers draw on bank lines. Watch commitment utilisation in the fourth-quarter numbers.
+
+Now to Asia.
+
+Asian markets followed Wall Street down. The Nikkei fell about one per cent, to around fifty-eight thousand. Korea's Kospi dropped more than three per cent and slipped below five thousand, led by chipmakers. The Hang Seng was down about one per cent. In Tokyo, Mitsubishi U F J, Sumitomo Mitsui and Mizuho were each down almost two per cent in the morning, as investors took profits ahead of the Bank of Japan.
+
+The Bank of Japan meets on Thursday and Friday. A Reuters poll found all seventy economists surveyed expect a hike from one point two five to one point five per cent, the highest since nineteen ninety-five. That is good for megabank margins over time. The short-term risk is in the bond books. The ten-year J G B yield has come down from a peak of about three point one per cent in late September, but holders of long J G Bs, including regional banks and life insurers, remain exposed to another leg higher. Dollar-yen is around one hundred and sixty-one and a half, deep in the zone where Tokyo has intervened before.
+
+In China, November's activity data, released this morning, disappointed. Industrial output grew four point six per cent from a year earlier, below forecasts around five. Retail sales rose just zero point five per cent. Fixed asset investment fell eight point nine per cent in the first eleven months, the sharpest contraction since April twenty twenty. And property investment was down twenty-two point one per cent, with new construction starts down almost twenty-five per cent.
+
+The credit read for Chinese banks. I C B C, China Construction Bank and their peers are not a solvency question; the state stands behind them. But the property numbers say asset quality pressure is not over, and margins remain squeezed by policy. The pressure is greatest at smaller and regional lenders.
+
+Time for the I P O watch.
+
+In America, the calendar is empty. No I P Os priced last week and none is scheduled this week, as the twenty twenty-six window closes. The listing that matters this week is an old one. Today is the first lock-up expiry for Anthropic, the artificial intelligence company that listed on Nasdaq this year. About three hundred and three million shares become free to sell, worth around thirty-five to thirty-seven billion dollars at recent prices. The shares fell about four per cent in pre-market trading on Monday to around one hundred and sixteen dollars, with a new model launch from rival OpenAI adding pressure. Further releases are scheduled for January, and the stock joins the Nasdaq one hundred on the twenty-first of December.
+
+Why it matters to banks: a smooth absorption of lock-up supply keeps the window open for next year's big listings, and that pipeline is a large part of the twenty twenty-seven fee story for Goldman Sachs, Morgan Stanley and JPMorgan. A messy one would cool it.
+
+In Hong Kong, Tanboer Group, a Chinese outdoor apparel maker, made its debut this morning. It raised about six hundred and thirteen million Hong Kong dollars, or seventy-eight million American dollars. The retail tranche was almost two hundred and ninety-three times oversubscribed, yet the shares opened flat at the offer price and rose at most two per cent in early trade. That gap between retail frenzy and a flat debut tells you the Hong Kong pipeline is being priced to clear, not to pop. Tomorrow, J P J, a traditional Chinese medicine spin-off from J B M Healthcare, is due to list in Hong Kong.
+
+In India, five I P Os open for subscription between today and Thursday, including Svatantra Microfin, a microfinance lender, which is worth watching as a read on appetite for Indian unsecured credit risk.
+
+Looking ahead. Today, the Banco B P M board, and the Anthropic lock-up. Wednesday, possible new censure motions in Paris. Thursday, the E C B and the Bank of England, both expected to raise rates by a quarter point. Friday, the Bank of Japan. Also this week: American producer prices and retail sales, and Micron's results, a test for the A I trade. On the twenty-first, the Nasdaq one hundred rebalance. The thirty-first of December is the French budget deadline. And on the fourth of February, the Commerzbank extraordinary general meeting.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A word on method. Our research tools could not reach the F T's own site this morning, so this is our paraphrase of F T reporting as relayed by other outlets. Treat the details as second-hand until you check them in the paper.
+
+First, cyber and the state. The F T reported on Monday that the British prime minister, Andy Burnham, judged it almost certain that Russia's security service was behind a cyber attack on Britain's energy sector in June. The paper also reported that most British energy companies have not yet mapped which of their systems rely on encryption that future advances in A I could break. Why it matters: this is the same problem Jamie Dimon is describing for banks, and it is the theme that hit bank shares yesterday. When a government attributes an attack to a state, supervisors follow, and the Bank of England and the P R A have operational resilience rules in force. Expect cyber to feature heavily in next year's stress testing.
+
+Second, a leveraged finance signal. According to the F T, Apollo and C V C are exploring bids for the airframe business of Melrose, the British aerospace group. Why it matters: two of the biggest private capital firms circling a British industrial asset means a sizeable buyout financing next year. The question for banks is who writes it. The F T reported a few weeks ago that banks have been winning back corporate lending share from private credit, as defaults in private credit rise. A deal like this would test that, and it would be a welcome fee for European leveraged finance desks.
+
+Third, project finance on a grand scale. The F T reported over the weekend that ExxonMobil is preparing to approve close to forty-five billion dollars of liquefied natural gas projects in Mozambique and Papua New Guinea within weeks, the bulk for Rovuma L N G. Why it matters: L N G projects of this size draw on export credit agencies, Japanese and European project finance banks, and multilateral lenders. For the Japanese megabanks and the French project finance houses, it is a long-dated asset pipeline, with country risk in Mozambique that a credit committee will price carefully.
+
+Fourth, a recovery lesson. The F T published the list of claims against the collapsed LIV Golf series. Unsecured creditors are reportedly seeking about five hundred and fifty million dollars, against a pool expected to be around thirty million. That is a recovery of about five cents on the dollar. It is a sports story, but the lesson is pure credit: when a business runs on a sponsor's goodwill rather than on cash flow, unsecured creditors are close to wiped out when the sponsor walks away.
+
+And fifth, in one line: the F T's report that borrowing secured on A I chips has passed two hundred billion dollars, which we covered yesterday, is now being widely picked up, and it is exactly the collateral the E C B wants to examine.
+
+Now, the cross-asset wrap.
+
+Rates. Treasuries rallied modestly on the equity sell-off, with the ten-year at about four point eight six per cent and the two-year at four point seven two. The Fed funds rate is four to four and a quarter per cent after last week's hike, and Fed officials still talk about more. So what for banks: a flat curve with rising short rates means deposit costs keep climbing faster than asset yields.
+
+Europe. The French-German ten-year spread is around one hundred and thirty basis points. Markets expect quarter-point hikes from both the E C B and the Bank of England on Thursday. So what: higher rates help European bank margins, but they also slow mortgage and corporate demand into twenty twenty-seven.
+
+Credit. Bank subordinated debt is priced for perfection, as we discussed, while equity is pricing a recession. That divergence between bank shares and bank bonds is the most interesting thing in the sector.
+
+F X. The dollar index is near a twenty-one-month high, at about one hundred and five point nine. Dollar-yen is around one hundred and sixty-one and a half, close to intervention territory. So what: a strong dollar tightens funding for emerging market and Asian borrowers that rely on dollar bonds.
+
+Commodities. Oil fell sharply last week, with West Texas Intermediate down nearly eight per cent to around seventy-seven dollars and Brent around eighty-five, after the House of Representatives voted to rein in the Iran war. Gold slipped below three thousand seven hundred dollars an ounce on the strong dollar and rate hike bets, and bitcoin fell to around forty-six thousand dollars.
+
+Our view, clearly labelled as a view. The market is pricing two separate things. Bank shares are pricing a slowdown, higher rates, and a new kind of operational risk. Bank bonds are pricing almost nothing at all. One of the two will move. Our bet is that the subordinated bond market, with tight spreads and thin year-end liquidity, is the one that adjusts, probably in January when supply returns. Senior paper from strong issuers is where we would want to be.
+
+Now, some market anecdotes.
+
+First, a month in American market structure. On the seventh of December, the major American stock exchanges began trading for twenty-three hours a day, five days a week. Last week showed the other side of it: when Anthropic shares fell about four per cent overnight ahead of today's lock-up expiry, the move happened while most of America was asleep. Price discovery now runs around the clock, and so does the risk.
+
+Second, the power of a rumour. When that unverified post claiming a JPMorgan data breach appeared on the eighth of December, JPMorgan shares dropped to a session low and the cost of options on cybersecurity stocks jumped as traders scrambled for protection. JPMorgan said it had found no evidence of a breach, and the shares closed down only about one per cent. Those who sold the panic made money. Those who bought cyber protection at the top paid a lot for a story that was not true.
+
+Third, a December record that nobody wants. One analysis pointed out this month that the S and P five hundred has fallen in each of the last two Decembers. A third losing December in a row would be something not seen since nineteen twenty-eight. After Monday's sell-off, the index needs a rally to avoid it.
+
+Finally, this day in market history.
+
+On the fifteenth of December, eighteen eighty-six, trading volume on the New York Stock Exchange passed one million shares in a single day for the first time. The lesson for today is in the anecdote we just told. Technology always expands what markets can do, from the telephone in the eighteen eighties to twenty-three-hour trading this month, and it also expands what can go wrong. Today's version of that risk is cyber, and it is now on the agenda of every bank supervisor.
+
+And a second date with a market lesson. Studies of the S and P five hundred since nineteen ninety-five show that stocks have tended to struggle from the end of November until the middle of December, and then to rise into year-end, with an average gain of about one point seven per cent after the fifteenth of December and gains about eighty per cent of the time. Today is that date. Whether this December follows the pattern, after one of the most difficult months for bank shares in years, we will find out in the next two weeks.
+
+That's the Bank Credit Briefing for Tuesday, the fifteenth of December. Please check your terminal for late news, especially from Milan, where the Banco B P M board meets today. Thank you for listening, and have a good day.
