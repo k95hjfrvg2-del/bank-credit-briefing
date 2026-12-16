@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Wednesday 16 December: Bank shares' record losing streak</title>
+   <description>US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&amp;P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.</description>
+   <itunes:summary>US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&amp;P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-16.mp3" length="10673049" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 05:17:13 +0000</pubDate>
+   <itunes:duration>00:22:14</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Tuesday 15 December: Cyber fears hit banks</title>
    <description>US bank shares lead a sell-off on cyber-risk worries, France's government survives censure votes with the OAT-Bund spread near 130bp, and Japan's megabanks slip ahead of an expected BoJ hike.</description>
    <itunes:summary>US bank shares lead a sell-off on cyber-risk worries, France's government survives censure votes with the OAT-Bund spread near 130bp, and Japan's megabanks slip ahead of an expected BoJ hike.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-27</guid>
    <pubDate>Fri, 27 Nov 2026 05:16:31 +0000</pubDate>
    <itunes:duration>00:23:33</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Thursday 26 November: Hot Inflation, Thanksgiving Calm</title>
-   <description>Core PCE hits a three-year high as Treasuries rally anyway, the Bank of England publishes its Financial Stability Report, and the Bank of Korea hikes to 3.25%.</description>
-   <itunes:summary>Core PCE hits a three-year high as Treasuries rally anyway, the Bank of England publishes its Financial Stability Report, and the Bank of Korea hikes to 3.25%.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-26.mp3" length="11387341" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-26</guid>
-   <pubDate>Thu, 26 Nov 2026 05:16:17 +0000</pubDate>
-   <itunes:duration>00:23:43</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

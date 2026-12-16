@@ -1,0 +1,113 @@
+Good morning, and welcome to the Bank Credit Briefing for Wednesday, the sixteenth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, the American bank sell-off rolled on. The K B W bank index fell about one and a half per cent on Tuesday, and the main bank exchange traded funds have now fallen for eleven sessions in a row, a record run. The index sits roughly a quarter below its summer peak.
+
+Second, Commerzbank is now, in practice, UniCredit's. UniCredit has crossed fifty per cent of the voting rights, and S and P has raised UniCredit to single A. The Commerzbank meeting on the fourth of February will replace almost the whole shareholder side of the supervisory board.
+
+Third, the inflation and rates picture. American core producer prices rose four tenths of a per cent in November, hotter than expected, and markets lean towards another Fed hike in January. Tomorrow the E C B and the Bank of England decide, and on Friday the Bank of Japan. And fourth, Paris: the government has survived again, but the budget fight is not over, with a possible final censure vote on Friday.
+
+Later in the show: Europe, America and Asia, the I P O watch, the days ahead, our F T review, the cross-asset wrap, some market anecdotes, and this day in market history.
+
+Let's start in New York.
+
+Tuesday was another poor day on Wall Street. The S and P five hundred lost about one point three per cent to around six thousand eight hundred and ninety. The Dow fell about one point six per cent, to roughly forty-seven thousand seven hundred, and the Nasdaq lost close to one per cent. Every one of the eleven sectors of the S and P finished lower, and financials were among the heaviest weights.
+
+The K B W bank index dropped about one and a half per cent. Depending on the source, it is now between twenty-three and twenty-five per cent below its August high. That is a bear market by any definition. Citigroup lost close to two per cent, JPMorgan more than one per cent, and Bank of America and Wells Fargo closed at fifty-two-week lows. The S and P bank exchange traded fund and its regional bank sister have now fallen eleven sessions in a row, the longest losing streak in their history, and some trackers count twelve for the regionals.
+
+What is driving it? Three things, in our reading. The cyber story we covered yesterday, after the denial of service attack in Australia and the warnings from Jamie Dimon. A Fed that is still hiking. And the slide in technology, with Nvidia now more than fifty per cent off its high. When the market sells the A I trade, it also sells the banks that finance it.
+
+The credit read. Bank bonds have been much calmer than bank shares, and nothing in this sell-off touches deposits, funding or capital. But eleven straight days of selling does change behaviour. With price to book ratios compressed, buybacks look less attractive and boards will slow them, which is good for bondholders. The risk is in the other direction: if the sell-off starts to look like a judgement on credit quality, especially on commercial real estate or on leveraged lending to the A I build-out, senior and subordinated spreads would follow. For now, we would watch regional bank senior paper and the large bank A T one and preferred market as the first places to show stress.
+
+Now to the inflation backdrop. November producer prices fell one tenth of a per cent, a smaller drop than the two tenths expected, and most of the decline came from a fall of more than fifteen per cent in gasoline. Strip out food and energy, and core prices rose four tenths of a per cent, above consensus. Price pressure is broadening. The Fed has already raised rates twice since September, and prediction markets put the odds of another quarter point in January at roughly three in four or higher.
+
+Retail sales for November come out today at eight thirty New York time, and the consensus is flat. A weak number would revive talk of a slowdown at the worst time for bank credit: rising rates and weaker consumers together are what pushes up card and auto losses. A strong number seals the January hike. Either way, the two-year Treasury yield, at about four point seven three per cent, is the price to watch.
+
+Now to Europe and the biggest structural story on the continent.
+
+UniCredit has crossed a line. Its voting rights in Commerzbank have reached just over fifty per cent, after its stake rose to about forty-six per cent of the capital. S and P has responded by raising UniCredit's long-term rating one notch, to single A from single A minus, and now treats Commerzbank as a core part of the group.
+
+At UniCredit's request, Commerzbank has called an extraordinary meeting for the fourth of February, where nine of the ten shareholder representatives on the supervisory board are due to be replaced. That is the vote that hands Andrea Orcel control of the boardroom, and with it the cost plan and capital policy in Frankfurt.
+
+The credit read. For UniCredit bonds, an upgrade to single A is a real positive: it widens the investor base for senior preferred and senior non-preferred paper and should keep spreads tight against Italian peers. For Commerzbank, the question is different. Its bondholders are becoming creditors of a subsidiary inside an Italian group. The rating agencies will look through to UniCredit, which helps. But the German supervisor and the E C B will focus on intragroup capital and liquidity, on M R E L at the Commerzbank resolution entity, and on what happens to Commerzbank's own distribution plans once UniCredit sets the agenda. Expect questions about whether Commerzbank's excess capital ends up moving south. For senior holders, little changes. For Commerzbank A T one holders, the coupon decision moves to a group that will run capital tightly.
+
+Staying in Italy. The Banco B P M board met on Tuesday to deal with a question raised by the E C B: whether the four directors linked to Credit Agricole face a conflict of interest when the board considers a merger with Credit Agricole Italia. A report that we could not confirm with a second source says the board unanimously tightened its conflict-of-interest safeguards and confirmed chief executive Giuseppe Castagna's mandate to keep talking while due diligence continues.
+
+Why it matters. When the supervisor itself raises governance questions on a deal, timelines tend to slip. For Banco B P M bondholders, a tie-up with a French-owned group would almost certainly be credit positive, with a stronger parent and a larger, more diversified Italian franchise. But this is one more sign that Italian bank consolidation is running through Frankfurt as much as through Milan.
+
+Now to France, where the political risk has not gone away. On Monday, the National Assembly rejected two more censure motions against Prime Minister Lecornu, with well under the two hundred and eighty-eight votes needed. The National Rally again held back. Lecornu then used the forty-nine three procedure once more for the next part of the social security bill. A final censure motion could come on Friday, after the last reading.
+
+The credit read. As long as the National Rally abstains, the government survives, and the spread of French ten-year debt over Bunds has stayed around one hundred and thirty basis points. That is wide, and it caps how tight the senior paper of B N P Paribas, Societe Generale, Credit Agricole and B P C E can trade, since French bank spreads track the sovereign. The thirty-first of December deadline for the full budget is the next real test.
+
+On the results calendar, a quiet day. None of the banks on our watchlist reports today, in Europe, America or Asia. In the regulatory column, beyond the E C B's intervention at Banco B P M, we found no new capital add-ons, fines or buffer decisions in the past twenty-four hours.
+
+Now to Asia.
+
+Asian markets fell again this morning. The Nikkei was down about one point two per cent at around fifty-seven thousand five hundred. The Hang Seng fell about one point six per cent, and the Kospi slipped back below five thousand, after a drop of more than four per cent in an earlier session, led by chipmakers. Dollar-yen is close to one hundred and sixty-one point seven.
+
+Japanese banks are in an odd spot. The Bank of Japan meets on Thursday and Friday and is widely expected to raise its policy rate by a quarter point, to one and a half per cent. Higher rates are good for the megabanks' lending margins, and yet the shares have been falling, with Mizuho, M U F G and S M F G down between half a per cent and one and a half per cent in a recent session. The market is weighing the margin gain against losses on bond portfolios and the wider risk-off mood.
+
+Mizuho gave the bulls something to hold on to. Its chief executive, Masahiro Kihara, said the group now targets a return on equity of sixteen per cent, after hitting its target of more than twelve per cent two years early. For context, that would put Mizuho close to the returns of the best American and European banks. For bondholders, higher profitability supports the large total loss absorbing capacity programmes the megabanks run in dollars and euros, which remain among the steadiest names in the Asian bank market.
+
+One more Japanese item: reports say the three megabanks are expected to get access to advanced A I models restricted for cyber defence. It fits the theme. Operational resilience is becoming a competitive advantage, and supervisors in Tokyo, London and New York are all moving in the same direction.
+
+For China and Hong Kong, nothing bank-specific overnight. The point that matters is still the weak November data we covered yesterday, with property investment down more than twenty-two per cent so far this year, which keeps pressure on the big state banks' margins and on Hong Kong commercial property lenders.
+
+Time for the I P O watch.
+
+In the United States, the market is closed for the year, in practice. One tracker shows no deals set to price this week, and the only recent pricings were blank-cheque companies earlier in the month. With bank stocks in a bear market and Nvidia off by half, this is not the moment to launch.
+
+India is where the action is. Two financial companies listed on the Bombay and National stock exchanges this morning. Veritas Finance, a lender to small businesses and the self-employed, raised about one thousand one hundred and eighty-four crore rupees, roughly one hundred and thirty million dollars, at a top price of one hundred and thirty rupees a share. It opened about seven per cent below its issue price. InCred Holdings, the parent of a diversified non-bank lender, raised about one thousand four hundred and ninety-four crore rupees. Its book was oversubscribed, but its debut also disappointed.
+
+Why it matters. Indian non-bank lenders depend heavily on bank funding, and both deals show that equity investors are getting pickier about the sector. Weak debuts raise the cost of capital for the whole segment, and for the banks that lend to it, that is a reminder to watch concentration.
+
+In Hong Kong, the I P O market stays busy. The best debut of the quarter was Hefei Kuxin Microelectronics, a chip designer, whose shares more than doubled on their first morning on the eighth of December. Tanboer Group was due to list on Tuesday after offering its shares at between nine and eleven Hong Kong dollars, raising up to about seventy-eight million American dollars; we could not confirm its first-day move. Next up are Po Chai Yuen Wo, a traditional Chinese medicine group, expected today, and Rayson, a memory chip company, on Friday.
+
+The pipeline also includes Sillverton Industries in India, which opens to the public today, aims to raise about four hundred and twenty-five crore rupees, and plans to list on the twenty-third. For the investment banks, a busy Asian calendar is one of the few bright spots in a slow end to the year.
+
+Looking ahead. Today, American retail sales. Thursday, the E C B, expected to raise its deposit rate by a quarter point to two point seven five per cent, and the Bank of England, where a rise to four and a quarter per cent is likely but not certain. Friday, the Bank of Japan, expected to go to one and a half per cent, and a possible final censure vote in Paris. On the twenty-first, the Nasdaq one hundred rebalance. The thirty-first of December is the French budget deadline. And on the fourth of February, the Commerzbank meeting.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. As yesterday, our research tools could not reach the F T's own site, so this is our paraphrase of F T reporting as relayed by other outlets, and some of it dates from the past week rather than the past day. Treat the details as second-hand until you check them in the paper.
+
+First, bank capital in America. The F T has reported that the final American version of the Basel three rules cuts capital requirements for the largest banks by about four per cent, and by close to six per cent, or about sixty billion dollars, once last year's easing of the leverage ratio is included. Why it matters: this is the opposite of the European path, where the C R R three output floor still pushes risk weights up over time. More capital headroom in New York means larger buybacks over the next two years, and a widening gap in returns between American and European banks. For credit investors, the American banks look slightly weaker on capital, but the European banks find it harder to compete.
+
+Second, credit insurance as a capital tool. The F T has reported that banks can use credit insurance to reduce the capital charge on loans, and it found that premiums on data centre exposure run at fifty to seventy per cent of what banks earn on the insured part of those loans. Why it matters: banks are keeping the client and the fees while sending much of the risk, and most of the margin, to insurers. That is a significant risk transfer trade that supervisors are watching closely. For a credit analyst, the question is counterparty risk. If the insurer is weak, the capital relief is weak, and these structures have not yet been tested in a downturn.
+
+Third, the weakest borrowers. On the ninth of December, the F T reported that America's lowest-rated companies now pay the widest premium over stronger credits since the start of the pandemic. Why it matters: the market is separating good credit from bad, rather than selling everything. That is healthy, but it is also where losses start, first in triple C high yield and in private credit, and then in the leveraged loan books of the banks that fund those lenders.
+
+Fourth, A I debt and governments. The F T reported, citing the Bank for International Settlements, that the wave of debt issued to fund A I could compete with governments for bond buyers and push borrowing costs up. Why it matters: we see it in Oracle, which burned more than twenty-four billion dollars of free cash flow last quarter and now carries close to one hundred and thirty-five billion dollars of debt. When technology companies issue at that scale, there is less room for sovereigns, and for bank senior paper, at the same price.
+
+Fifth, private capital as a lender. The F T has described how Blackstone has become a major financier to big drug companies, funding research in return for royalties. Why it matters: private capital is taking business that would once have gone to bank loan desks and bond underwriters. Combine that with the F T's earlier report that I N G and Societe Generale have been selling down data centre loans, and you see the European banks pulling back from concentrated A I exposure, while private funds and insurers take more of it.
+
+One line on the F T's themes for this week: expect the paper to lead on the three central bank decisions and on French politics, both covered elsewhere in this episode.
+
+Now, the cross-asset wrap.
+
+Rates. The American ten-year Treasury eased slightly on Tuesday, to about four point eight three per cent, with the two-year near four point seven three. The curve is still almost flat. So what for banks: a flat curve with rising short rates squeezes deposit-funded lenders, especially the regionals. In Europe, the ten-year Bund fell about three basis points to roughly three point zero nine per cent, and the ten-year gilt fell about four basis points to just under five per cent. Bonds rallied as equities fell. For the British banks, a five per cent gilt still means higher mortgage rates and steady margins.
+
+Credit. Oracle is the single name everyone is watching. Its credit default swaps traded at record wides earlier this month, near three hundred and eighty-five basis points, and they tightened after results. Shares jumped close to ten per cent on Tuesday. So what: the market is willing to fund A I spending, but at high yield prices for a triple B company, and that is the price banks face when they syndicate data centre loans.
+
+Currencies. The euro fell to about one point zero seven three dollars, a twenty-one-month low, and dollar-yen is near one hundred and sixty-one point seven. So what: a strong dollar raises the cost of dollar funding for European and Asian banks, and a weak yen keeps alive the question of intervention by Tokyo.
+
+Commodities. Brent fell to around eighty-four dollars a barrel, near its lowest since August. Gold is around three thousand seven hundred dollars an ounce. Bitcoin fell again to about forty-five thousand dollars. So what: lower oil helps headline inflation, but core is the problem, as the producer price data showed.
+
+Equities. The Stoxx six hundred fell about one point two per cent on Tuesday, with banks among the laggards, and the F T S E one hundred lost about one point four per cent. Asia is lower again this morning.
+
+Our view, and it is a view. The market is now pricing a world where central banks keep raising rates even as the A I trade, the engine of this year's gains, is running out of fuel. That is a bad mix for bank equity, which is why the bank index is in a bear market. But it is not yet a bad mix for bank credit. Capital is high, deposits are stable, and boards are being pushed towards caution. The trade-off we would watch is simple: if retail sales and the January Fed meeting show the consumer cracking under higher rates, the story moves from bank shares to bank bonds.
+
+Now for some market anecdotes.
+
+First, a record nobody wanted. The S and P bank exchange traded fund has fallen eleven days running, the longest losing streak since it launched about twenty years ago. It did not do that during the regional bank crisis of twenty twenty-three, or during the pandemic. The moves have been small and steady rather than dramatic, which, if anything, makes the streak more telling.
+
+Second, the cash bonfire. Oracle spent close to thirty-one billion dollars on capital investment in a single quarter, almost five times its operating cash flow, and burned more than twenty-four billion dollars of free cash. The market's reaction? The shares rose by around ten per cent, because it signed about forty-two billion dollars of new A I cloud contracts. Few companies in history have been rewarded for spending that fast.
+
+Third, a change of scenery in your wallet. The E C B has chosen the design for the next series of euro banknotes: rivers and birds, replacing the bridges and windows we have carried since two thousand and two. Do not expect to spend them soon. The first new notes are not due until the early twenty-thirties.
+
+And now, this day in market history.
+
+On the sixteenth of December, twenty fifteen, the Federal Reserve raised interest rates for the first time in almost a decade, moving its target range from zero to a quarter of a per cent up to a quarter to half a per cent. The move was fully expected, and the stock market rose on the day. It ended seven years of zero rates after the financial crisis.
+
+The lesson for today. Liftoff in twenty fifteen was slow and careful, and the Fed raised only once more over the following year. This week, central banks in Washington, Frankfurt, London and Tokyo are all hiking at once, into slowing growth and falling equity markets. Bank investors in twenty fifteen worried that rates would stay too low for too long. Today the worry runs the other way.
+
+And one more, from twenty-three years earlier. On the sixteenth of December, nineteen ninety-two, I B M shares hit their lowest level since nineteen eighty-one as Wall Street digested the first layoffs in the company's history. The great technology champion of its age had lost its edge. Something to think about in a week when Nvidia has halved.
+
+That's the Bank Credit Briefing for Wednesday, the sixteenth of December. American retail sales are out later today, and the central banks start tomorrow, so check your terminal for late news. Thanks for listening, and have a good day in the market.

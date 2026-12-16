@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-16.mp3",
+  "title": "Wednesday 16 December: Bank shares' record losing streak",
+  "desc": "US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.",
+  "date": "2026-12-16",
+  "pub": "Wed, 16 Dec 2026 05:17:13 +0000",
+  "bytes": 10673049,
+  "dur": 1334
+ },
+ {
   "file": "Bank_Briefing_2026-12-15.mp3",
   "title": "Tuesday 15 December: Cyber fears hit banks",
   "desc": "US bank shares lead a sell-off on cyber-risk worries, France's government survives censure votes with the OAT-Bund spread near 130bp, and Japan's megabanks slip ahead of an expected BoJ hike.",
@@ -115,14 +124,5 @@
   "pub": "Fri, 27 Nov 2026 05:16:31 +0000",
   "bytes": 11311900,
   "dur": 1413
- },
- {
-  "file": "Bank_Briefing_2026-11-26.mp3",
-  "title": "Thursday 26 November: Hot Inflation, Thanksgiving Calm",
-  "desc": "Core PCE hits a three-year high as Treasuries rally anyway, the Bank of England publishes its Financial Stability Report, and the Bank of Korea hikes to 3.25%.",
-  "date": "2026-11-26",
-  "pub": "Thu, 26 Nov 2026 05:16:17 +0000",
-  "bytes": 11387341,
-  "dur": 1423
  }
 ]
