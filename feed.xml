@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Thursday 17 December: Central banks tighten into slowdown</title>
+   <description>ECB and Bank of England set to hike into weak euro-area data; US bank shares end a record 12-day losing streak; the Fed's Bowman warns AI data-centre financing could threaten financial stability.</description>
+   <itunes:summary>ECB and Bank of England set to hike into weak euro-area data; US bank shares end a record 12-day losing streak; the Fed's Bowman warns AI data-centre financing could threaten financial stability.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-17.mp3" length="11018075" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 05:18:10 +0000</pubDate>
+   <itunes:duration>00:22:57</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wednesday 16 December: Bank shares' record losing streak</title>
    <description>US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&amp;P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.</description>
    <itunes:summary>US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&amp;P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-11-30</guid>
    <pubDate>Mon, 30 Nov 2026 05:11:41 +0000</pubDate>
    <itunes:duration>00:22:51</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Friday 27 November: BoE cuts bank capital</title>
-   <description>The Bank of England cuts UK bank capital requirements by about 50bp and flags $4trn of AI exposure; euro area backs Hernández de Cos for ECB president; S&amp;P reviews France tonight.</description>
-   <itunes:summary>The Bank of England cuts UK bank capital requirements by about 50bp and flags $4trn of AI exposure; euro area backs Hernández de Cos for ECB president; S&amp;P reviews France tonight.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-11-27.mp3" length="11311900" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-11-27</guid>
-   <pubDate>Fri, 27 Nov 2026 05:16:31 +0000</pubDate>
-   <itunes:duration>00:23:33</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

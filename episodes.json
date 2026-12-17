@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-17.mp3",
+  "title": "Thursday 17 December: Central banks tighten into slowdown",
+  "desc": "ECB and Bank of England set to hike into weak euro-area data; US bank shares end a record 12-day losing streak; the Fed's Bowman warns AI data-centre financing could threaten financial stability.",
+  "date": "2026-12-17",
+  "pub": "Thu, 17 Dec 2026 05:18:10 +0000",
+  "bytes": 11018075,
+  "dur": 1377
+ },
+ {
   "file": "Bank_Briefing_2026-12-16.mp3",
   "title": "Wednesday 16 December: Bank shares' record losing streak",
   "desc": "US bank shares extend a record eleven-day slide into a bear market; UniCredit passes 50% of Commerzbank voting rights and wins an S&P upgrade to A; hot US core PPI ahead of ECB, BoE and BoJ hikes.",
@@ -115,14 +124,5 @@
   "pub": "Mon, 30 Nov 2026 05:11:41 +0000",
   "bytes": 10973353,
   "dur": 1371
- },
- {
-  "file": "Bank_Briefing_2026-11-27.mp3",
-  "title": "Friday 27 November: BoE cuts bank capital",
-  "desc": "The Bank of England cuts UK bank capital requirements by about 50bp and flags $4trn of AI exposure; euro area backs Hern\u00e1ndez de Cos for ECB president; S&P reviews France tonight.",
-  "date": "2026-11-27",
-  "pub": "Fri, 27 Nov 2026 05:16:31 +0000",
-  "bytes": 11311900,
-  "dur": 1413
  }
 ]
