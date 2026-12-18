@@ -1,0 +1,121 @@
+Good morning, and welcome to the Bank Credit Briefing for Friday, the eighteenth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, a split decision in Threadneedle Street. The Bank of England held Bank Rate at four per cent by five votes to four, when markets had priced roughly an eighty per cent chance of a hike. The E C B, by contrast, did raise, by a quarter point, taking its deposit rate to two point seven five per cent.
+
+Second, the Bank of Japan has just raised its policy rate to one and a half per cent, the highest since nineteen ninety-five, and the most hikes in a single calendar year since nineteen eighty-nine. Good news for Japanese bank margins, less so for anyone long the long end of the J G B curve.
+
+Third, a violent relief rally on Wall Street. The S and P five hundred rose three point two per cent, its second-best day of the year, and the Dow added more than a thousand points, even as the ten-year Treasury yield pushed up towards five per cent. American bank shares, which have just lived through their longest losing streak in at least two decades, joined in.
+
+Later: U K motor finance, UniCredit and Commerzbank, Asia, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start with the central banks, because they set the tone for everything else.
+
+The Bank of England first. Five members voted to keep rates at four per cent, and four wanted to go to four and a quarter. Governor Andrew Bailey voted with the majority and described it as a close call. The minutes leave the door open to a rise in February, especially if energy prices climb again. The Bank raised rates in November, and inflation is running at three point six per cent.
+
+For U K bank credit, a hold is not a big deal on its own. Structural hedges at Lloyds, NatWest and Barclays keep rolling into higher yields whatever the committee does at the margin. What matters more is the signal: a central bank this divided is a central bank that sees growth weakening. October's G D P print showed no growth at all. That is where the asset quality conversation starts for U K lenders in twenty twenty-seven.
+
+Now Frankfurt. The E C B raised its three key rates by a quarter point, the third hike this year, with the deposit rate moving to two point seven five per cent from the twenty-third of December. The Governing Council said the energy shock from the Iran war is proving more persistent than it expected, and it refused to pre-commit to any path. Reports from the meeting suggest policymakers are open to another move early next year, and staff still see headline inflation above target as far out as twenty twenty-eight.
+
+So the euro area has a central bank tightening into a slowdown: December's composite purchasing managers' index fell to a six-month low, and France is in contraction. For deposit-rich banks in Spain, the Nordics and the Benelux, another quarter point is still a tailwind for net interest income. For lenders with heavy small business and commercial property books, it is one more turn of the screw on borrowers. Our view: senior and senior non-preferred paper can live with this comfortably. The place where this cycle may eventually show a cost is the weaker end of A T one, and the second-tier commercial property lenders.
+
+Then Tokyo, this morning. The Bank of Japan raised its short-term policy rate by a quarter point to one and a half per cent, by seven votes to two, with the same two dissenters as in September. The statement warned that a weaker yen could push up prices, especially for durable goods. The yen firmed briefly, by about three tenths of a per cent, and then gave some of it back to around one hundred and sixty-one point four to the dollar.
+
+The bond market had already moved. On Thursday the ten-year J G B yield jumped about twelve basis points to around two point six nine per cent, on reports that Japan plans roughly forty trillion yen of extra bond issuance in fiscal twenty twenty-seven. For M U F G, S M B C and Mizuho, every hike widens deposit margins, which is why their earnings have been so strong. The other side is unrealised losses on bond portfolios and on regional banks' J G B holdings. The megabanks have shortened duration a lot; some regionals have not.
+
+Now, the U K story that matters most for one name in particular: motor finance.
+
+On Tuesday, the Financial Conduct Authority said it would no longer defend the legal challenges to its industry-wide motor finance compensation scheme, a programme worth about nine point one billion pounds including roughly seven and a half billion of payouts. The regulator admitted errors in its underlying data, though it says they should make little or no difference to average compensation. It has asked the Upper Tribunal to pause proceedings until the sixteenth of February so it can wind the scheme down.
+
+What replaces it? Redress will now be handled lender by lender, and the F C A says firms should still pay at least what the scheme would have paid. Lloyds, the largest lender in the space, fell three per cent on Tuesday, and Close Brothers also dropped. Lloyds says it will not increase its two billion pound provision.
+
+For credit, this is a story about uncertainty, not size. Lloyds can absorb two billion pounds many times over. But a lender-by-lender process means more complaint handling, more litigation risk and a longer tail before the number is final. For the smaller specialist lenders in motor finance, where the provision is large relative to capital, that tail matters more, and it is the kind of thing that keeps a lid on capital returns. We would not expect a ratings impact for the big U K banks.
+
+Now to the continent, and the deal of the year in European banking.
+
+UniCredit is now attributed just over fifty per cent of the voting rights in Commerzbank, at fifty point zero five per cent. An extraordinary shareholder meeting on the fourth of February is set to replace nine of the ten shareholder representatives on Commerzbank's supervisory board. UniCredit has also disclosed further purchases of Commerzbank shares outside the offer earlier this month.
+
+The rating agencies are already reading it as done. S and P has raised UniCredit's issuer and senior preferred ratings from A minus to A, with a stable outlook, and now treats Commerzbank as a core subsidiary of the group. Commerzbank itself is in good shape: nine-month operating profit was up seventeen per cent to four billion euros, and net profit up forty-one per cent to two point seven billion.
+
+The credit read-across is worth spelling out. For Commerzbank senior and senior non-preferred, core subsidiary status is a support story, and spreads have already moved toward UniCredit's curve. The questions for twenty twenty-seven are about structure: how UniCredit organises its resolution strategy and internal M R E L downstreaming into a German subsidiary, whether Commerzbank keeps issuing externally, and what the German supervisor and the S R B want to see on ring-fencing. Watch for any guidance on the funding plan at the February meeting.
+
+Elsewhere in Europe. Bank shares had a rough start to the week: on Tuesday the European banks index fell two point six per cent to a six-month low, with Greek lenders National Bank of Greece and Alpha Bank down about eight per cent each. On Thursday the sector bounced, up about one and a third per cent by mid-afternoon, and in London Barclays rose three and a half per cent, Standard Chartered and NatWest about two and three quarter per cent, Lloyds two per cent and H S B C close to two per cent. The Stoxx six hundred closed up about one point two per cent.
+
+H S B C has said that from the first of January it will account for its stake in Bank of Communications at fair value, rather than as an associate. That makes the number more transparent, and more volatile. The buyback also continues, with close to a million shares repurchased on Wednesday.
+
+In France, the budget endgame continues. Prime Minister Lecornu used the constitutional fast-track to push the twenty twenty-seven state budget through the Assembly, exposing his government to no-confidence motions. The ten-year O A T to Bund spread was about one hundred and thirty basis points at the start of the week, well below October's peak of about one hundred and seventy-five. For French bank credit, the spread is the transmission channel: B N P, Credit Agricole, Societe Generale and B P C E trade off the sovereign, and the market has given France the benefit of the doubt for now.
+
+Now to America.
+
+Reuters described the past few weeks as the worst rout for American bank stocks in decades. The big bank exchange traded funds fell for a record number of sessions, and shares of JPMorgan, Bank of America, Morgan Stanley and Goldman Sachs are all at least twenty per cent off their highs. The reasons stack up: a Federal Reserve that is now hiking, a ten-year Treasury near five per cent, worries about private credit and about concentration in A I data-centre lending, and softer investment banking. Bank of America said earlier this month it expects fourth-quarter investment banking fees to fall about ten per cent.
+
+There is also a new legal headline. Reports on Thursday said JPMorgan, Capital One, Bank of America, Wells Fargo and T D Bank have been cited in a Justice Department investigation into so-called debanking. Details are thin, so treat it as one to watch rather than one to price.
+
+Thursday brought relief. Every sector of the S and P five hundred rose, and banks participated. But the rally was led by chips, and it came with higher yields, not lower ones. One Fed official, from Cleveland, said the central bank will need to raise rates a few more times next year. For U S bank credit, that combination is mixed: better net interest margins, but more pressure on commercial property, on leveraged borrowers, and on unrealised securities losses. Spreads on big bank senior paper remain well anchored. The pressure, as ever, is in the regionals and in A T one style preferreds.
+
+Now to Asia.
+
+Beyond the Bank of Japan, the region traded higher overnight. M S C I's Asia Pacific index was up close to one per cent early on, with Hong Kong, Taiwan and the Nikkei all about one per cent higher, after Thursday's big gains, when the Nikkei rose three per cent and the Kospi two point three. That held up despite Micron. The memory chip maker beat estimates, with quarterly revenue of sixty-three point six billion dollars, guided above consensus at about sixty-eight billion, and added thirty-six billion dollars to its buyback. Its shares still fell between six and nine per cent after hours, on worries about margins and start-up costs. Nasdaq futures slipped about one per cent in Asia.
+
+For Asian banks, the chip cycle matters directly in Korea and Taiwan, where corporate loan books and trade finance follow semiconductor exports, and indirectly through the A I data-centre lending that Japanese megabanks have been pushing hard.
+
+In India, the Reserve Bank fined fourteen banks a combined sixty-six million rupees or so, mostly for compliance lapses. The sums are trivial, but one finding stands out: Union Bank was cited for manual interference in asset classification on some farm loans. That is the point a credit analyst should note.
+
+And in Hong Kong, the market is busy. The local Standard reports a record daily turnover of two hundred and sixty point three billion Hong Kong dollars, and the securities regulator says I P O proceeds in the first eleven months of the year rose fifty-seven per cent to four hundred and ten billion Hong Kong dollars.
+
+Reporting today: none of the banks on our watchlist publishes results this Friday. The quarterly season resumes in mid-January with the big American banks.
+
+Time for the I P O watch.
+
+In Hong Kong, the debut of the week was Rayson Hi-Tech, a Chinese memory chip maker. It raised about one billion Hong Kong dollars, roughly one hundred and twenty-eight million U S dollars, at two hundred and eighteen Hong Kong dollars a share. The stock opened at two hundred and seventy-nine eighty, reached as high as three hundred and nineteen, and traded around forty-four per cent above the offer price; one report puts the intraday peak even higher. The retail tranche was about seven hundred and fourteen times covered, with more than forty-six thousand applicants. Why it matters: memory chips are the hottest theme in Asian equities, and Hong Kong is now the venue of choice for Chinese tech issuers.
+
+Not every deal flies: J P J, a traditional Chinese medicine maker, fell on its Hong Kong debut. And Alkaidsemi Technologies, another chip company, has launched an offering of up to about six hundred million Hong Kong dollars.
+
+In India, the big one is Carlsberg India, the local arm of the Danish brewer. The books opened on Thursday and close on Monday the twenty-first, with a price band of four hundred and four to four hundred and twenty-five rupees. It is entirely an offer for sale by the parent, worth about thirty-six point seven billion rupees, and the company is valued at about two hundred and forty-five billion rupees at the top of the range. Listing is planned for the twenty-fourth of December.
+
+In the United States, the calendar is all but empty into Christmas. The only notable debut was LIS Technologies, a small company developing laser technology for isotope separation, which raised about eighteen point six million dollars at six dollars a share and traded as high as eight dollars and eight cents on its first day on Tuesday. The read-across for the banks is simple: Hong Kong and India are carrying Asian equity capital markets fees into year end, while the U S pipeline rests until January.
+
+Looking ahead. Monday the twenty-first, the Carlsberg India book closes. On the twenty-third, the E C B's new deposit rate takes effect. On the twenty-fourth, Carlsberg India lists, and Imperial Brands faces the deadline for an improved bid, which we will come to in a moment. On the twenty-sixth and twenty-seventh of January, the Fed. On the third of February, U B S full-year results. On the fourth of February, both the Bank of England decision and the Commerzbank extraordinary meeting. And on the sixteenth of February, the end of the pause in the U K motor finance litigation.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. A note first. Our research tools again could not reach the F T's own website, so we cannot read its pages directly. What follows is our paraphrase of F T reporting as relayed by other outlets,, and some items are a few days old. Check the details in the paper.
+
+First, Japan. The F T reports that economists now expect Japanese policy rates to rise to around two per cent next year, as the Bank of Japan steps up its fight against inflation. That was the setup for this morning's hike to one and a half per cent. Why it matters for credit: a two per cent policy rate would be the highest in about three decades and would keep lifting megabank deposit margins, but it also raises the cost of the yen carry trade that funds so much global credit, and it raises the bar for Japanese life insurers and banks to keep buying foreign bonds instead of domestic ones.
+
+Second, the financing of the A I build-out. The F T reported on Monday that JPMorgan expects lending against A I chips to grow to about four times the size of data-centre financing by twenty thirty-one, with chip-backed loans already tallied at around two hundred and thirty billion dollars, most of it raised this year. For bank credit, that is a new asset class with a short economic life: the collateral depreciates in a few years, which is very different from a building with a long lease.
+
+Third, and related, the F T reported on Tuesday that Nvidia is giving Amazon three hundred and sixty-four days to pay for tens of billions of dollars of advanced chips. One day short of a year. It is vendor financing, and it adds to the circularity that the Fed's Michelle Bowman warned about earlier this week. Our read: when suppliers finance customers, bank and bond investors need to look harder at who really carries the credit risk.
+
+Fourth, banks laying off that risk. Earlier F T reporting, from November, said Barclays had sounded out insurers about default protection on more than ten billion dollars of A I infrastructure loans, and that H S B C had explored similar cover, at premiums of half to two thirds of what the banks earn on the insured slice. Other reports this month say I N G and Societe Generale are selling down data-centre loans. The direction is clear: European banks want the origination fees, not the concentration.
+
+Fifth, private credit. The F T has described how Blackstone has become a banker to big pharmaceutical companies, financing research and development in exchange for royalties, with clients including Merck, Pfizer and Teva. It is another example of private credit taking business that used to sit with bank lenders, and of risk moving to a less transparent corner of the market.
+
+Sixth, leveraged M and A. The F T reported that Imperial Brands rejected a joint approach from Altria and Japan Tobacco, valued at around twenty-eight to twenty-nine billion pounds, with the bidders preparing an improved offer before a deadline on the twenty-fourth. Imperial's bonds would be at the centre of any deal, and a break-up of this kind would mean a large acquisition financing package for the banks.
+
+Now, the cross-asset wrap.
+
+Rates first. The ten-year Treasury yield rose for a second day, to roughly four point nine nine per cent, from about four point nine at midweek, with the thirty-year in the five point three to five point four range. So what for banks: a steeper curve helps margins but deepens unrealised losses on bond portfolios. In Japan, the ten-year J G B sits near two point seven per cent. In France, the O A T spread to Bunds is around one hundred and thirty basis points.
+
+Credit. Early in the week high yield spreads were widening: the U S high yield index spread moved out to about three point nine per cent, and the C D X high yield index traded around three hundred and eighty basis points. We did not have a verified close for Thursday, but with equities up three per cent, the direction will have been tighter. So what: high yield is where a slowdown would show first, and it is where bank leveraged lending books are exposed.
+
+Currencies. The dollar index eased about half a per cent to around one hundred and six. The euro is near one point zero seven, and dollar-yen around one hundred and sixty-one, close to its weakest yen level in four months even after the hike. So what: a yen this weak is exactly what the Bank of Japan says it is worried about, so the pressure for another hike stays on.
+
+Commodities. Brent crude jumped four per cent to settle at eighty-nine dollars and sixty-six cents. Gold firmed to about three thousand seven hundred dollars an ounce. So what: oil is the reason central banks are still hiking, and every leg higher pushes the first cut further out.
+
+Equities. The S and P five hundred closed at seven thousand one hundred and ninety-six, up three point two per cent, the Nasdaq up about four per cent, the Stoxx six hundred up about one point two, the Dax up one point four. Bitcoin rose about five per cent, to around forty-six thousand dollars.
+
+Our view, and it is only a view: Thursday was a short-covering rally in a market that had been very oversold, not a change of regime. Three central banks in two days told us the same thing: inflation is sticky because of energy, and policy will stay tight into a slowdown. That is a world where bank earnings stay strong for a while, but where credit costs creep up later. Senior bank paper remains a good place to hide. Be more selective in A T one and in anything tied to commercial property or to the A I build-out.
+
+Now, two market anecdotes.
+
+First, Micron. The company beat on revenue, beat on earnings, guided above consensus and added thirty-six billion dollars to its buyback, and its shares still fell as much as nine per cent after the close. The stock had risen more than seven per cent during the day in anticipation. A reminder that when expectations are this high, a beat is not enough.
+
+Second, Hong Kong's retail investors. More than forty-six thousand of them applied for shares in Rayson Hi-Tech, oversubscribing the retail tranche about seven hundred and fourteen times. The same week, Hong Kong recorded its busiest trading day on record. Whatever else is happening in China's economy, its stock market is not short of liquidity.
+
+And finally, this day in market history.
+
+On the eighteenth of December twenty thirteen, the Federal Reserve announced that it would begin to taper its bond purchases, cutting them by ten billion dollars a month to seventy-five billion. Markets had feared the moment for months, since the taper tantrum of that summer. When it came, stocks rallied to record highs, because the Fed had prepared the ground so carefully.
+
+And five years later, on the eighteenth of December twenty eighteen, the opposite. Stocks were sliding ahead of a Fed hike the following day, in what became the worst December for American stocks since nineteen thirty-one. Then on the twenty-sixth, the Dow rose more than a thousand points, at the time its biggest one-day point gain ever.
+
+The lesson for today: markets can live with tightening if it is well signalled, and they punish it when it looks like a policy mistake. Thursday's split at the Bank of England and the Fed's talk of further hikes put us closer to the second case than the first. Watch the communication as closely as the decisions.
+
+That's the Bank Credit Briefing for Friday, the eighteenth of December. This was produced early this morning, so check your terminal for anything that has moved since. Have a good weekend, and we will be back on Monday.
