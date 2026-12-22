@@ -1,0 +1,129 @@
+Good morning, and welcome to the Bank Credit Briefing for Tuesday, the twenty-second of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, the boardroom fight at Commerzbank is over. Chief executive Bettina Orlopp and three colleagues have made binding offers to leave, and UniCredit has dropped its no-confidence votes.
+
+Second, a rescue in Milan. B F F Bank is raising four hundred million euros, with Cerberus, J C Flowers and the Italian state's bad-loan manager coming in as anchor investors. The shares jumped more than fifty per cent.
+
+Third, an early Christmas present from the Federal Reserve. It has frozen the capital surcharges of the largest American banks for twenty twenty-seven, which spares JPMorgan and Bank of America an increase of half a point each.
+
+And fourth, cyber. Portugal's largest bank was knocked offline, and an E C B supervisor is telling households to keep some cash at home.
+
+Later: Intesa and Monte dei Paschi, the French budget, Asia, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start in Frankfurt.
+
+Yesterday Commerzbank announced that four members of its management board had made binding offers to sign termination agreements. They are the chief executive, Bettina Orlopp, her deputy and head of corporate clients, Michael Kotzbauer, the finance chief, Carsten Schmitt, and the head of human resources, Sabine Mlnarsky. The bank says the terms follow their contracts and the German governance code. In return, UniCredit has withdrawn its request for individual no-confidence votes, and it has done so for all seven board members, not only the four who are leaving.
+
+Two details on timing. The four stay in office until their successors arrive. And the agreements can only be countersigned by the new supervisory board, after the shareholder meeting on the fourth of February. At that meeting, UniCredit wants to replace nine of the ten shareholder representatives, and its chief executive, Andrea Orcel, is expected to take over from Jens Weidmann as chairman. UniCredit was last reported at just over fifty per cent of the voting rights. The German state still holds a little over thirteen.
+
+Now the credit read. First, this removes the messiest scenario: a public vote to throw out an entire board, and a vacuum at the top of a systemic German bank. Second, the departures include the finance chief. That is the person who runs capital planning and funding, so watch who comes next.
+
+Third, the structure. S and P already treats Commerzbank as a core subsidiary, so the support argument is in the ratings. UniCredit expects to stay at or above thirteen per cent core equity tier one after consolidation. Reports put the job cuts at around seven thousand; Commerzbank's own defence document spoke of ten to eleven thousand in a full combination. Our view: supportive for Commerzbank senior and senior non-preferred, neutral for UniCredit, with the first real test in February.
+
+Now to Milan, and a story that is small in size but rich in lessons.
+
+B F F Bank is a specialist. It buys invoices owed by public bodies, mostly hospitals and local authorities, in Italy and several other countries. The credit risk is close to sovereign. The problem is time. Public bodies pay late, and once a claim is classed as non-performing, the calendar provisioning rule forces the bank to deduct more and more of it from capital, even if it fully expects to be paid.
+
+A Bank of Italy inspection in twenty twenty-four led to about a billion euros of exposures being reclassified, and a second review this year ended badly. One analysis puts the expected calendar provisioning at five hundred and fifty-six million euros by the end of twenty twenty-eight, against common equity of six hundred and twenty-five million last September.
+
+So here is the plan. Four hundred million euros in total. Ninety-six million comes from a mandatory convertible bond, bought by Cerberus, J C Flowers and A M C O, the state-owned bad-loan manager. The other three hundred and four million is a rights issue, planned for April. The three investors would hold just under forty per cent between them: Cerberus and Flowers just below fifteen each, and A M C O just below ten. The bank will also shrink its loan book by about a quarter by twenty twenty-nine, and pay dividends only above a core equity tier one ratio of thirteen and a half per cent.
+
+The chief executive said no bank was willing to guarantee the rights issue without firm commitments for at least thirty-nine per cent. The shares ended up by about fifty-six per cent.
+
+Why does it matter beyond one mid-cap? One: it is a private recapitalisation, planned two years before the hole was due to open. New equity goes in underneath the bondholders, which is what you want to see. Two: it still needs shareholders, the E C B, the Bank of Italy and the government to approve it, so execution risk remains until April. Three: it shows that prudential rules, not actual losses, can break a business model.
+
+Now to Washington.
+
+The Federal Reserve said yesterday that the additional capital requirement for the largest and most complex banks will stay at its twenty twenty-six level through the end of twenty twenty-seven. The background: on the tenth of December, the Fed approved a new method for calculating that surcharge, but it only takes effect on the first of January, twenty twenty-eight. Under the old method, two banks were about to step up. JPMorgan would have gone from four and a half to five per cent. Bank of America would have gone from three to three and a half.
+
+One estimate puts Bank of America's share at about nine billion dollars, and press reports put the two banks together at close to twenty billion. The Fed itself did not give a dollar figure.
+
+For credit, this is mildly negative at the margin. Capital that would have been built can now go to buybacks, dividends or balance sheet growth. But the starting point is very strong. The more relevant angle is supply: bigger balance sheets need funding. Our view: expect full January calendars from the American majors after fourth-quarter results.
+
+As for bank shares, Monday was quiet. The K B W bank index was up less than a tenth of a per cent in the final hour, on a day when the broader market rose two thirds of a per cent. The rebound has paused, rather than reversed.
+
+Now cyber.
+
+Caixa Geral de Depósitos, Portugal's state-owned bank and the country's largest, confirmed a cyber attack that took its website and its app offline, for more than two and a half million digital customers. Cards and cash machines kept working. The public website came back yesterday, with full service expected by Wednesday. The bank says it has found no sign so far that customer accounts were compromised, although one Portuguese newspaper reports that some data may have been exposed.
+
+On the same day, Anneli Tuominen, a member of the E C B's supervisory board, told Handelsblatt that banks have reported ninety cyber incidents this year, twice the forty-five of last year, with a clear jump in the second half. She said people should keep a limited amount of cash at home. They should not fear losing their money, but should expect more disruption. Reports of the interview link the rise to new A I tools, and one says she singled out Mythos, a model made by Anthropic.
+
+For bank credit, put this next to the Crédit Mutuel Arkéa theft we covered yesterday. A few days offline is not a solvency event. But supervisors who talk like this in public usually follow up in private, with on-site inspections, findings and Pillar Two add-ons. Caixa Geral has the state behind it. A smaller bank might not get the same patience from its depositors.
+
+Who reports today? On our watchlist, nobody. We found no bank results for today or last night. The fourth-quarter season begins in mid-January with the big American banks.
+
+Now a quick tour of Europe. In Italy, Intesa Sanpaolo's offer for Monte dei Paschi is moving slowly. By Friday, acceptances had reached two point eight nine per cent of the shares. That looks tiny, but large holders usually wait until the last days, and the offer runs until the twenty-second of January. Intesa is aiming for two thirds of the capital, with the option to accept anything above fifty per cent. It pays more cash, one euro fifty-five a share instead of one twenty-five, only if it gets to ninety. In our view, Monte dei Paschi bondholders are still the clear winners if the deal goes through.
+
+In France, good news, and a correction. Yesterday we told you that the twenty twenty-seven budget process was not finished, and that the country might need a special law. That was wrong. The budget was definitively adopted on Friday evening, after the last no-confidence motions failed, with one hundred and forty-two votes at most, against the two hundred and eighty-eight needed. What remains is the Constitutional Council. Socialist members of parliament referred both budget texts to it yesterday. With the fast procedure, a ruling should come by about the twenty-ninth of December. A few tax measures could still be struck out.
+
+For French banks, this removes one tail risk, not the main one. The main one is the presidential election in the spring. The ten-year O A T yield was about four point five six per cent yesterday, which leaves the spread to Bunds at roughly one hundred and thirty-five basis points by our calculation. Italy closed at one hundred and one. The French state pays more than Italy, and the French banks fund themselves with that in the background.
+
+Time for Asia.
+
+The biggest bank story is in Hong Kong. H S B C said it will fold Hang Seng Investment Management into H S B C Asset Management. It is the first major step since it took Hang Seng Bank private. The two fund businesses manage about nine hundred and forty-eight billion dollars, and completion is planned for twenty twenty-seven. Hang Seng Bank keeps its own licence, brand and branches. The credit read is modest: cost savings, with little effect on capital. The bank is becoming a brand inside H S B C, and what still matters is Hong Kong commercial property.
+
+In Japan, the megabanks kept climbing on Monday after the Bank of Japan's hike to one and a half per cent. Mizuho rose three per cent, M U F G more than one and a half, and S M F G almost one and a half. The ten-year Japanese government bond yield is holding around two point seven per cent. For the banks, that is the sweet spot: higher lending rates, without a disorderly move in bond portfolios.
+
+This morning the mood in the region is weaker. The United States Congress has sent President Trump a package of tighter chip export controls, passed by the House with three hundred and thirty-one votes to none. In early trading, Korea's Kospi lost about two per cent, with S K Hynix down more than three. The Nikkei slipped about half a per cent. Why should a bank investor care? Because chips are now loan collateral, and rules on where they can be sold also decide what they are worth in a default.
+
+Elsewhere in the region, we found no new supervisory action on the big banks overnight. In Australia, the regulator is reported to be proposing tougher rules for private credit funds, on liquidity and on valuations.
+
+Time for the I P O watch.
+
+It is a quiet week. We found no operating company making its debut yesterday in New York or in Hong Kong, so let's look at the pipeline and the aftermarket.
+
+First, Mumbai. Carlsberg India, the local arm of the Danish brewer, closed its books yesterday. The deal is worth about thirty-six point seven billion rupees, at a price range of four hundred and four to four hundred and twenty-five rupees a share. It is entirely a sale by the parent. One final-day count has it almost sixty-five times covered. Allotment is due today, and trading starts on Thursday. Why it matters: global groups keep using high Indian valuations to release cash, and that cash often pays down debt at the parent.
+
+In Hong Kong, three technology names fill the last days of the year. Yaoxin Micro should start trading around the twenty-ninth. X T X Technology, which designs memory chips, wants up to seven hundred and eight million Hong Kong dollars, about ninety million U S. And P R M Technology, which makes measurement equipment for the chip industry, opened its books yesterday. Both of those should start trading on the thirtieth. But I P O proceeds in Hong Kong have dropped to just over three billion dollars this quarter, from more than twenty-two billion in the previous one, and nine of the ten largest deals of twenty twenty-six trade below their offer price.
+
+In New York, Renaissance Capital says that, barring a surprise, December will be the first month since August twenty twenty-four without a single I P O of fifty million dollars or more.
+
+And the aftermarket. Anthropic joined the Nasdaq one hundred yesterday, and promptly fell. It had closed on Friday at a record one hundred and fifty-five dollars and seven cents. It lost more than ten per cent during the session, and then recovered part of that. One report after the close put the fall at about four per cent, but we could not confirm the official closing price. It remains far above its I P O price of eighty-three.
+
+Looking ahead. Today, the U K publishes its final growth figure for the third quarter, and the U S has consumer confidence. Tomorrow is the big day: the November P C E inflation report and the third estimate of American growth, at half past one London time. Also tomorrow, the E C B's deposit rate of two and three quarters per cent takes effect. On Thursday, early closes. By the twenty-ninth, possibly, the French Constitutional Council. On the twenty-second of January, Intesa's offer closes. On the twenty-sixth and twenty-seventh of January, the Fed, with markets pricing a better than eighty per cent chance of another hike. And on the fourth of February, the Commerzbank meeting.
+
+Now, our F T review: what the Financial Times is running that matters for bank credit. The usual note: our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets, and only the first story is from the last few days.
+
+First, OpenAI's lenders, which was yesterday's front-page story. We mentioned the shorter loans on Monday, so here is what else is in it. According to the reports, the company had around one hundred and thirty billion dollars of cash in September, but it is on course to lose about forty-five billion this year, and it plans around six hundred billion of spending on computing by twenty thirty. It has no credit rating, so the ordinary corporate bond market is closed to it. Why it matters: lenders have stopped underwriting the chip, and started underwriting the tenant.
+
+Second, the capital dividend. Last week the F T published an analysis by the consultants Alvarez and Marsal. It found that looser capital rules have come with a two point two trillion dollar expansion of bank balance sheets in the U S and the U K this year. About one point eight trillion of that is at eight American banks, and about four hundred billion at three British ones. Only around half a trillion of the American growth is loans. A similar amount is trading assets. Why it matters: deregulation was sold as support for lending to the real economy, but much of the growth is in markets businesses. For a creditor, that means more wholesale funding, more repo, and earnings that swing more.
+
+Third, risk transfer. The F T has relayed work by Barclays analysts, showing that thirty-five of fifty-six European and British banks they studied used synthetic risk transfers last year, with usage up twenty-seven per cent. The average benefit for core equity tier one was eighty-two basis points. Why it matters: eighty-two basis points is about the size of a comfortable management buffer. So when you compare two banks at fourteen per cent, ask how much of the ratio is rented.
+
+Fourth, insurers and ratings. Earlier this month, according to a credit newsletter, the F T reported concerns that insurers are shopping around for ratings on A I related deals, and finding them as far away as Mexico and Peru. We have only that one source, so treat it with care. Why it matters: an insurer's capital charge depends on the rating. For anyone working under Solvency Two, it is a good reason to look at who signed the rating, not only at the letter.
+
+And fifth, in one line, because we covered it on Thursday: State Street is looking at joint ventures with U B S, which would help the Swiss bank to live with the new capital rules.
+
+The thread through all five: risk is moving from banks to insurers and funds, while the banks use the capital they free up to grow elsewhere.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury closed around five point zero two per cent, up about four basis points, and above five for the first time since the eighth of December. The two-year was near four point eight six. So the curve between them is only about sixteen basis points. The ten-year Bund rose to about three point two one per cent, close to a two-week high, as traders added to bets on more E C B hikes. Italy's ten-year closed at four point two one. So what for banks: higher yields help reinvestment income, but a curve this flat does nothing for margins, and unrealised losses on bond books are growing again.
+
+Credit. The latest verified levels are from last week. American investment grade spreads touched one hundred and three basis points in the middle of December, and came back to about ninety-nine by the seventeenth. High yield was around three hundred and seventy. The stress is at the bottom: triple C spreads were above one thousand three hundred and fifty. We could not verify the iTraxx or C D X closes. So what: this is dispersion, not panic.
+
+Currencies. The dollar index is around one hundred and six, just below a twenty-one-month high. Dollar-yen is trading a little below one hundred and sixty-two. So what: a strong dollar raises hedging costs for Asian and European banks that fund dollar assets with swaps, and year-end is the worst time for that.
+
+Commodities. American crude settled up one point two per cent, at eighty-one dollars sixty-seven. Brent quotes vary between sources, from about eighty-eight and a half to just over ninety. Gold fell more than one per cent on Monday, and was near three thousand six hundred this morning. Bitcoin is around forty-five to forty-six thousand. So what: with yields at five per cent, gold has to compete with a safe coupon.
+
+Equities. The S and P five hundred rose zero point six six per cent to seven thousand three hundred and forty-nine, its fourth gain in a row. The Stoxx six hundred added half a per cent, led by defence and cars.
+
+If we had to choose one standout move, it is the American ten-year above five per cent on a day when shares also rose. Our view: the market is treating five per cent as a sign of growth, not as a threat. If tomorrow's inflation number disappoints, look first at the weakest part of the credit market, where refinancing at these yields simply does not work.
+
+Now for some market anecdotes.
+
+One. Index inclusion is supposed to be good for a share price. Anthropic had gained more than thirty per cent in six sessions before joining the Nasdaq one hundred, and index funds had to buy on Friday, at a record close. On Monday, the first day it was officially in the index, one outlet calculated that more than two hundred billion dollars of market value had disappeared at the low.
+
+Two. The same index had another new member yesterday, and it isn't exactly a start-up. General Motors, founded in nineteen oh eight, spent its first day in the Nasdaq one hundred as one of the best performers in the American market, up more than seven per cent.
+
+Three. A borrower paying someone else's interest. The data-centre developer TeraWulf has been marketing a junk bond of five and a quarter billion dollars, for a campus in Kentucky leased to Anthropic. According to Bloomberg, the developer pays up to about eight point six per cent, and the tenant covers everything above that. Here, the tenant is helping with the mortgage.
+
+And now, this day in market history.
+
+Ten years ago today, on the twenty-second of December twenty sixteen, Monte dei Paschi di Siena, the oldest bank in the world, admitted that its rescue had failed. It had tried to raise five billion euros from private investors. A debt swap brought in around two and a half billion, but no anchor investor came forward for the rest. The Italian government stepped in within hours, with a fund of up to twenty billion euros for its banks. The E C B then put the full capital need at eight point eight billion.
+
+The link to today is almost too neat. Ten years later, that same bank owns most of Mediobanca, and is being courted by Intesa. And on the anniversary eve, another Italian lender, B F F, did what Siena could not: it signed its anchor investors first, and announced the rights issue second. That is the lesson. In a recapitalisation, the anchor is not a detail. It is the deal.
+
+And one more. On the twenty-second of December nineteen ninety-four, two days after a first devaluation, Mexico gave up defending the peso and let it float. It lost about half of its value over the following months, and what became known as the Tequila Crisis spread across Latin America, until Washington and the I M F stepped in. The link to today: it happened in Christmas week, in thin markets, after a year of Fed hikes. Quiet weeks are not always safe.
+
+That's the Bank Credit Briefing for Tuesday, the twenty-second of December. As always, check your terminal for late news and any overnight rating actions. Have a good day, and see you tomorrow.
