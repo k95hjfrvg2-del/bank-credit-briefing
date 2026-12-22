@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-22.mp3",
+  "title": "Tuesday 22 December: Commerzbank chief to exit",
+  "desc": "Commerzbank's chief executive and three colleagues offer to leave as UniCredit drops its no-confidence votes; BFF Bank raises 400 million euros with Cerberus, J.C. Flowers and AMCO; the Fed freezes big-bank capital surcharges for 2027.",
+  "date": "2026-12-22",
+  "pub": "Tue, 22 Dec 2026 05:24:59 +0000",
+  "bytes": 11173555,
+  "dur": 1396
+ },
+ {
   "file": "Bank_Briefing_2026-12-21.mp3",
   "title": "Monday 21 December: Ark\u00e9a heist, banks rebound",
   "desc": "Paris prosecutors put the Cr\u00e9dit Mutuel Ark\u00e9a cyber-heist at up to EUR 220m, US and European bank stocks rebound after a record losing streak, and the FT reports lenders are tightening terms on OpenAI's chip-backed loans.",
@@ -115,14 +124,5 @@
   "pub": "Thu, 03 Dec 2026 05:16:59 +0000",
   "bytes": 11530075,
   "dur": 1441
- },
- {
-  "file": "Bank_Briefing_2026-12-02.mp3",
-  "title": "Wednesday 02 December: UniCredit closes on Commerzbank",
-  "desc": "UniCredit says all conditions of its Commerzbank offer are met and targets the supervisory board; Warren Buffett dies at 96; US ten-year back above 5% with a Fed hike priced for next week.",
-  "date": "2026-12-02",
-  "pub": "Wed, 02 Dec 2026 05:04:58 +0000",
-  "bytes": 10943887,
-  "dur": 1367
  }
 ]
