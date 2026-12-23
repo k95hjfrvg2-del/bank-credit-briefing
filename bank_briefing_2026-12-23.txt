@@ -1,0 +1,141 @@
+Good morning, and welcome to the Bank Credit Briefing for Wednesday, the twenty-third of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, Canada's bank regulator is reported to have refused Toronto-Dominion capital relief on a risk transfer backed by data-centre loans. If you own bank paper, that is the story of the day.
+
+Second, S and P has cut Nvidia by one notch, to double A minus, with a negative outlook. Nvidia has guaranteed up to one hundred and eighteen billion dollars of other people's obligations, so this is a credit story well beyond one company.
+
+Third, the New York Fed has reportedly finished its review of about twenty banks and their exposure to private credit.
+
+And fourth, in Italy, the Benetton family has tendered its Monte dei Paschi shares to Intesa, and the largest shareholder is expected to follow.
+
+Later: Commerzbank, French and German bond supply, Asia, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start in Canada.
+
+Bloomberg reported yesterday that O S F I, the Canadian bank supervisor, would not give Toronto-Dominion capital relief on a significant risk transfer. The deal covered a bundle of data-centre loans. According to people familiar with the matter, it did not meet the regulator's requirements, which can be tougher for a narrow selection of loans. Both sides declined to comment, and the size of the portfolio was not given.
+
+Let's be precise. This is one transaction, at one bank. It isn't a ban or a published rule. The bank is looking at a second deal, on a broader mix of loans. Nor is it a capital problem. Toronto-Dominion's main capital ratio is around fourteen per cent, the highest of the large Canadian banks.
+
+So why lead with it? Because the whole market has been working on one assumption. Banks underwrite very large data-centre loans, keep the client and the fees, and then buy protection on the first losses from funds and insurers. The capital comes back, and they lend again. If a supervisor says that a concentrated pool does not qualify, the loan stays on the balance sheet at full weight.
+
+And there is a logic to that refusal. Risk transfer works best on granular pools: hundreds of company loans, thousands of mortgages. A handful of data centres, with similar tenants, similar chips and similar refinancing dates, is close to a single bet.
+
+There is a British echo. Last week the P R A wrote to bank finance chiefs with the findings of its own review of risk transfers. It said firms broadly comply deal by deal, but need to do more on risk appetite, capital planning, stress testing and unfunded protection. Our view: when you compare capital ratios next year, ask each bank how much relief comes from risk transfer, and how much of that is on concentrated pools.
+
+Now to Nvidia, because the two stories are connected.
+
+Yesterday S and P lowered Nvidia's rating from double A to double A minus. The outlook is negative. The reason is not the balance sheet, which S and P still calls strong. It is governance. The agency pointed to failures of management oversight, and to investigations into possible breaches of American export controls. None of those investigations has established a violation. Nvidia created a board committee on export compliance in November, and S and P says it is too early to judge it.
+
+A double A minus rating is hardly distress. The shares fell four point six per cent, but the reaction in bonds was modest: the yield on the twenty thirty-one bond moved by less than a tenth of a point, to around five point seven per cent.
+
+The real issue is the guarantees. At the end of October, Nvidia had guaranteed up to one hundred and eighteen billion dollars of partners' obligations. Up to one hundred and five billion of that relates to leases on a campus in Ohio, developed by S B Energy, where OpenAI is the tenant for twenty years. Each guarantee only takes effect when its building is finished. Nvidia has paid out nothing so far.
+
+Think about what that means for a lender. The tenant has no public rating. The building is new. The chips lose value quickly. In many of these structures, the best credit in the room is the supplier. So when the supplier is downgraded, the credit enhancement of the whole chain slips with it. One notch changes nothing in practice. A negative outlook, with investigations still open, is what the credit committees will be discussing in January.
+
+Put these two stories side by side. Banks need two things to keep financing the build-out: strong guarantors, and the ability to transfer risk. On the same day, a question mark appeared over each of them.
+
+Now to New York.
+
+Semafor reported on Monday that the New York Fed has completed its review of the links between large banks and private credit. Over several months, examiners visited about twenty banks, reportedly including JPMorgan, Barclays, Wells Fargo and Morgan Stanley. According to the report, the banks were given a score. The Fed looked closely at how they value these loans, and how they adjust the marks when markets move. It also looked at exposure to A I debt.
+
+The findings are not public, and the banks declined to comment. But note the background. The review followed JPMorgan's decision in March to mark down private credit loans, particularly to software companies.
+
+For creditors, this is mildly positive. Bank lending to private credit funds is usually senior and well collateralised. The weak point is valuation: a loan at sixty per cent of value is only safe if the value is right. If the Fed is now scoring banks on their marks, expect tighter advance rates in twenty twenty-seven, and a little more pressure on the funds that depend on that leverage.
+
+Now to Italy.
+
+Intesa Sanpaolo's offer for Monte dei Paschi has moved up a gear. Acceptances reached seven point three three per cent yesterday, from about three per cent the day before. About a third of that move is Edizione, the Benetton family holding company, which has tendered its stake of one point four five per cent.
+
+Next comes the big one. Delfin, the Del Vecchio family holding, owns seventeen point six per cent. It committed in October to accept the offer, and it has reportedly instructed its custodian banks to deliver the shares in the coming days. By our arithmetic, that takes the total close to twenty-five per cent.
+
+The offer runs until the twenty-second of January. Shareholders get one point six six four new Intesa shares, plus one euro twenty-five in cash, or one euro fifty-five if Intesa reaches ninety per cent. Moody's already lifted Monte dei Paschi's long-term rating to A three in November. For its bondholders, every large shareholder who tenders makes a move to a stronger parent more likely. The risk is that the offer stalls between fifty and sixty-seven per cent, with a listed minority and a slower integration.
+
+In Frankfurt, a short follow-up. Commerzbank shares rose by about two point seven per cent yesterday, after UniCredit dropped its demand for a vote to remove the management board. The employees' council, which had long fought UniCredit, has welcomed the arrangement. No successor to Bettina Orlopp has been named. German media see Marion Höllinger, the head of UniCredit's HypoVereinsbank, as the favourite, but nobody has confirmed it.
+
+If they are right, it tells you something. Putting the head of HypoVereinsbank in charge of Commerzbank would suggest that a merger of the two German banks is the plan, and not just an option. For bondholders, that raises practical questions: which entity issues in future, and where the loss-absorbing debt will sit. We will know more after the shareholder meeting on the fourth of February.
+
+And one line on Banco B P M. Its board has confirmed the chief executive's mandate to negotiate with Crédit Agricole's Italian business, with extra attention to conflicts of interest, as the E C B had recommended. It likes the industrial logic, but not yet the price.
+
+Now, who reports today? Nobody on our watchlist. We found no bank results for today or last night. The season starts in mid-January with the big American banks.
+
+On to sovereign supply, because it sets the price of everything else.
+
+France confirmed its funding plan yesterday. The debt agency will sell a record three hundred and forty billion euros of medium and long-term debt in twenty twenty-seven, net of buybacks, against three hundred and ten billion this year. The total was announced in September. The new details include a fifteen-year bond by syndication and two new ten-year benchmarks.
+
+Germany, last week, announced something even bigger: about five hundred and ninety-six billion euros of total issuance, bills included, also a record. So the two largest euro borrowers will both ask for more money than ever, while the E C B is raising rates and no longer buying.
+
+For banks, the effect is on relative value. A ten-year French government bond yields around four point six per cent. A bank treasurer planning senior issuance for January competes with that. Our view: expect banks to come early, in the first two weeks of the year, before the sovereign syndications take the space.
+
+Two short points. In Portugal, Caixa Geral de Depósitos says most operations are back in its branches after the cyber attack, and that customers' money was not affected. The app and online banking are returning in stages. And in Britain, third-quarter growth was revised down to zero point six per cent, from zero point seven. There is nothing in it to change provisions at the U K banks.
+
+Time for Asia.
+
+In Japan, the chief executive of Sumitomo Mitsui, Toru Nakashima, has given two interviews this week.
+
+To Reuters, he said the group will buy more Japanese government bonds in twenty twenty-seven, and has already started building the position. A year ago it was keeping its bond book very short. He said that three per cent on the ten-year looked like a good entry point, and he expects a range of about two point six to two point eight.
+
+To Bloomberg, he said the easy earnings growth from rising rates will not last for ever, so the bank is expanding in trading. He also said it has become much more selective on data-centre finance, in which it was a pioneer. He expects slower A I investment to weigh on the world economy in the second half of next year.
+
+The credit read is mixed. More bonds, bought at higher yields, means better income, but also more duration risk on a balance sheet that had avoided it. More trading means more volatile earnings. But a lender that tightens standards before the cycle turns is what bondholders should want.
+
+In Hong Kong, the Hang Seng was up a little over two per cent at midday, and H S B C gained about as much. We found no new supervisory action against the large Asian banks overnight.
+
+Time for the I P O watch.
+
+The only debut we found this morning is a small one, in Mumbai. Sillverton Industries makes speciality paper. It raised four and a quarter billion rupees, at seventy-two rupees a share, the top of its range. That valued the company at more than twenty billion rupees. The book was covered about seven and a half times. And yet the shares opened today at seventy-one, one point four per cent below the issue price.
+
+The bigger test is Carlsberg India. The allotment has been completed, and the final count shows demand of almost sixty-five times the shares on offer. The price range was four hundred and four to four hundred and twenty-five rupees. Trading starts tomorrow, and the unofficial grey market points to a premium of around twenty per cent.
+
+In Hong Kong, four Chinese technology companies are looking for up to two hundred and seventy-five million dollars between them. Yaoxin Micro, which makes power and audio chips, closes its books today. It wants up to about seventy-seven million U S. X T X Technology, in memory chips, wants up to ninety-one million. P R M Technology makes test equipment, and wants up to fifty-four million. The fourth is Youibot, in robots. All should be trading by the thirtieth.
+
+In New York, nothing is scheduled this week, so let's look at the year. Renaissance Capital counts one hundred and twenty-five American I P Os in twenty twenty-six. That is thirty-eight per cent fewer than last year. But they raised about two hundred and thirty billion dollars, more than five times as much. Around eighty per cent came from three deals: Anthropic with eighty-one billion, SpaceX with seventy-five, and S K Hynix with twenty-seven.
+
+For the investment banks, that is a big year built on three phone calls. As for January, the two biggest names on file are American Barrick Gold, which could raise around six billion, and S B Energy, at around five billion. Yes, that is the same S B Energy whose Ohio campus stands behind Nvidia's guarantee. Its prospectus will be essential reading for credit people.
+
+Looking ahead. Today, at half past one London time, America publishes the November P C E inflation report, and the final estimate of third-quarter growth. The consensus is for core prices up zero point two per cent on the month and three point three on the year, with growth at four point three. Also today, the E C B's deposit rate of two and three quarters per cent takes effect.
+
+Tomorrow, at five in the afternoon in London, the bidders for Imperial Brands must make a firm offer or walk away. Expect early closes tomorrow, and very thin trading into the new year. On the twenty-second of January, Intesa's offer ends. On the twenty-sixth and twenty-seventh, the Fed meets, with markets pricing about an eighty-five per cent chance of another hike. And on the fourth of February, the Commerzbank meeting.
+
+Now, our F T review: what the Financial Times is running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first two stories are from this week. The others are older, and we say so.
+
+First, cyber in the City. Yesterday the F T published figures obtained from the Financial Conduct Authority through a freedom of information request. British financial firms reported two hundred and forty-one serious cyber incidents in the first eleven months of the year. Eighty-nine of them came in November alone, a monthly record. The paper links the jump to criminal and state-backed groups using A I tools. Why it matters: on Monday, an E C B supervisor said incidents at euro area banks had doubled. Operational risk is the easiest place for a supervisor to add capital.
+
+Second, a data centre that literally fell down. On Monday the F T reported that part of the steel frame at Nscale's campus in West Virginia collapsed in high winds in early December. No one was hurt. Days later, the company paused construction, and blamed financing. There is no evidence that one caused the other. This is the site meant to serve Anthropic, under a contract worth around forty-five billion dollars. Nscale is still looking for its financing, and has discussed a guarantee from Nvidia for a bridge loan. Why it matters: construction risk is the oldest risk in project finance.
+
+Third, Imperial Brands. The F T reported last week that Altria and Japan Tobacco were preparing a better offer. It arrived on Monday, and was rejected the same day: thirty-eight pounds fifty in cash, plus up to one pound twenty-seven in dividends. That values the group at more than twenty-nine billion pounds. Why it matters: a firm bid would need a very large acquisition financing. That means fees for the banks, but for Imperial's bondholders, more debt and a possible break-up. Check your change of control clauses before tomorrow evening.
+
+Fourth, housebuilders and credit insurance. A trade publication reported this month that Allianz Trade, Coface and Atradius plan to reduce or withdraw cover for suppliers to Vistry, the British housebuilder, which is raising new equity. Vistry told the F T that adequate cover remains available. Why it matters: trade credit insurers often move before the rating agencies and before the banks. For U K lenders, this is an early signal to watch in construction.
+
+Fifth, from the F T's Alphaville blog, on the eleventh of December: the Bank for International Settlements is trying to set out how central banks should act when they become bond buyers of last resort in an emergency. Why it matters: with record supply coming from Paris and Berlin, investors want to know who stands behind the market in a crisis, and on what terms.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury was almost unchanged, at about five point zero one per cent, and the two-year is near four point eight five. A twenty-year auction of thirteen billion dollars cleared at five point four four. American consumer confidence fell by more than ten points, to ninety-two point two, far below forecasts, and yields still did not come down. In Italy, the ten-year rose to about four point two eight, and the spread over Bunds widened to around one hundred and five basis points. So what for banks: when bad news on the consumer does not help bonds, the market is worried about inflation and supply, and unrealised losses stay where they are.
+
+Credit. We could not verify last night's closes for iTraxx or C D X, so direction only. The last solid figures, from the seventeenth of December, show American investment grade at about ninety-nine basis points, and high yield around three hundred and seventy. So what: spreads are calm, but the news flow this week is about structures, not about spreads.
+
+Currencies. The dollar index is around one hundred and six, close to its highest in twenty-one months. The euro is near one dollar and seven cents. Dollar-yen is at about one hundred and sixty-one point six. So what: Japanese banks still pay a high price to hedge dollar assets, which is one more reason for Sumitomo Mitsui to buy bonds at home.
+
+Commodities. This was the big move. Brent settled at ninety-three dollars ninety, up three point six per cent, its highest close in nearly three weeks. The Houthis said they had attacked Saudi energy sites, including a port and a gas plant, and tankers were attacked in the Gulf. This morning oil is slightly lower, after President Trump played down new action against Iran. Gold is just under three thousand six hundred. Bitcoin jumped, to around forty-seven thousand. So what: oil at this level keeps the E C B and the Fed on alert.
+
+Equities. The S and P five hundred fell zero point four per cent, to seven thousand three hundred and eighteen, its first loss in five sessions. The Nasdaq lost one point one, and the semiconductor index more than four and a half. In Europe, the Stoxx six hundred rose half a per cent, its fourth gain in a row, with banks among the leaders in the morning. In Asia, the mood is better after President Trump declined to commit to signing the chip export bill. Korea is up, and Tokyo is a little lower.
+
+If we had to choose one standout move, it is oil. Now one interpretation, and it is only our view. The market spent this year asking whether A I borrowers can pay. This week, the question moved to the protection: the guarantor, the risk transfer, the valuation. Credit cycles often turn there first. Not when the borrower defaults, but when the hedge is worth less than people thought.
+
+Now for two market anecdotes.
+
+One. Central bankers do not usually shave their heads in protest. In Seoul, the Bank of Korea's union planned exactly that for today, followed by a march to the presidential office. The government wants to move the central bank to Sejong, an administrative city south of the capital. The governor, Shin Hyun-song, is also against it. He has compared it to separating the heart from the body. And there is a small legal obstacle: the Bank of Korea Act says that the head office must be in Seoul.
+
+Two. How to sweeten a bid with the target's own money. The latest offer for Imperial Brands included up to one pound twenty-seven a share in dividends. Imperial's answer was that this money belongs to its shareholders already. It is a little like being offered your own watch as a present.
+
+And now, this day in market history.
+
+On the twenty-third of December nineteen thirteen, the Senate approved the Federal Reserve Act by forty-three votes to twenty-five, and President Woodrow Wilson signed it the same day. The law was a response to the panic of nineteen oh seven, when the United States had no central bank, and had to rely on private bankers, J P Morgan first among them, to stop the run.
+
+It also contained a compromise about geography. The law created between eight and twelve regional reserve banks, under a board in Washington. More than a century later, one of those regional banks, New York, is the one scoring Wall Street on its private credit marks. And in Seoul, they are again arguing about where a central bank should live. Location is never only about real estate. It is about who has influence.
+
+And one more, also from Korea. On the twenty-third of December nineteen ninety-seven, S and P followed Moody's in cutting South Korea to junk. The won fell to a record low, close to two thousand to the dollar. This was less than three weeks after the I M F had approved a rescue. On Christmas Eve, the I M F and the major economies agreed to speed up the money, and the big international banks were pressed to roll over their short-term loans.
+
+The link to today: ratings are often late, but they still matter, because other people's contracts depend on them. In Seoul, it was the banks' credit lines. This week, it is a guarantee on a campus in Ohio. When you read a downgrade, do not stop at the name on the first page. Look for everyone who was borrowing that rating.
+
+That's the Bank Credit Briefing for Wednesday, the twenty-third of December. As always, check your terminal for late news, and for that inflation number at half past one. Have a good day, and see you tomorrow.

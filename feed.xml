@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Wednesday 23 December: Data-centre risk transfer blocked</title>
+   <description>Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&amp;P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.</description>
+   <itunes:summary>Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&amp;P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-23.mp3" length="11304377" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-23</guid>
+   <pubDate>Wed, 23 Dec 2026 05:09:42 +0000</pubDate>
+   <itunes:duration>00:23:33</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Tuesday 22 December: Commerzbank chief to exit</title>
    <description>Commerzbank's chief executive and three colleagues offer to leave as UniCredit drops its no-confidence votes; BFF Bank raises 400 million euros with Cerberus, J.C. Flowers and AMCO; the Fed freezes big-bank capital surcharges for 2027.</description>
    <itunes:summary>Commerzbank's chief executive and three colleagues offer to leave as UniCredit drops its no-confidence votes; BFF Bank raises 400 million euros with Cerberus, J.C. Flowers and AMCO; the Fed freezes big-bank capital surcharges for 2027.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-04</guid>
    <pubDate>Fri, 04 Dec 2026 05:14:18 +0000</pubDate>
    <itunes:duration>00:23:03</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Thursday 03 December: Intesa clears Siena hurdle</title>
-   <description>Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.</description>
-   <itunes:summary>Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-03.mp3" length="11530075" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-03</guid>
-   <pubDate>Thu, 03 Dec 2026 05:16:59 +0000</pubDate>
-   <itunes:duration>00:24:01</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-23.mp3",
+  "title": "Wednesday 23 December: Data-centre risk transfer blocked",
+  "desc": "Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.",
+  "date": "2026-12-23",
+  "pub": "Wed, 23 Dec 2026 05:09:42 +0000",
+  "bytes": 11304377,
+  "dur": 1413
+ },
+ {
   "file": "Bank_Briefing_2026-12-22.mp3",
   "title": "Tuesday 22 December: Commerzbank chief to exit",
   "desc": "Commerzbank's chief executive and three colleagues offer to leave as UniCredit drops its no-confidence votes; BFF Bank raises 400 million euros with Cerberus, J.C. Flowers and AMCO; the Fed freezes big-bank capital surcharges for 2027.",
@@ -115,14 +124,5 @@
   "pub": "Fri, 04 Dec 2026 05:14:18 +0000",
   "bytes": 11068230,
   "dur": 1383
- },
- {
-  "file": "Bank_Briefing_2026-12-03.mp3",
-  "title": "Thursday 03 December: Intesa clears Siena hurdle",
-  "desc": "Italy's antitrust authority clears Intesa's Monte dei Paschi takeover; US ten-year back above five percent as Bowman says Basel rules land by year-end; BMO posts record year with core equity tier one at thirteen percent.",
-  "date": "2026-12-03",
-  "pub": "Thu, 03 Dec 2026 05:16:59 +0000",
-  "bytes": 11530075,
-  "dur": 1441
  }
 ]
