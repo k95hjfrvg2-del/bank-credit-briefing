@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Thursday 24 December: Monte dei Paschi tenders triple</title>
+   <description>Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.</description>
+   <itunes:summary>Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-24.mp3" length="10916510" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 05:16:18 +0000</pubDate>
+   <itunes:duration>00:22:44</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wednesday 23 December: Data-centre risk transfer blocked</title>
    <description>Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&amp;P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.</description>
    <itunes:summary>Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&amp;P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-07</guid>
    <pubDate>Mon, 07 Dec 2026 05:15:30 +0000</pubDate>
    <itunes:duration>00:23:42</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Friday 04 December: Encryption scare hits banks</title>
-   <description>An encryption scare knocks European bank shares, UniCredit meets all conditions for its Commerzbank offer and seeks no-confidence votes on the board, and Canada's big three close the year with misses at RBC and TD and a beat at CIBC.</description>
-   <itunes:summary>An encryption scare knocks European bank shares, UniCredit meets all conditions for its Commerzbank offer and seeks no-confidence votes on the board, and Canada's big three close the year with misses at RBC and TD and a beat at CIBC.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-04.mp3" length="11068230" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-04</guid>
-   <pubDate>Fri, 04 Dec 2026 05:14:18 +0000</pubDate>
-   <itunes:duration>00:23:03</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

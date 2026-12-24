@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-24.mp3",
+  "title": "Thursday 24 December: Monte dei Paschi tenders triple",
+  "desc": "Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.",
+  "date": "2026-12-24",
+  "pub": "Thu, 24 Dec 2026 05:16:18 +0000",
+  "bytes": 10916510,
+  "dur": 1364
+ },
+ {
   "file": "Bank_Briefing_2026-12-23.mp3",
   "title": "Wednesday 23 December: Data-centre risk transfer blocked",
   "desc": "Canada's regulator reportedly refuses Toronto-Dominion capital relief on a data-centre risk transfer; S&P cuts Nvidia to AA- with USD 118bn of guarantees outstanding; the New York Fed reportedly completes its review of banks' private credit exposure.",
@@ -115,14 +124,5 @@
   "pub": "Mon, 07 Dec 2026 05:15:30 +0000",
   "bytes": 11378564,
   "dur": 1422
- },
- {
-  "file": "Bank_Briefing_2026-12-04.mp3",
-  "title": "Friday 04 December: Encryption scare hits banks",
-  "desc": "An encryption scare knocks European bank shares, UniCredit meets all conditions for its Commerzbank offer and seeks no-confidence votes on the board, and Canada's big three close the year with misses at RBC and TD and a beat at CIBC.",
-  "date": "2026-12-04",
-  "pub": "Fri, 04 Dec 2026 05:14:18 +0000",
-  "bytes": 11068230,
-  "dur": 1383
  }
 ]
