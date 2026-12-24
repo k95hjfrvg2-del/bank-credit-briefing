@@ -1,0 +1,141 @@
+Good morning, and welcome to the Bank Credit Briefing for Thursday, the twenty-fourth of December. It is Christmas Eve. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning. First, Intesa's offer for Monte dei Paschi has tripled its acceptances in a single day, to more than twenty-one per cent.
+
+Second, the euro area's central banks want to rebuild the capital stack. They propose to merge two buffers into one that can be released in a crisis, and to simplify the leverage ratio.
+
+Third, American core inflation is at its highest in three years. And yet Wall Street rallied, helped by a longer trade truce with China.
+
+And fourth, a deadline. At five o'clock this afternoon in London, the bidders for Imperial Brands must commit, walk away, or get more time. Their last proposal is worth about thirty billion pounds.
+
+Later: a deal in Portugal, a cyber alert in Singapore, a Manhattan foreclosure, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start in Italy.
+
+Last night, acceptances of Intesa Sanpaolo's offer for Monte dei Paschi stood at twenty-one point seven per cent of the shares. On Tuesday they were at seven point three. According to Radiocor, more than four hundred and thirty-five million shares were tendered in one day, bringing the total to about six hundred and fifty-eight million.
+
+The market was waiting for Delfin, the Del Vecchio family holding, which owns seventeen point six per cent and has committed to tender all of it. Now, a small piece of arithmetic. Yesterday we said that Delfin's stake would take the total close to twenty-five per cent. We are not there yet. The shares delivered on Wednesday are fewer than Delfin's whole holding. So either part of the stake is still in the pipeline, or the deliveries are being processed in stages.
+
+The important thresholds are still far away. Intesa is aiming for two thirds of the capital, with the option of accepting anything above half. It pays an extra thirty cents a share in cash only if it reaches ninety. The offer closes on the twenty-second of January, and institutional investors usually wait until the last days.
+
+For creditors, the direction has not changed. Each large tender makes a stronger parent more likely. The risk is a result in the middle: enough to control the bank, but not enough to merge it quickly. In that case, you would keep a separate issuer, a listed minority, and an open question about where future loss-absorbing debt is issued. Our view: the probability of that outcome went down yesterday, but it is not zero.
+
+Now to Frankfurt, and a paper that deserves more attention than it will get in Christmas week.
+
+On Monday the Eurosystem, meaning the E C B and the national central banks of the euro area, published its position on the coming reform of European bank rules. We did not cover it at the time, so let's do it properly now.
+
+The first proposal is about buffers. Today a European bank faces several layers above its minimum requirement. Two of them are set by national authorities: the countercyclical buffer, which follows the credit cycle, and the systemic risk buffer, which covers structural risks. The Eurosystem wants to merge them into a single releasable buffer. It would be switched on early, in normal times, in every country. Other countries would automatically apply the same rate to their own banks, up to two and a half per cent.
+
+The second proposal is about the leverage ratio. Europe has added its own supervisory add-ons on top of the international standard. The paper offers two ways out. Either remove those add-ons, and replace them with one linked to the releasable buffer. Or keep only one of the existing ones. Pillar two guidance, the bank-by-bank stress cushion, would stay separate.
+
+Let's be clear about the status. This is a contribution to a debate, not a rule. Nothing changes in anyone's requirement today. The European legislator has to write the text, and that takes years.
+
+But the credit angle is real. A buffer that can be released is, in theory, good for A T one holders. When it is cut in a crisis, the distance to the coupon restriction threshold grows overnight. In practice, there are two questions. Will it be neutral overall, or will the early activation raise requirements in countries where the buffer is low today? And will banks really use a buffer once it is released, or will the market punish the first one that tries? In twenty twenty, many banks preferred not to.
+
+Our view: this is simplification, and not deregulation. That is different from Washington, where the final capital rules this month cut requirements for the largest banks. For a bondholder, a European bank with a slightly more flexible stack is a better proposition than an American bank with a thinner one.
+
+One technical follow-up. Banks in the euro area were due to stop using, from the first of January, ratings that assume implicit government support when they calculate capital against other banks. According to press reports last week, the E C B has extended the transition by a year, to the first of January, twenty twenty-eight. The European Banking Authority has also confirmed that ratings without that support can use the existing mapping tables. It matters for interbank lines, and for some covered bonds.
+
+Next, American inflation.
+
+Core P C E, the Federal Reserve's preferred measure, rose to three point four per cent in the year to November. That is a three-year high, and a tenth above the consensus. The headline measure was three point eight. The monthly rise in the core was modest, at zero point two per cent. And growth in the third quarter was confirmed at four point three per cent, annualised.
+
+So the economy is running hot, and inflation is not coming down. Futures give around an eighty-five per cent chance of another hike at the end of January, almost unchanged.
+
+For banks, unrealised losses on securities books are not going away, with the ten-year yield still just above five per cent. And high nominal growth protects the average borrower, but not the one with floating rate debt and no pricing power.
+
+Now to London, and today's deadline.
+
+Altria and Japan Tobacco have made what they call their best and final proposal for Imperial Brands: forty pounds a share in cash. Shareholders could also keep up to one pound seventy in dividends before completion. That puts the equity at about thirty billion pounds. The previous approach, at thirty-eight fifty, was rejected at the start of the week.
+
+The word final matters under British takeover rules. They cannot raise the price now, unless a rival appears or another specific exception applies. They have asked Imperial's board to extend today's deadline. As of this morning, we have not seen the board's answer.
+
+For credit investors, there are three points. First, no final financing package has been published, so we don't know the size of the bridge loan or the names behind it. Second, the plan is a break-up: an Altria vehicle would buy the whole group, and Japan Tobacco would then take the American business. Bondholders should check which entity ends up with their debt. And third, more debt at the bidders means pressure on their own ratings.
+
+Who reports today? Nobody on our watchlist, and we found no bank results last night. The season starts in mid-January, with the big American banks.
+
+Now a tour of Europe, starting with a deal that we should have mentioned earlier in the week.
+
+On Monday, CaixaBank agreed to buy Cetelem Portugal, the Portuguese consumer finance business of B N P Paribas, for six hundred and twenty million euros in cash. It takes CaixaBank from about four per cent of the Portuguese consumer credit market to about twelve, and makes it the leader. Closing is expected in the middle of twenty twenty-seven.
+
+The numbers. CaixaBank expects the business to earn around seventy million euros. One Spanish report puts the cost at about thirty basis points of core equity tier one. For B N P Paribas, the sale adds about five. CaixaBank will also replace around two point four billion euros of funding that comes from the B N P group today, using its own liquidity.
+
+The credit read: neutral to slightly negative for CaixaBank, because consumer credit is a higher-loss asset and the bank is buying late in the cycle. But the size is manageable. And notice the pattern. Large cross-border mergers get stuck in politics. Portfolio deals like this one simply get done.
+
+Elsewhere, bank shares had a good day. The three listed French banks each gained between one and one and a half per cent. Milan rose one point one per cent. But French bonds did not join the party. The ten-year O A T yield is near four point six five, after a jump of nine basis points on Tuesday, when Paris confirmed its record funding plan. The spread to Germany is about one hundred and forty basis points, by our calculation. Italy is at about one hundred and five. French banks go into the January funding season with that behind them.
+
+Now to the United States.
+
+First, private credit. Apollo's main fund for wealthy individuals, which has about twenty-five billion dollars, received requests to redeem thirteen point three per cent of its shares this quarter. It is paying out five per cent, its usual limit, for the fourth quarter in a row. The good news is that requests are down from fourteen point seven per cent in the third quarter. And most of them came from investors who are asking again, because they were not fully paid before.
+
+The limits protect the banks that provide leverage to these vehicles. An investor who waits in a queue is unhappy. A fund that sells loans in a hurry is dangerous. But bank lending to private credit reached four hundred and sixty-five billion dollars in the third quarter, according to a Fitch monitor quoted in a market newsletter. That is up by about a third in a year, while the end investor is trying to leave.
+
+Second, commercial property. Blackstone's mortgage trust is moving to foreclose on a two hundred and forty-four million dollar mezzanine loan on the Terminal Warehouse, a huge converted building in the Chelsea district of Manhattan. The auction is set for the fourth of March. The construction financing dates from twenty twenty-one. It totalled one and a quarter billion dollars, and was led by Blackstone and Goldman Sachs. More than a million square feet of offices are still empty.
+
+The trust says it holds a minority share, that the loan is about one per cent of its book, and that it was already written down significantly. The lesson for anyone exposed to German property lenders: a prime location does not save a project without a tenant.
+
+Time for Asia.
+
+Singapore has put its whole financial sector on heightened alert. The Monetary Authority told every institution yesterday to tighten its monitoring, scan its systems for weaknesses, and check that it can keep operating during an attack. It says it is working with foreign regulators. In a separate case, the broker U O B Kay Hian said about ninety-five thousand clients may have been affected by a hack, although it has found no unauthorised trading.
+
+The E C B and the Bank of Spain have also spoken about cyber risk this month. None of the recent incidents is a solvency problem. But a cluster is different from an incident. Our view: in twenty twenty-seven, operational risk will appear in supervisory capital decisions, first as findings, then as add-ons. Holders of A T one in small banks with thin buffers should ask the question now.
+
+In Hong Kong, the market closed at noon for Christmas, with the Hang Seng index up almost half a per cent. That is a fifth gain in a row. The trigger was the trade truce: the United States and China have extended it by six months, to the tenth of July. President Trump still has to decide whether to sign the bill on chip exports, and he has warned that it could start a large trade war.
+
+Time for the I P O watch.
+
+The debut of the day is in Mumbai. Carlsberg India started trading this morning. The shares were sold at four hundred and twenty-five rupees, the top of the range. They opened at five hundred and nine, a gain of almost twenty per cent, and were at around five hundred and eleven in early trading. At the opening price, one report values the company at about three point one six billion dollars.
+
+The deal raised about thirty-six point seven billion rupees. All of it goes to the Danish parent, because no new shares were issued. Demand was almost sixty-five times the offer. Why it matters: it tells other multinationals that India is still the place to sell a minority stake at a good price. And for Carlsberg's bondholders, it is cash without new debt.
+
+In Hong Kong, Yaoxin Micro, the maker of power and audio chips, was due to fix its price today, within a range of twenty-five to thirty-two Hong Kong dollars. That would raise up to about seventy-seven million U S. We could not confirm the final price. Trading should start on Tuesday the twenty-ninth. X T X, P R M and Youibot should follow on the thirtieth. In New York, there is nothing before the new year.
+
+Looking ahead. Today, early closes in London and New York, and the Imperial deadline at five. Tomorrow, most markets are closed. London is also closed on Monday. By around the twenty-ninth, the French Constitutional Council should rule on the budget.
+
+Then the thirty-first of December, which is a busy date for the plumbing. In Sweden, S E B's additional capital requirement of about ten billion kronor takes effect. In America, it is the compliance date for central clearing of cash Treasury trades. On the first of January, the European output floor steps up, from fifty-five to sixty per cent.
+
+Then the twenty-second of January, for Intesa. The twenty-sixth and twenty-seventh, for the Fed. The fourth of February has both the Bank of England and the Commerzbank shareholder meeting. And in March, the Swiss parliament votes on capital for U B S.
+
+Now, our F T review: what the Financial Times is running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first two stories are from this week. The others are older, and we say so.
+
+First, Nissan and Honda. The F T reported yesterday that Nissan has gone back to Honda to discuss a combination, about two years after the first attempt collapsed. The reason is cash. Nissan's car business burned almost five hundred billion yen in the six months to September, and large debt repayments fall due next year. It is also talking to Toyota about hybrid engines, although Toyota denies that it is considering a capital alliance. Why it matters: Nissan is one of the big junk-rated borrowers in the car industry, and its main banks are Japanese. A merger could help its bondholders, but perhaps not Honda's. Neither company has confirmed the talks.
+
+Second, Anthropic. The F T reported on Tuesday that the company's internal projections see A I systems able to improve themselves as early as next summer. Anthropic has not confirmed that timetable. Why should a lender care? Because of the collateral. If models improve faster, demand for computing may rise, but today's chips may also become obsolete sooner. Many chip-backed loans run for three to five years. The real question is what the equipment is worth in year three.
+
+Third, from mid-December, hedge funds and government bonds. The F T covered a plan by the Financial Stability Board to collect data on six measures, including leverage, borrowing and refinancing risk. The E C B estimates that hedge funds now account for more than half of the trading in European government bonds, against thirty per cent in twenty twenty. Why it matters: banks finance those positions through repo. With record supply coming from Paris and Berlin, the marginal buyer is a leveraged one. The consultation runs until the nineteenth of February.
+
+Fourth, a detail with big consequences. In its coverage of data-centre lending this autumn, the F T noted that confidentiality clauses in some loans stop the bank from sharing the information that investors in a risk transfer need. Why it matters: put this next to the Canadian regulator's refusal of capital relief for Toronto-Dominion, our lead story yesterday. The exit door for these loans is narrower than it looked.
+
+And fifth, British housing. Early this month, an F T editorial argued that the accumulation of taxes, levies, rules and building costs is making new homes unviable, and putting the government's target of one and a half million homes out of reach. Why it matters: for U K banks, fewer new homes means slower mortgage growth, but also support for the value of existing collateral. The pain is in development finance.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury ended near five point zero two per cent, almost unchanged, and the two-year is around four point eight five. The ten-year Bund rose to about three point two four, and the German two-year to about three point one, both at their highest in two weeks. Traders see about a sixty per cent chance of another E C B hike in March. So what for banks: the short end is still moving up, which is good for deposit margins, and less good for borrowers.
+
+Credit. One data provider shows the C D X investment grade index at about fifty-six basis points on Tuesday, five tighter on the week. It puts iTraxx Europe near fifty-eight, and Crossover around two hundred and seventy, more than twenty tighter over the week. We have only that source, so please check your screen. So what: primary markets are closed, but the tone for January is constructive.
+
+Currencies. The dollar index is a little above one hundred and six. Dollar-yen is near one hundred and sixty-one point seven, almost unchanged. So what: hedging costs for foreign banks remain high into year-end.
+
+Commodities. Brent settled at about ninety dollars sixty-five, down three and a half per cent. It gave back almost everything it had gained on Tuesday, after President Trump said there was no immediate plan to attack Iran. Gold recovered to between three thousand six hundred and twenty and three thousand six hundred and forty. So what: cheaper oil takes some pressure off the E C B.
+
+Equities. The S and P five hundred rose zero point eight per cent, to seven thousand three hundred and seventy-eight, and the Nasdaq one point one. Nvidia gained more than four per cent, the day after its downgrade. In Europe, the Stoxx six hundred added one per cent, a fifth gain in a row, with banks and defence in front. This morning Tokyo was up about half a per cent at the break, and Korea more than one.
+
+If we had to choose one standout move, it is oil again, this time in the other direction. Now one interpretation, and it is only our view. Yesterday the market received its worst inflation number in three years, and bought shares. There were reasons: thin trading, a trade truce and cheaper oil. But the bond market did not join in. When shares and bonds disagree in Christmas week, wait for January before you decide who is right.
+
+Now for some market anecdotes.
+
+One. Yesterday we told you that union officials at the Bank of Korea were planning to shave their heads in protest. They did it. And on the same day, the government announced that the central bank will move from Seoul to Sejong, along with many other public bodies. The union has declared all-out war, and is preparing for what would be the first strike in the bank's history. The law still says the head office must be in Seoul, so parliament will have to change it.
+
+Two. A company worth less than its own bank account. Nissan had about two point three five trillion yen in cash and equivalents at the end of September. Before yesterday's jump, its market value was about nine hundred and fifty billion. In theory, you could buy the whole company and be paid to do it. In practice, there is the debt.
+
+And now, this day in market history.
+
+On Christmas Eve two thousand and eight, late in the day, the Federal Reserve allowed G M A C, the lender built by General Motors to finance its cars, to become a bank holding company. It opened the door to government rescue money and to emergency loans from the Fed. But there was a condition: enough capital. And to find it, the company was asking its own bondholders to exchange their debt, with an offer that expired two days later, on the twenty-sixth of December.
+
+The link to today: a carmaker is running short of cash, and is looking for a partner in Christmas week. When the bond market closes, somebody else decides your future.
+
+And one more. Exactly one year later, on Christmas Eve two thousand and nine, the American Treasury quietly removed the limit on its support for Fannie Mae and Freddie Mac. Until then, the ceiling was two hundred billion dollars for each of them. They had used about one hundred and eleven billion between them. For three years, the support would be whatever was needed. Critics were furious about the timing.
+
+The link to today is the value of a guarantee. Think of Nvidia, and its partners. A guarantee is worth what the guarantor is ready to pay on a bad day. And the important details are often published when nobody is reading. So before you close your laptop today, have a last look at the announcements.
+
+That's the Bank Credit Briefing for Thursday, the twenty-fourth of December. As always, check your terminal for late news, and for Imperial Brands at five o'clock. Thank you for listening. Have a very happy Christmas, and we will speak again in the next episode.
