@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Friday 25 December: Tokyo's record budget</title>
+   <description>Japan approves a record JPY 151.7tn budget while capping new bonds at JPY 39.5tn; Imperial Brands' board is minded to recommend the GBP 30bn Altria-Japan Tobacco proposal, with the deadline moved to 15 January; BaFin orders V-Bank to hold extra capital over IT weaknesses.</description>
+   <itunes:summary>Japan approves a record JPY 151.7tn budget while capping new bonds at JPY 39.5tn; Imperial Brands' board is minded to recommend the GBP 30bn Altria-Japan Tobacco proposal, with the deadline moved to 15 January; BaFin orders V-Bank to hold extra capital over IT weaknesses.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-25.mp3" length="11200932" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-25</guid>
+   <pubDate>Fri, 25 Dec 2026 05:14:35 +0000</pubDate>
+   <itunes:duration>00:23:20</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Thursday 24 December: Monte dei Paschi tenders triple</title>
    <description>Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.</description>
    <itunes:summary>Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-08</guid>
    <pubDate>Tue, 08 Dec 2026 05:20:34 +0000</pubDate>
    <itunes:duration>00:23:50</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Monday 07 December: UniCredit settles Commerzbank offer</title>
-   <description>UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.</description>
-   <itunes:summary>UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-07.mp3" length="11378564" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-07</guid>
-   <pubDate>Mon, 07 Dec 2026 05:15:30 +0000</pubDate>
-   <itunes:duration>00:23:42</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

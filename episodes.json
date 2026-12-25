@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-25.mp3",
+  "title": "Friday 25 December: Tokyo's record budget",
+  "desc": "Japan approves a record JPY 151.7tn budget while capping new bonds at JPY 39.5tn; Imperial Brands' board is minded to recommend the GBP 30bn Altria-Japan Tobacco proposal, with the deadline moved to 15 January; BaFin orders V-Bank to hold extra capital over IT weaknesses.",
+  "date": "2026-12-25",
+  "pub": "Fri, 25 Dec 2026 05:14:35 +0000",
+  "bytes": 11200932,
+  "dur": 1400
+ },
+ {
   "file": "Bank_Briefing_2026-12-24.mp3",
   "title": "Thursday 24 December: Monte dei Paschi tenders triple",
   "desc": "Acceptances of Intesa's offer for Monte dei Paschi jump to 21.7%; the Eurosystem proposes a single releasable capital buffer for EU banks; US core PCE inflation hits a three-year high of 3.4% as Wall Street rallies on a longer US-China trade truce.",
@@ -115,14 +124,5 @@
   "pub": "Tue, 08 Dec 2026 05:20:34 +0000",
   "bytes": 11443975,
   "dur": 1430
- },
- {
-  "file": "Bank_Briefing_2026-12-07.mp3",
-  "title": "Monday 07 December: UniCredit settles Commerzbank offer",
-  "desc": "UniCredit's Commerzbank exchange offer settles with board fight under way; Fed set to hike despite negative payrolls; Standard Chartered's cyber shutdown and Nvidia's late filing hit the AI-finance chain.",
-  "date": "2026-12-07",
-  "pub": "Mon, 07 Dec 2026 05:15:30 +0000",
-  "bytes": 11378564,
-  "dur": 1422
  }
 ]
