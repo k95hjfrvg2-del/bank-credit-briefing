@@ -1,0 +1,143 @@
+Good morning, and merry Christmas. Welcome to the Bank Credit Briefing for Friday, the twenty-fifth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Most markets are closed today, but the news did not stop. Here is what matters this morning.
+
+First, Tokyo is open, and busy. The Japanese government has approved a record budget, while keeping new borrowing just under its own limit. And inflation in the capital is back above three per cent.
+
+Second, Imperial Brands. The board now says it is minded to recommend the thirty billion pound proposal from Altria and Japan Tobacco. But the deadline has moved to the fifteenth of January.
+
+Third, a small German bank with a big message. BaFin has ordered it to hold more capital, because of weaknesses in the way it manages its technology.
+
+And fourth, two voices from the E C B on the same day. One says a pause is very likely. The other says that staying loose for too long was a mistake.
+
+Later: who owns French debt, American liquidity rules, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start in Tokyo.
+
+This morning the cabinet of Prime Minister Sanae Takaichi approved the draft budget for the fiscal year that starts in April. It is the largest ever, at one hundred and fifty-one point seven trillion yen, or about nine hundred and thirty-seven billion dollars. That is almost thirty trillion more than this year's initial plan.
+
+And yet, new bond issuance is capped at thirty-nine point five trillion yen, just below the forty trillion that the government had promised not to exceed. How is that possible? Tax revenue. It is forecast at almost one hundred trillion yen, up from about ninety-four this year. So the plan depends on inflation and growth continuing to fill the treasury.
+
+The number for credit investors is another one. Debt service will cost a record thirty-four point seven trillion yen. That is more than a fifth of the whole budget, by our calculation. And the ministry is now assuming an interest rate of three point nine per cent, while the ten-year bond yields about two point seven. That is prudent, and it tells you where they think the risk is.
+
+On the funding side, press reports before the announcement say that sales to the market will stay at about one hundred and sixty-eight and a half trillion yen. Ten-year and super-long bonds would be unchanged. The two-year would be cut, by two hundred billion yen a month from January. And sales to households would more than double, to about fifteen and a half trillion, which means more competition for bank deposits. We have not seen the final official document, so treat those details as reported.
+
+At almost the same time, we had the inflation data. Core consumer prices in Tokyo, without fresh food, rose three point one per cent in the year to December. That compares with two point nine in November. It is the first reading above three since June of last year, but a touch below the consensus of three point two.
+
+The Bank of Japan raised its rate to one and a half per cent a week ago. Yesterday, Governor Ueda told business leaders that artificial intelligence is now one of the things the bank watches when it decides the timing and pace of its next moves. He gave no date. A Reuters survey points to one point seven five by the end of March. For the megabanks, every hike helps the margin. The pressure is on the bond book, and more on regional banks than on the big three.
+
+Now to London, and Imperial Brands.
+
+Yesterday, before the five o'clock deadline, the board said that forty pounds a share is a price it would be minded to recommend, if a firm offer is made. The Takeover Panel has agreed to extend the deadline to five in the afternoon on Friday the fifteenth of January. The equity value is about thirty point two billion pounds.
+
+Notice the condition. The chairman wants to be satisfied on what the board calls deliverability. In plain English: competition approvals, and who carries the risk if a regulator says no.
+
+For creditors, two numbers help. Altria had about twenty-four billion dollars of debt at the end of September, and leverage of one point nine times earnings, close to its own target of two. So there is not much free space on that balance sheet for a large cash acquisition. And Imperial's Spanish listed subsidiary, Logista, lends its spare cash to the parent. One analysis puts that at around two point three billion pounds at the end of September. If ownership changes, that funding has to be discussed too.
+
+A firm offer in Britain requires a formal confirmation that the cash is available. So if this goes ahead, the banks behind the bridge loan must be in place by mid-January. We have not seen any names yet. That is the line to look for.
+
+Next, Germany, and the most instructive supervisory decision of the week.
+
+BaFin has ordered V-Bank, a Munich custodian bank that serves independent wealth managers, to fix weaknesses in its technology governance, and to hold additional own funds until it is done. The regulator published the measure on Tuesday. The findings come from a special audit in twenty twenty-five. They cover the management of external technology suppliers, the control function, and the way risks are followed over time. The legal base is the European regulation on digital resilience, known as DORA.
+
+The amount was not published. The bank had a core equity tier one ratio of nineteen point nine per cent in June, so nobody is talking about a solvency issue. The bank also suffered a data theft in June, but BaFin does not link the two.
+
+Why give so much time to a small bank? Because yesterday we said that operational risk would appear in capital decisions, first as findings, and then as add-ons. Here is the pattern, in a public document. An audit, a finding on suppliers, and a capital requirement that stays until the problem is repaired.
+
+Now put it next to the E C B figures published on Monday. Euro area banks reported ninety cyber incidents this year, against forty-five last year. And about forty per cent of all operational incidents involve an outside provider. Our view: when you meet a bank's management in January, ask for the list of critical suppliers. It is becoming a capital question.
+
+Staying with the E C B, let's talk about rates.
+
+Yesterday, the Greek governor, Yannis Stournaras, told Reuters that the central bank is very likely to pause at its next meeting, on the fourth of February. He talked about bringing inflation down without damaging the economy, or the banking system.
+
+On the same day, the E C B published an interview that Isabel Schnabel gave to a German newspaper. She said that inflation, close to four per cent, is almost twice the target. And she admitted that, in hindsight, the bank recognised the pressure too late, and kept stimulating the economy for too long. On a hike in March, she did not commit.
+
+The two positions are compatible: a pause in February, and an open door in March. That is also what the market has. About sixty per cent for a move by March, and a full hike by June. The deposit rate is two point seven five.
+
+Who reports today? Nobody. No bank on our watchlist publishes results on Christmas Day, and we found none last night. The season starts in mid-January, with the big American banks.
+
+Now a short tour of Europe, starting with France, and a statistic that came out just before the holiday.
+
+Foreign investors held about sixty per cent of the French state's marketable debt in the third quarter. That is according to figures published on Wednesday by the debt agency. It is the highest share in about ten years. For short-term bills, it is almost eighty per cent.
+
+You can read this in two ways. The optimistic one: at these yields, the world still wants French paper. The cautious one: the marginal holder is international, and part of it is leveraged and can leave quickly. The Bank of France has reported that close to seventy per cent of the hedge fund repo trades it examined had a maturity below fifteen days. The next test is the Constitutional Council. Its decision on the budget is expected by the thirty-first of December.
+
+In Italy, there are no new figures on Intesa's offer for Monte dei Paschi. The last count is still twenty-one point seven per cent. But one date to note: according to the Italian press, shareholders can withdraw their acceptances until Tuesday, the twenty-ninth of December. And at least ninety-nine million of Delfin's shares had not yet arrived.
+
+Also in Italy, Moody's has extended its review for downgrade of B F F Bank, whose issuer rating is B A three. That comes after the new plan and the four hundred million euro capital increase. The agency wants to see the money, and to test the new business model.
+
+Across the Atlantic now, and a decision that is really a non-decision.
+
+On Monday, Reuters reported that American regulators have shelved their long-awaited reform of bank liquidity rules. We did not have it at the time, and it deserves a place here. The main idea was to let banks count, as liquidity, part of what they could borrow from the Fed against collateral already pledged. The reasons for stopping are complexity, disagreement inside the Fed, and the wish of its chairman, Kevin Warsh, to shrink the central bank's balance sheet.
+
+For big banks, it is a rare disappointment, after a month of gifts on capital. For their creditors, it is mildly good news: banks must keep real liquid assets, not a promise of a loan. But remember why the reform was started: Silicon Valley Bank, in twenty twenty-three. The weaknesses that failure exposed are still in the rulebook.
+
+Second, private credit. Reuters published a year-end review yesterday, and it has two halves. The good half: new requests to withdraw money fell by an estimated ten per cent in the fourth quarter, across four large funds. That follows a fall of more than sixty per cent the quarter before.
+
+The bad half is about the borrowers. The research firm Octus counted fifty companies, with almost three billion dollars of loans, that stopped paying all their interest in cash during the third quarter, and now pay part of it with more debt. In its sample, expected recoveries fell from about fifty-four to fifty-one cents on the dollar. Fitch, on the other hand, sees its default rate slightly lower, at five point eight per cent.
+
+So the stress is moving, from the liabilities of the funds to their assets. For the banks that lend to them, that is the more important side. The redemption gates protected the lenders. Nothing protects them from a lower recovery, except the advance rate.
+
+One word on Asian markets. Hong Kong and Korea are closed. In Tokyo, the Nikkei was down about zero point six per cent this morning, near sixty thousand two hundred and fifty. Shanghai was slightly lower as well.
+
+Time for the I P O watch.
+
+Carlsberg India finished its first day in Mumbai yesterday at five hundred and three rupees and eighty paise. That is eighteen and a half per cent above the offer price of four hundred and twenty-five. It traded between four hundred and ninety-five and five hundred and twenty-six. The market value is roughly three point one billion dollars. It closes a record year for India, with more than twenty-one billion dollars raised by mid-December, and over two hundred companies waiting in the queue.
+
+In Hong Kong, two listings are due on Tuesday the twenty-ninth. The first is Kunlun New Materials, which makes electrolyte, the liquid inside a lithium battery. It is selling about forty-five million shares at nine dollars and three cents, Hong Kong. That is just over four hundred million Hong Kong dollars, or around fifty-two million American. It is a small deal, but wait for the anecdotes, because the demand is not small.
+
+The second is Yaoxin Micro, the power chip maker we mentioned yesterday. The range is twenty-five to thirty-two Hong Kong dollars. At the top, that would value it at about six billion. The final price is still not public, as far as we can see. Grey market trading in both names is expected on Monday evening.
+
+In New York, the calendar is empty until the new year. The names people talk about for twenty twenty-seven are very large, and very close to our subject. Nscale has filed publicly, although it is still looking for construction financing. And OpenAI is reported to be thinking of a public filing in late February.
+
+Looking ahead. Monday the twenty-eighth, London is closed. New York is open. Tuesday the twenty-ninth, the withdrawal date for Monte dei Paschi, the two Hong Kong listings, and an auction of seven-year Treasuries. By Thursday the thirty-first, the French constitutional decision. The same day, S E B's additional capital requirement takes effect in Sweden. On the first of January, the European output floor rises from fifty-five to sixty per cent.
+
+Then the fifteenth of January, for Imperial, in the same period as the first American bank results. The twenty-second, for Intesa. The twenty-sixth and twenty-seventh, for the Fed. And the fourth of February, a very full day: the E C B, the Bank of England, and the Commerzbank shareholder meeting.
+
+Now, our F T review: what the Financial Times is running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first two stories are from this week. The others are older, and we say so.
+
+First, oil, the paper's main story on Christmas Eve. The F T collected the forecasts of the big investment banks for twenty twenty-seven, and the direction is down. Goldman Sachs sees Brent in the high seventies at the end of next year, and Morgan Stanley around seventy-five in the fourth quarter. The logic is that Gulf producers compete for market share once the conflict in the Middle East ends. Why it matters: cheaper oil is the quickest way to end the rate hikes. That is good for borrowers, and for sovereign spreads. But banks with loans to energy producers should run their models at seventy-five, not ninety.
+
+Second, a follow-up on Nissan and Honda, which we covered yesterday. After the F T's report, Nissan shares rose about thirteen per cent in Tokyo on Thursday, and Honda lost around three. Neither company has confirmed the talks. The number to remember is about six hundred and thirty-six billion yen of Nissan bonds due within a year. Why it matters: the equity market has priced a rescue. Bondholders need a signature.
+
+Third, from late November, the battle between banks and private credit. The F T described how banks are winning back some corporate lending, helped by lighter rules, and by the difficulties of their rivals. Its angle was that borrowers are the winners, because they can now play one side against the other. Why it matters: when two lenders fight for the same client, the price falls first, and the documents weaken second. Loan growth in this environment is not automatically good news for the bondholder.
+
+Which brings us to the fourth story, from early December, and it is a lovely one about documents. According to the F T, the private equity firm Cinven tried to insert an unusual clause in a two point two billion dollar loan for a Swedish drinks company, Vitamin Well. The clause would have allowed the borrower to stop its creditors from hiring certain law firms. The lenders refused, and it was removed. Specialist press says the target was a firm that had represented creditors against Cinven in an earlier restructuring. Why it matters: read the definitions. If a sponsor wants to choose your lawyer in good times, imagine the bad ones.
+
+And fifth, in one line. The Banker, a magazine of the F T group, named Santander its bank of the year for the world, and UniCredit its bank of the year for Europe. Keep those two names in mind. They come back in a few minutes, in front of a judge.
+
+Time for the cross-asset wrap. These are Thursday's levels, in a short session.
+
+Rates. The ten-year Treasury ended near five point zero three per cent, almost unchanged. The two-year is around four point eight five. In London, the ten-year gilt yield fell by about three basis points in the morning, also to five point zero three. Germany was closed. American weekly jobless claims stayed at only one hundred and eighty-one thousand. Futures still give about an eighty-five per cent chance of a Fed hike in January. So what for banks: no relief on securities books before year-end, which is when the marks are taken.
+
+Credit. We could not find reliable index levels for Christmas Eve, so let's look at the tail. On Monday, one data provider showed the average American high yield spread at about three hundred and sixty basis points. For the weakest group, rated triple C and below, it was above one thousand three hundred and forty. So what: the average is calm, and the bottom is not. That gap is the real message of the year for anyone who owns loans.
+
+Currencies. The dollar index is a little above one hundred and six, close to its highest in twenty-one months. The euro is just below one oh seven, and is heading for a loss of about nine per cent this year, its worst since twenty fifteen. Dollar-yen is just under one hundred and sixty-two. So what: thin markets and a weak yen are the classic setting for intervention.
+
+Commodities. Brent is at around ninety dollars, little changed. Gold gained about zero point eight per cent, to around three thousand six hundred and forty-seven. So what: oil at ninety is still the main obstacle to a real pause at the E C B.
+
+Equities. The S and P five hundred rose zero point seven per cent, to seven thousand four hundred and thirty-one. The Nasdaq gained zero point six, and the Dow almost zero point nine. In London, the Footsie added about zero point four, to ten thousand nine hundred and forty-six, a sixth gain in a row. Banks were in front. H S B C was up more than two per cent, Standard Chartered almost two, and Barclays and Lloyds about one point six each.
+
+If we had to choose one standout move, it is not in a price. It is that budget in Tokyo. And here is one interpretation, which is only our view. From Tokyo to Paris, governments are assuming that investors will be there next year, at a reasonable price. Private borrowers are assuming the same. I N G estimates that almost four hundred billion euros of bank bonds mature in twenty twenty-seven, the most in a decade. Everybody wants the same window. The issuers who come early in January will probably be glad they did.
+
+Now for some market anecdotes.
+
+One. The most expensive job that never happened. On Tuesday, Spain's Supreme Court confirmed that Santander must pay about forty-one point four million euros to Andrea Orcel. In twenty eighteen, the bank had chosen him as chief executive. A few months later it changed its mind, because of the cost of his deferred pay. The court removed two million euros for moral damage, but kept the rest. Santander says it will comply, and that its decision was still the right one. In the meantime, Mister Orcel went to UniCredit, and took control of Commerzbank.
+
+Two. Remember Kunlun, the battery liquid company. By midday on Wednesday, individual investors in Hong Kong had asked for one thousand nine hundred and forty-six times the shares reserved for them. That is eight point seven billion shares requested, for fewer than four and a half million available. Most of them will receive nothing from Father Christmas, except the return of their deposit.
+
+And three. A strange year for bank shareholders. The five largest Wall Street banks earned almost one hundred and sixty-five billion dollars from trading and investment banking in nine months, up twenty-five per cent. And yet, according to one count on Wednesday, all six of the big American banks were down for the year, while the S and P five hundred was up. More revenue, lower price. The bondholders, for once, slept better than the shareholders.
+
+And now, this day in market history. Both stories are from Tokyo, because on Christmas Day, Tokyo is where things happen.
+
+On the twenty-fifth of December nineteen eighty-nine, the Bank of Japan raised its official discount rate from three point seven five to four point two five per cent. It was the third increase of the year. The new governor, Yasushi Mieno, had been in the job for eight days. He said that speculation and rising asset prices were a threat to the economy.
+
+The stock market did not listen. Four days later, on the last session of the year, the Nikkei closed at thirty-eight thousand nine hundred and fifteen. It was a record. By October, it had lost almost half of its value. The central bank had gone to six per cent. And that closing record was not beaten until February twenty twenty-four, more than thirty-four years later.
+
+The link to today is direct. The Bank of Japan is raising rates again, in December, with the Nikkei far above that old record. The big difference is the starting point. Japanese banks have far more capital, and property is not at the same extreme. But the lesson is about the delay. Tightening did not hurt in the week of the decision. It hurt over the following ten years, in the loan books.
+
+And one more. On Christmas Day twenty eighteen, while most of the world was at the table, the Nikkei fell five per cent, and closed below twenty thousand for the first time in more than a year. It was officially a bear market. Wall Street had just had its worst Christmas Eve on record, and there were almost no buyers. The next day, New York had one of its strongest sessions in history.
+
+The link to today: a price in an empty market is a fact, but it is not always information. If something moves violently between now and the new year, check the volume before you change your mind.
+
+That's the Bank Credit Briefing for Friday, the twenty-fifth of December. As always, check your terminal for late news before you act on anything, although today, you are allowed to leave it switched off. Thank you for listening this year. Merry Christmas to you and your family, and we will speak again next week.
