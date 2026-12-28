@@ -1,0 +1,145 @@
+Good morning, and welcome to the Bank Credit Briefing for Monday, the twenty-eighth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+London is closed today, but Asia is open, and the news over the weekend came from the East. Here is what matters.
+
+First, Sumitomo Mitsui is reported to be preparing the largest foreign bank takeover ever made by a Japanese lender. The target is Yes Bank, in India.
+
+Second, the American bill on chip exports to China will become law, without President Trump's signature. Asian technology shares are down this morning.
+
+Third, China Vanke. Another bond falls due today, and once again the holders have refused to wait three more years. They have given the company thirty working days.
+
+And fourth, a date in your diary. On Friday, the final Basel rules start in the United Kingdom, and on the same day the European output floor steps up.
+
+Later: a resignation at the Bank of Israel, gold loans in India, the I P O watch, our F T review, the cross-asset wrap, anecdotes and market history.
+
+Let's start in Tokyo and Mumbai.
+
+According to the Nikkei newspaper yesterday, Sumitomo Mitsui Financial Group plans to take control of Yes Bank. The total is put at more than one point three trillion yen, or about eight point one billion dollars, including what it has already invested.
+
+The structure has two parts. The banking arm, S M B C, would put about eight hundred billion yen of fresh capital into Yes Bank. It would also launch a tender offer for existing shares, worth almost two hundred billion. It owns just under twenty-five per cent today. The reports disagree on the final number. The Nikkei says around sixty per cent. Indian press and Reuters talk about fifty-one.
+
+Nothing has been confirmed by the companies, as far as we can see. But Yes Bank has told the exchange that its board will meet on Wednesday, to consider raising equity. The shares were up about five per cent this morning in Mumbai, for a third day of gains.
+
+So what does it mean for creditors? Let's take the two sides.
+
+For holders of Yes Bank debt, this is clearly positive. New equity goes into the bank itself, not only to selling shareholders. And a strong foreign parent changes the support story. In twenty twenty, this bank was rescued by a group led by State Bank of India, and its additional tier one bonds were written down to zero.
+
+For holders of Sumitomo Mitsui debt, the question is capital. The group's core equity tier one ratio was ten point three per cent at the end of March, with a target of about ten and a half. The company said that the first stake, of almost twenty-five per cent, cost twenty-nine basis points in total. The new money is roughly three times the size of the old. We cannot give you a precise figure, because the treatment changes when you consolidate a bank. But it will be bigger, and share buybacks would probably adjust first.
+
+There is also a governance point. In Indian private banks, the voting rights of any one shareholder are capped at twenty-six per cent, even if it owns much more. So Sumitomo Mitsui could own sixty per cent of the capital, with about a quarter of the votes. And approvals are still needed.
+
+Our view: strategically it makes sense. Japanese banks have capital and a slow home market, and India has growth. But this is a bank with a difficult past.
+
+Now to Washington, and to the chip bill.
+
+Yesterday, President Trump said that he will not sign the Export Controls Modernization Act. But he did not announce a veto either. So the text, which the House passed by three hundred and thirty-one votes to zero, should become law automatically in early January. He says it damages the relationship with China. Beijing has promised countermeasures.
+
+This morning, S K Hynix was down more than two per cent in Seoul, Samsung about one and a half, and the Chinese foundry S M I C around five per cent in Hong Kong. Taiwan's T S M C was also lower.
+
+Why put this in a bank programme? For three reasons. First, the trade truce between the two countries runs to the tenth of July, and this will test it. Second, Nvidia. Last week it lost a notch at S and P, and it has guaranteed up to one hundred and eighteen billion dollars of other people's obligations. Anything that reduces its sales also reduces the value of those guarantees. And third, the lenders. A chip that cannot be sold in China has a smaller second-hand market.
+
+Next, China Vanke, and a refusal that is becoming a habit.
+
+A medium-term note with about two point two billion yuan outstanding, or some three hundred and thirty million dollars, was due today. It had already been extended once. Vanke asked for a second extension, of three years, with a small payment up front. According to Chinese press reports, the holders said no. But they approved a grace period of thirty working days, which runs until the twenty-seventh of January.
+
+It is the same result as for the note that was due on the fifteenth of December. In that vote, about eighty per cent of the holders opposed the extension. Together, the two notes represent about three point four billion yuan. Fitch has already moved the company to restricted default.
+
+Two lessons. The first is that creditors no longer assume the city of Shenzhen will pay in the end. They prefer a short deadline, and a real negotiation. The second lesson is for the banks. Reuters has reported that regulators asked some of them to extend Vanke's loans, and to delay classifying them as bad. If that is right, reported bad loans arrive later than the economic loss.
+
+Now, regulation, and what changes on Friday.
+
+On the first of January, after several delays, the British version of the final Basel rules comes into force. For banks that use internal models, the output floor starts at sixty per cent of the standardised calculation. It then rises to sixty-five in twenty twenty-eight, seventy in twenty twenty-nine, and seventy-two and a half in twenty thirty. The new internal model approach for market risk comes one year later, in January twenty twenty-eight.
+
+On the same day, the European Union's floor moves from fifty-five to sixty per cent. So, for the first time, the two systems will have the same number. In Europe, the new market risk rules also start on Friday, with temporary adjustments that the Commission adopted in June.
+
+What should a credit investor do with this? First, expect noise. The capital ratios for the first quarter will not be comparable with those for the fourth. Ask each British bank for a day-one bridge, in basis points. Second, watch pillar two. The British regulator plans to adjust it, so that the same risk is not charged twice. For some banks, higher risk-weighted assets will come with a lower percentage requirement. The ratio falls, but the headroom may not. And third, compare. Washington finalised its own rules this month, and they reduce requirements for the largest banks. A common standard is not yet a level playing field.
+
+Who reports today? Nobody on our watchlist. We found no bank results over the long weekend. The season starts in mid-January, with the big American banks.
+
+A quick tour of Europe, where it was a very quiet weekend.
+
+In Italy, there is no new count for Intesa's offer for Monte dei Paschi. The last figure is still twenty-one point seven per cent, from the twenty-third of December. Tomorrow matters, because it is reported to be the last day for shareholders to withdraw an acceptance. The offer closes on the twenty-second of January.
+
+In France, everybody is waiting for the Constitutional Council. It has received six challenges against the budget. The main target is the tax treatment of severance payments made this year, because the opponents say it is retroactive. In theory, the Council has one month. In practice, the government needs a decision before the new year, to publish the law in time. A large cancellation would reopen the deficit question, with a presidential election in April.
+
+One item from outside our usual map. The governor of the Bank of Israel, Amir Yaron, announced yesterday that he will leave early. His term was due to end in December twenty twenty-eight. He will stay until March, to allow a transition. He gave no reason. But he said that the bank had been under considerable pressure to cut rates during the war, and he had a message for his successor: the independence of the bank is a national interest.
+
+In the United States, there was no news of weight from the big banks over Christmas. So let's talk about private equity, and a dinner.
+
+Bloomberg reports that at the end of November, David Solomon, the head of Goldman Sachs, received a group of private equity managers at his apartment in New York. They complained about the market. The answer, in short: stop complaining, and sell.
+
+Behind the anecdote, there is a number. According to M S C I, distributions to investors were only nine per cent of net asset value in the first half of the year, well below the long-term average. For credit, that matters in two ways. When funds do not sell, loans are extended instead of repaid. And funds borrow against their own portfolios, which means the banks are lending on valuations that nobody has tested.
+
+Now to Asia.
+
+In Tokyo, the Bank of Japan has published the summary of opinions from its December meeting, the one that took the rate to one and a half per cent, by seven votes to two. One member said that waiting, with a yen this weak, would have carried considerable risk. The two opponents pointed to flat consumption, and to doubts about investment in artificial intelligence in America. There is no calendar for the next move, but the direction is still up.
+
+Mizuho is dealing with a different problem. Reuters reported this month, and we had not covered it, that the bank stopped new lending in part of its commodity finance business in Asia for two months, from late September to late November. The product is called silent invoice financing, because the final buyer is not told that the invoice has been pledged.
+
+The trigger was Radiant World, an iron ore trader in Singapore. Mizuho had lent it about one hundred million dollars in June, against invoices linked to Glencore. In August, Glencore said it did not recognise them. Mizuho has gone to court, and alleges fraud. Radiant World denies it. The amount is small for Mizuho. But the freeze also touched large, healthy clients, on a product that usually provides two to three hundred million dollars a week.
+
+In China, industrial profits rose only four point nine per cent in November, after more than twenty in October. For the first eleven months, they are up almost fifteen per cent. But profits in electronics have doubled, and those of car makers are down more than twenty-eight per cent.
+
+And in India, the falling collateral is gold. Bank loans against gold jewellery reached nine point seven trillion rupees at the end of October. That is up sixty-seven per cent in a year. Meanwhile, the local gold price fell by almost seventeen per cent between April and mid-December. So banks and specialised lenders are now asking families for more jewellery, or for a partial repayment. It is a margin call, at the kitchen table. The central bank has reportedly told lenders to avoid hasty auctions.
+
+The loans are fully secured, and losses may stay low. But the risk is a circle. Auctions push down the price, and a lower price creates more auctions.
+
+Time for the I P O watch.
+
+In Hong Kong, two companies start trading tomorrow, and both trade on the grey market this evening. Kunlun New Materials makes the electrolyte for lithium batteries. It sold its shares at nine dollars and three cents, Hong Kong, to raise about four hundred million Hong Kong dollars. The retail part was covered more than one thousand nine hundred and forty times.
+
+Yaoxin Micro designs power chips and audio chips, and also works with silicon carbide, for data centres and cars. The range was twenty-five to thirty-two Hong Kong dollars. We still could not confirm the final price. It would raise up to about seventy-seven million American dollars. Three more Hong Kong debuts are scheduled for Wednesday: X T X, P R M and Youibot.
+
+In Mumbai, three offers open this morning, and close on Wednesday. Oswal Cables and Transline Technologies are each raising around four point three billion rupees. For Transline, all of it goes to selling shareholders. Shriram Food Industry is much smaller, at one and a half billion. The bigger event is the listing of Sagar Defence Engineering, which makes unmanned boats, also expected on Wednesday.
+
+New York has nothing until the new year. The one to prepare for is S B Energy, which is expected to raise around five billion dollars. Its campus in Ohio stands behind most of Nvidia's guarantees, so read the prospectus even if you never buy a share.
+
+Looking ahead. Tomorrow, the withdrawal date for Monte dei Paschi, and the two Hong Kong listings. Wednesday is the busiest day: the Yes Bank board, and the minutes of the Federal Reserve's December meeting. By Thursday, the French constitutional decision is expected. The same day, S E B's additional capital requirement takes effect in Sweden. Friday, Basel, and a holiday almost everywhere.
+
+Then the fifteenth of January, for Imperial Brands. The twenty-second, for Intesa. The twenty-seventh has both the end of the Fed meeting, and the end of Vanke's grace period. And the fourth of February brings the E C B, the Bank of England and Commerzbank.
+
+Now, our F T review: what the Financial Times is running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first two stories are from this weekend, the others from recent weeks.
+
+First, the next head of the European Central Bank. Pablo Hernández de Cos replaces Christine Lagarde in February. The F T asked eighty-one economists what his biggest threat will be. More than sixty per cent named unsustainable public debt, and the risk of a sovereign crisis. Inflation came second. The fear is fiscal dominance: a central bank that keeps rates too low, because governments cannot afford anything else. Mister de Cos told the European Parliament this month that this is not an option. Why it matters: if the central bank does not blink, the adjustment happens in sovereign spreads. And those spreads set the price of French bank debt.
+
+Second, artificial intelligence and bank robbery. The F T describes a surge in attacks where the hacker uses an A I agent. The best documented numbers come from the security firm Group I B. It counted attempts against fifty-four financial organisations since August, against just one in the first half of the year. In one case, a twenty-six-year-old is alleged to have entered up to nine South Korean banks, using a Chinese tool and Claude Code, which is made by Anthropic. That attribution comes from the security firm CrowdStrike, and police are still investigating. Why it matters: the attacker's costs have collapsed, and the bank's have not.
+
+Third, from mid-December, the tenant who pays the interest. TeraWulf has sold five and a quarter billion dollars of bonds, for a campus in Kentucky leased to Anthropic. A person close to the deal told the F T that it was the first time a customer had helped a developer in this way. The coupon is ten and a quarter per cent, and the issue price was ninety-seven and a half. TeraWulf pays about eight point six, and Anthropic pays the rest. The deal is due to close today. Why it matters: a year ago, the same developer paid seven and three-quarters. And the tenant's credit is now inside the structure twice, in the rent and in the coupon.
+
+Fourth, Carl Icahn. According to an article that relays the F T, the famous investor has lost more than eleven billion dollars since twenty nineteen on trades that failed. His listed company, Icahn Enterprises, was cut by two notches at Moody's this month. About one point four billion dollars of notes mature in May. Two groups of bondholders are getting organised, and one is asking for collateral, and for limits on payments to Mister Icahn. Why it matters: he has also pledged his shares in the company for personal loans, so his lenders and the bondholders are watching the same asset.
+
+And fifth, an interview from October that is worth reading again this week. The governor of the Bank of France, Emmanuel Moulin, told the F T that the country risked being strangled by interest rates if it did not repair its finances. He called a deficit of five per cent next year not very ambitious, but realistic. Why it matters: this week's ruling tells us whether even that target survives.
+
+Time for the cross-asset wrap. Wall Street and London have not traded since Thursday, so most levels are from Christmas Eve, plus Asia this morning.
+
+Rates. The ten-year Treasury finished the week at about five point zero three per cent, its third close in a row above five. The two-year is around four point eight five. Futures give about an eighty-five per cent chance of a Fed hike in January. So what for banks: Wednesday's minutes will tell us how many members want to go faster.
+
+Credit. The last levels we have are from Tuesday the twenty-second, from a single provider. Crossover was near two hundred and seventy basis points, and the American investment grade index near fifty-six. For perspective, Crossover ended last year at about two hundred and forty-four. So what: after a war, an inflation shock and a bear market in bank shares, European high yield is only about twenty-five basis points wider on the year.
+
+Currencies. Dollar-yen is just above one hundred and sixty-two, a five-month high. The euro is near one dollar and seven cents, and the dollar index is around one hundred and six. So what: the Bank of Japan's own document says that a weak yen is a risk.
+
+Commodities. American crude is up a little this morning, near eighty-one dollars, after new reports of tankers hit near the Strait of Hormuz. Brent ended Thursday at around ninety. Gold is falling towards three thousand six hundred, and has lost about sixteen per cent this year, which would be its worst year since twenty thirteen. So what: ask the borrowers in India.
+
+Equities. The S and P five hundred closed on Thursday at seven thousand four hundred and thirty-one, up one point eight per cent on the week. But chip stocks lost more than four per cent in the same week. This morning, the Nikkei was down about zero point four per cent at the break, just above sixty thousand. SoftBank was down almost four. The Hang Seng fell about one per cent at midday, ending a run of five gains, although H S B C was slightly higher. Korea was also down about one per cent.
+
+If we had to choose one standout move, it is dollar-yen above one hundred and sixty-two, ten days after a rate hike. And here is one interpretation, which is only our view. Look at the three Asian stories together. A Japanese bank buys growth abroad, with a currency that is weak. Chinese bondholders refuse to wait. Indian lenders ask for more gold. In the last two, somebody has decided that time is no longer free. For ten years, extending was the easy answer. In twenty twenty-seven, more people will ask to be paid.
+
+Now for some market anecdotes.
+
+One. How much is your client list worth? Last week, a seller on the dark web offered what were presented as the records of two hundred and thirty million customers of China Merchants Bank. The price for the whole file was seven hundred and eighty dollars. The bank investigated, and told the magazine Caixin that all the data is fake. Its chief information officer had a wonderful argument. Real data, he said, would never be that cheap.
+
+Two. Yaoxin Micro, again. About one hundred and forty thousand people applied for the public part of the offer. It was covered around three thousand three hundred and seventy-five times. The applications added up to more than two hundred and six billion Hong Kong dollars, or about twenty-six billion American, by our calculation, for a deal of seventy-seven million at the most.
+
+And three, for the A T one specialists. Access Bank, in Nigeria, has decided not to call its five hundred million dollar perpetual bond on the seventh of January. The coupon was nine and one eighth. It now resets to the five-year Treasury plus eight point zero seven per cent. By our arithmetic, that is close to thirteen. The bank says it wants to preserve capital. At thirteen per cent, you can believe it.
+
+And now, this day in market history. Two stories, and in both of them, a bank has to decide.
+
+On the twenty-eighth of December nineteen sixty-seven, Muriel Siebert became the first woman to own a seat on the New York Stock Exchange. It had existed for one hundred and seventy-five years. The seat cost four hundred and forty-five thousand dollars. But the exchange asked her for a letter from a bank, promising to lend her three hundred thousand. And the banks would not promise anything until the exchange agreed to admit her.
+
+It took her about two years to break that circle. The link to today: look at the data-centre projects that need a lease to obtain the loan, and the loan to obtain the lease. A circular condition is not always the sign of a bad borrower.
+
+And one more. On the twenty-eighth of December two thousand, the American retailer Montgomery Ward announced that it was closing for good, after one hundred and twenty-eight years. It had about two hundred and fifty stores. Its owner was not a retailer. It was G E Capital, a lender, which had taken control when the company came out of bankruptcy in nineteen ninety-nine. Then came a weak Christmas season, and the support stopped.
+
+The link to today is about parents. A strong shareholder is a comfort, for Yes Bank, for Vanke, or for anybody else. But support is a decision, and it is taken again every year, usually at the end of December. So when you buy a bond because of the name of the owner, ask what would make that owner stop.
+
+That's the Bank Credit Briefing for Monday, the twenty-eighth of December. As always, check your terminal for late news before you act on anything. Thank you for listening, and we will speak again tomorrow.
