@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Monday 28 December: Sumitomo Mitsui eyes Yes Bank</title>
+   <description>Sumitomo Mitsui is reported to be planning a takeover of India's Yes Bank worth more than JPY 1.3tn; the US chip export bill is set to become law without Trump's signature; China Vanke bondholders again refuse an extension on a note due today.</description>
+   <itunes:summary>Sumitomo Mitsui is reported to be planning a takeover of India's Yes Bank worth more than JPY 1.3tn; the US chip export bill is set to become law without Trump's signature; China Vanke bondholders again refuse an extension on a note due today.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-28.mp3" length="11283897" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 05:07:49 +0000</pubDate>
+   <itunes:duration>00:23:30</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Friday 25 December: Tokyo's record budget</title>
    <description>Japan approves a record JPY 151.7tn budget while capping new bonds at JPY 39.5tn; Imperial Brands' board is minded to recommend the GBP 30bn Altria-Japan Tobacco proposal, with the deadline moved to 15 January; BaFin orders V-Bank to hold extra capital over IT weaknesses.</description>
    <itunes:summary>Japan approves a record JPY 151.7tn budget while capping new bonds at JPY 39.5tn; Imperial Brands' board is minded to recommend the GBP 30bn Altria-Japan Tobacco proposal, with the deadline moved to 15 January; BaFin orders V-Bank to hold extra capital over IT weaknesses.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-09</guid>
    <pubDate>Wed, 09 Dec 2026 05:16:23 +0000</pubDate>
    <itunes:duration>00:23:21</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Tuesday 08 December: AI lending chain wobbles</title>
-   <description>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</description>
-   <itunes:summary>Banks trim AI data-centre loans as Nvidia's filing slips, Standard Chartered's online banking stays down after its cyber shutdown, and the Fed is set to hike on Wednesday.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-08.mp3" length="11443975" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-08</guid>
-   <pubDate>Tue, 08 Dec 2026 05:20:34 +0000</pubDate>
-   <itunes:duration>00:23:50</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
