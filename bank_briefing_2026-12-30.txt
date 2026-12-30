@@ -1,0 +1,165 @@
+Good morning, and welcome to the Bank Credit Briefing for Wednesday, the thirtieth of December. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning.
+
+First, Hong Kong. On Monday, banks borrowed a record amount from the central bank's emergency window, because one large bank could not make its payments on time. Standard Chartered has admitted that its technical problems delayed settlements. The regulator wants a report.
+
+Second, the last American bond auction of the year went badly. Foreign demand for seven-year Treasuries was the weakest since early twenty twenty-one, and the ten-year yield touched five point one per cent.
+
+Third, in Europe, two decisions that count. The French Constitutional Council is expected to rule on the budget today. And in Italy, the last chance to leave Intesa's offer for Monte dei Paschi has passed, and almost nobody took it.
+
+And fourth, a restructuring in Spain, where lenders are exchanging more than a billion euros of loans for shares.
+
+Later: cyber incidents at ten Indian banks, two chip companies that jumped in Hong Kong this morning, our F T review, the cross-asset wrap, some anecdotes, and the week when the world's banks agreed to wait for Korea.
+
+Let's start in Hong Kong.
+
+On Monday, Standard Chartered had a technical failure. Customers in Hong Kong, Singapore, Malaysia and Kenya had trouble with online and mobile banking. Behind the scenes, payments from the bank to other banks were running late. So at the end of the day, some institutions had not received the money that they were expecting. They still had to settle their own accounts. And they went to the discount window of the Hong Kong Monetary Authority.
+
+The amount was thirty-five point three billion Hong Kong dollars, or about four and a half billion American. According to Bloomberg, that is the highest figure since the records begin, in nineteen ninety-eight.
+
+Local reports say that it was all repaid the next day. The bank says that the delayed transactions have been completed, and that it has found no link with a cyber attack.
+
+The Monetary Authority did not name the bank in its statement on the window. It spoke of a certain bank. But in a separate statement on the outage, it said that it was highly concerned, and it asked Standard Chartered for a full investigation and a report. It pointed to several disruptions in a short time. In early December, the bank had closed its digital channels for up to forty-five hours, to add security controls. Singapore is also asking for the root cause.
+
+Now, the credit reading. Let's separate three things.
+
+First, this is not a solvency story, and it is not a funding story for Standard Chartered. The money existed. It was just in the wrong place at the end of the day.
+
+Second, look at the proportions. Before this, the cash that banks keep at the Monetary Authority, the aggregate balance, was about fifty-four billion Hong Kong dollars. One operational problem created a need equal to about two thirds of that.
+
+Third, the window did exactly what it should do, and the money came back in one day.
+
+What could it cost? The usual tool is an operational risk add-on. Singapore used it with D B S, after its outages. We have seen no sign of that here. For Standard Chartered's additional tier one bonds, we would expect noise, more than damage. But this is a bank that lives from transaction banking. Its product is the promise that the payment arrives. Two incidents in a month touch the franchise, before they touch the ratio.
+
+There is a famous precedent, and we will come back to it in the anecdotes.
+
+Second story: the American bond market.
+
+Yesterday, the Treasury sold forty-four billion dollars of seven-year notes. It was the last note auction of the year, and it was a poor one. The yield came out at four point nine eight five per cent. That was one and a half basis points more than the market expected, the largest miss for this maturity since December twenty twenty-three.
+
+The detail is more interesting. The group that includes foreign central banks took about half of the notes. That is the lowest share since February twenty twenty-one. The dealers, who must buy what the others leave, kept more than fifteen per cent. That is the highest since the end of twenty twenty-three.
+
+The ten-year yield went as high as five point one per cent, the highest in almost four weeks. It finished near five point zero six.
+
+Why should a bank investor care? There are two reasons. The first is the balance sheet of the dealers. If they start January with more bonds than they wanted, they have less room for everything else, including your corporate bonds and your bank paper. And January is a busy month for new issues.
+
+The second reason is the securities books of the banks. With the ten-year above five, the unrealised losses are growing again. They do not appear in earnings, but they appear when a bank must sell.
+
+And tonight, at seven, London time, we have the minutes of the Fed's December meeting. The vote was unanimous, to go to a range of four to four and a quarter. But the projections were divided. For next year, nine members expect two more increases, and eight expect three. The market gives about eighty-five per cent to a move in January.
+
+Third story: Paris and Siena.
+
+In Paris, the Constitutional Council is expected to publish its decisions today, on the state budget and on the social security budget. As of early this morning, we have seen nothing. The press talks about roughly three billion euros of measures at risk.
+
+Three billion is not much, compared with the three hundred and forty billion that France plans to borrow next year. So for the bonds, the amount matters less than the signal. A large cancellation would reopen the budget, with a presidential election in April. And French bank spreads will follow.
+
+In Siena, yesterday was the last day on which shareholders could withdraw an acceptance given before the new prospectus. According to the Italian financial press, only one hundred and sixteen thousand shares were taken back. That is almost nothing. In total, twenty-one point nine per cent of the capital has now been delivered to Intesa.
+
+So the revolt did not happen. But the rush did not happen either. The offer is open until the twenty-second of January, and large holders have every reason to wait. If Intesa reaches ninety per cent, the cash part goes up by thirty cents, to one euro fifty-five. The number to follow is not the daily count. It is the day when the large shareholders move.
+
+Fourth story: Spain, and a company that answers the telephone.
+
+Konecta runs call centres. It belongs to the British investor I C G. Just after Christmas, it announced that its lenders will convert all of its senior loans into shares. That is about one point one five billion euros. The founders come back, and together with the lenders they bring around one hundred and twenty million of new money.
+
+Artificial intelligence is part of the story. But the debt was also too heavy for the business.
+
+The lesson is in the ranking. The Spanish press says that the people who bring new money could own about eighty per cent of the company, and the old lenders about twenty. Konecta has not published the split. If it is right, a senior lender ends with a small minority, unless it pays again. So in any portfolio of loans to service companies, ask which borrowers sell hours of human work. And ask if the fund has cash for the second round.
+
+Who reports today? Nobody. We found no results from any bank on our watchlist. The season opens on the fourteenth of January, with JPMorgan.
+
+Now, regulators and supervisors. The next forty-eight hours are heavy.
+
+Tomorrow, in Sweden, S E B's additional requirement starts. As a reminder, it is about ten billion kronor more, because of weaknesses in its credit risk models. The bank has said that it takes about one hundred and twenty basis points out of its capital buffer.
+
+On Friday, the first of January, the final Basel rules begin in the United Kingdom. Only the internal models for market risk have been delayed, by one year. On the same day, the British surcharge on bank profits doubles, from three to six per cent, for fifteen months. The government expects about one and a half billion pounds. Also on Friday, the European output floor goes from fifty-five to sixty per cent.
+
+And from Washington, a proposal that went almost unnoticed before Christmas. The Federal Reserve wants to raise the limit for its fast approval procedure for bank acquisitions. It would go from seven and a half billion dollars to twenty-five billion, measured in risk-weighted assets. Comments are open until the twenty-second of February. For the bonds of small American regional banks, this makes the exit door a little wider.
+
+A short tour of Europe. Commerzbank is quiet, after Monday's statement against UniCredit's plan for the supervisory board. The German press still expects UniCredit to win, on the fourth of February.
+
+In America, the big banks ended slightly lower. Bank of America lost half a per cent, and JPMorgan was almost unchanged. One detail, reported by Bloomberg on Sunday: David Solomon, the head of Goldman Sachs, told a private meeting of private equity managers that they had missed good opportunities to sell companies and return money to their clients. If the funds do not sell, the loans do not get repaid. They get extended.
+
+And there is a deal from the same house. Goldman's private credit fund for wealthy investors has packaged about five hundred million dollars of its loans, and sold bonds against them. The triple-A part, two hundred and ninety million, pays one hundred and thirty basis points over the reference rate. What is unusual is that the portfolio is static. Nobody can replace the loans. For the buyer, that is an advantage. You know what you own.
+
+Now to Asia.
+
+In Mumbai, today is the day of the Yes Bank board. It will discuss raising capital, through shares or instruments linked to shares. As we record, there is no result, and the bank has not given an amount.
+
+One addition to yesterday's story, on the write-down of the additional tier one bonds. Yes Bank has not given up. In November, it asked the Supreme Court to review its own judgment. The trustee has since asked about a coupon that was due on the twenty-third of December. We found nothing that says whether it was paid.
+
+So the question for Sumitomo Mitsui is simple. Do you write a cheque before you know the size of the hole?
+
+Staying in India, the cyber wave has a number. At least ten lenders have reported an incident in two weeks. The latest is Bandhan Bank, on Monday.
+
+The government called an emergency meeting, and gave figures for the year. Regulated institutions reported three hundred and eighty-four incidents, against one hundred and eighty-one last year. The losses were multiplied by more than five, to about four point two billion rupees. That is around forty-five million dollars. The slope is the problem, not the level.
+
+And China Vanke. No terms yet for the overall plan on its thirteen bonds. But after Shenzhen, the Hong Kong shares have also touched a record low.
+
+Time for the I P O watch.
+
+First, a correction to our calendar. Yesterday we announced three new listings in Hong Kong for this morning. Only one of the three arrived. P R M Technology and the robot maker Youibot have both postponed, because of market conditions.
+
+But another company was there, and we had missed it. C V A Innovation, from Shenzhen, designs chips. It sold its shares at thirty-eight dollars and eighty-eight cents, Hong Kong, and raised about four hundred and fifty million Hong Kong dollars. It opened at eighty dollars and eighty cents. That is a gain of about one hundred and eight per cent.
+
+X T X Technology, also a chip designer, was sold at thirty-seven dollars and eighty-eight cents. It raised five hundred and twenty-two million. It opened at sixty dollars and seventy-five cents, sixty per cent higher, and went above seventy-six in early trading. We could not confirm a market value for either of them.
+
+And yesterday's pair? Yaoxin Micro, which uses the English name Alkaidsemi, closed ninety-four per cent above its price. Kunlun, the battery company, was down three and a half per cent when we spoke to you. It finished almost sixteen per cent below.
+
+Why it matters: in two days, three chip designers have jumped by sixty to one hundred per cent. A battery supplier has lost money, and two automation companies did not dare to try. This is not an open market. It is an open door for one sector.
+
+In Mumbai, two offers close today. Oswal Cables and Transline Technologies should both list on the fourth of January. In New York, there is nothing before the new year.
+
+Looking ahead. Today, Paris, Mumbai, and the Fed minutes at seven. Tomorrow, S E B in Sweden. Friday is a holiday almost everywhere, but not for the Basel rules.
+
+Then, on the fourteenth of January, JPMorgan. On the twenty-second, the end of Intesa's offer. On the twenty-seventh, the Fed, and the end of the grace period that most reports give for Vanke. And on the fourth of February, the E C B, the Bank of England, and the Commerzbank meeting.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. We found no new F T banking story from the last twenty-four hours. So here are five from the last weeks and months, that help to read today's news.
+
+First, from Christmas week, football. The F T reported that Apollo is in talks to sell about three hundred million dollars of transfer debt, and that Pimco is one of the possible buyers. When an English club buys a player, it normally pays over several years. The selling club can take those future payments to a lender, and get cash today. Why it matters: this is asset-backed finance with eleven players on the pitch. The English regulator says that this market has grown from fifty-five million pounds to almost eight hundred million, in four years. And five lenders make nearly all of it.
+
+Second, from the autumn, the winners of the bond sell-off. The F T wrote that computer-driven funds, which follow trends, were having an excellent year, because they had bet against government bonds. One strategy at Graham Capital was up more than thirty-one per cent at that time. Why it matters: put it next to yesterday's auction. When the real buyers step back, these funds have more influence on the price. And if the trend breaks, they will buy back quickly, and that can be violent too.
+
+Third, from late November, a question from the F T's Alphaville blog. Private lenders say that they earn more, because they originate the loan and keep it. Alphaville asked whether you could get the same economics with public instruments. Why it matters: look at Goldman's static deal, a few minutes ago. Private loans are going into public-style bonds, at one hundred and thirty basis points for the best part. Each time, the extra return becomes easier to measure, and to negotiate down.
+
+Fourth, attacks with artificial intelligence. A column published today relays the F T's account of the attack on Principal, the American pensions and insurance group. It closed its customer systems for about twelve days in December, in order to protect the accounts. The chief executive has said that there were signs of A I in the attack. Why it matters: Standard Chartered made a similar choice at the start of the month. The money is there, and the customer cannot reach it. No liquidity ratio measures that.
+
+And fifth, two quick ones that we have already covered, with a new angle. On the record cost of insuring the A I borrowers, one more number from the same F T report. Protection on CoreWeave is above fourteen hundred basis points, more than three times Oracle. And in the October interview with the governor of the Bank of France, there was also a reassuring sentence. Only fourteen per cent of the French debt has to be repaid in twenty twenty-seven. Why it matters: a long maturity gives you time. It does not give you a budget.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury closed near five point zero six per cent. The German ten-year rose about six basis points, to three point three two. The Italian spread finished at one hundred and seven, one point wider. British ten-year yields are above five per cent, the highest in two weeks. So what for banks: bond portfolios lose value again, just before many of them close their accounts.
+
+Credit. We have no reliable index levels for yesterday. The last ones we trust are from the twenty-third of December, with the main European investment grade index near fifty-seven, and the crossover near two hundred and seventy-seven. So what: until Christmas, credit was calm.
+
+Currencies. Dollar-yen is around one hundred and sixty-two seventy, still very close to the level that brought the joint intervention in July. Sterling was near one twenty-seven sixty. The dollar index is a little above one hundred and six. So what: Tokyo has one more thin session in which to surprise everybody.
+
+Commodities. Brent settled at eighty-nine dollars and thirty-seven cents, down about zero point nine per cent, although another tanker was attacked in the Gulf. Gold fell by more than one per cent, to around three thousand five hundred and fifty. It is on course for its worst year since twenty thirteen. So what: when cash pays more than four per cent, gold has a difficult job.
+
+Equities. The S and P five hundred lost zero point three per cent, to seven thousand three hundred and ninety-three. The Nasdaq lost zero point six, with Micron and the chip makers in front. The Stoxx six hundred gained about zero point one, to six hundred and sixty-two, not far from its record. This morning, Tokyo was little changed in early trading, Hong Kong was up almost one per cent, and Seoul was down more than one and a half. Alphabet had fallen, after Google said that a hacker had copied code from two of its A I models.
+
+The standout move is the ten-year at five point one, after that auction. And here is one interpretation, which is only our view. In Hong Kong, a payment was late, and the central bank filled the space for one night. In Washington, foreign buyers were missing, and the dealers filled the space. At Konecta, the borrower could not pay, and the lenders became the owners. Each time, somebody in the middle took what the others did not deliver. That works only if they have a spare balance sheet. At the end of December, that is an expensive thing to have.
+
+Now for some market anecdotes.
+
+One. The precedent that we promised. On the twenty-first of November, nineteen eighty-five, a software problem hit the Bank of New York. Its computers could receive government bonds, and pay for them. But they could not send them on, and collect the money. By the end of the night, the bank was short of twenty-two point six billion dollars. The New York Fed lent it all, in one night. It was the largest discount window loan in history at that time. The collateral was easy to find. The bank was sitting on the same bonds that it could not deliver.
+
+Two. How much does a record cost? The basic rate of Hong Kong's window is four and a half per cent. For one night, that makes about four point four million Hong Kong dollars. It is around five hundred and sixty thousand American. Some of it may have been charged at a higher rate.
+
+Three. The research firm BetInt looked at the bets on the American strike in Cuba, on the prediction site Polymarket. It found sixty-one new accounts that bet on the attack before it happened. Together, they had put in only about seventeen thousand dollars, for a possible gain of around one hundred and forty-three thousand. Nothing is proved, and BetInt says that there were also public reasons to make this bet. But the next insider case may not involve any shares at all.
+
+And now, this day in market history. We go to Seoul, and to New York.
+
+A week ago, we left South Korea on Christmas Eve nineteen ninety-seven. Its rating had been cut to junk, and its foreign reserves were disappearing. Here is what followed.
+
+On the twenty-ninth of December, in New York, a group of large international banks announced that they would roll over their short-term loans to Korean banks. With the time difference, the news belonged to the thirtieth of December in Seoul. According to the I M F, it covered up to fifteen billion dollars, until the end of January. But the terms were not the same for everyone. The German banks gave one month. Some British and American banks gave three. And the Japanese banks, persuaded by William Rhodes of Citicorp, first promised to wait only until Monday, the fifth of January.
+
+It was enough. In the new year, almost twenty-two billion dollars of short loans were exchanged for bonds of one, two and three years, with the guarantee of the Korean state.
+
+What made it work? The banks did not bring a single new dollar that night. They only agreed not to run at the same time. And they could do it because there were few of them, and somebody could call them all.
+
+The link to today is Vanke. It now wants all its bondholders at the same table. That is the Korean method. But two things are missing. Nobody has offered a guarantee. And with bondholders, you do not have the telephone numbers of all the creditors.
+
+And one more, for those of you who are alone in the office this morning. On the thirtieth of December, nineteen fourteen, according to market historians, the New York Stock Exchange had its quietest day of the whole twentieth century. It had only just reopened, after the outbreak of war. So if your screen is not moving today, you are in good company.
+
+That's the Bank Credit Briefing for Wednesday, the thirtieth of December. As always, check your terminal for late news before you act on anything, and especially today, for Paris and for Mumbai. Thank you for listening, and we will speak again tomorrow.
