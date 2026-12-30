@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-30.mp3",
+  "title": "Wednesday 30 December: Hong Kong's record emergency lending",
+  "desc": "Standard Chartered's outage leads to a record HK$35.3 billion of discount-window lending in Hong Kong, a weak seven-year Treasury auction pushes the ten-year yield to 5.1%, and France's Constitutional Council is due to rule on the budget.",
+  "date": "2026-12-30",
+  "pub": "Wed, 30 Dec 2026 05:08:30 +0000",
+  "bytes": 11160599,
+  "dur": 1395
+ },
+ {
   "file": "Bank_Briefing_2026-12-29.mp3",
   "title": "Tuesday 29 December: Vanke plans one bond restructuring",
   "desc": "China Vanke prepares a single plan for 13 billion yuan of domestic bonds, SMFG confirms it may buy more of Yes Bank as the bank faces the court ruling on its AT1 write-down, and Commerzbank's supervisory board opposes UniCredit's board overhaul.",
@@ -115,14 +124,5 @@
   "pub": "Fri, 11 Dec 2026 05:17:26 +0000",
   "bytes": 11585245,
   "dur": 1448
- },
- {
-  "file": "Bank_Briefing_2026-12-10.mp3",
-  "title": "Thursday 10 December: Fed hikes, capital day",
-  "desc": "The Fed hikes to 4-4.25% but long yields fall; the Fed Board meets today on final Basel III endgame and G-SIB surcharge rules; a DDoS attack knocks out NAB's online banking.",
-  "date": "2026-12-10",
-  "pub": "Thu, 10 Dec 2026 05:13:06 +0000",
-  "bytes": 11572288,
-  "dur": 1446
  }
 ]
