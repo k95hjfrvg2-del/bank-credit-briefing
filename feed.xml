@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Thursday 31 December: Sumitomo Mitsui takes Yes Bank</title>
+   <description>Sumitomo Mitsui plans to take at least 62% of Yes Bank with up to 532 billion rupees of new capital, Belgian and Dutch lenders keep online services closed amid a cyber wave, and Fed minutes point to more hikes as US regional bank shares head for their worst month since March 2023.</description>
+   <itunes:summary>Sumitomo Mitsui plans to take at least 62% of Yes Bank with up to 532 billion rupees of new capital, Belgian and Dutch lenders keep online services closed amid a cyber wave, and Fed minutes point to more hikes as US regional bank shares head for their worst month since March 2023.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-31.mp3" length="11189020" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 05:11:16 +0000</pubDate>
+   <itunes:duration>00:23:18</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Wednesday 30 December: Hong Kong's record emergency lending</title>
    <description>Standard Chartered's outage leads to a record HK$35.3 billion of discount-window lending in Hong Kong, a weak seven-year Treasury auction pushes the ten-year yield to 5.1%, and France's Constitutional Council is due to rule on the budget.</description>
    <itunes:summary>Standard Chartered's outage leads to a record HK$35.3 billion of discount-window lending in Hong Kong, a weak seven-year Treasury auction pushes the ten-year yield to 5.1%, and France's Constitutional Council is due to rule on the budget.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-14</guid>
    <pubDate>Mon, 14 Dec 2026 05:12:52 +0000</pubDate>
    <itunes:duration>00:23:21</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Friday 11 December: Wall Street rout, Fed capital relief</title>
-   <description>Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.</description>
-   <itunes:summary>Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-11.mp3" length="11585245" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-11</guid>
-   <pubDate>Fri, 11 Dec 2026 05:17:26 +0000</pubDate>
-   <itunes:duration>00:24:08</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>

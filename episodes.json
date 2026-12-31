@@ -1,5 +1,14 @@
 [
  {
+  "file": "Bank_Briefing_2026-12-31.mp3",
+  "title": "Thursday 31 December: Sumitomo Mitsui takes Yes Bank",
+  "desc": "Sumitomo Mitsui plans to take at least 62% of Yes Bank with up to 532 billion rupees of new capital, Belgian and Dutch lenders keep online services closed amid a cyber wave, and Fed minutes point to more hikes as US regional bank shares head for their worst month since March 2023.",
+  "date": "2026-12-31",
+  "pub": "Thu, 31 Dec 2026 05:11:16 +0000",
+  "bytes": 11189020,
+  "dur": 1398
+ },
+ {
   "file": "Bank_Briefing_2026-12-30.mp3",
   "title": "Wednesday 30 December: Hong Kong's record emergency lending",
   "desc": "Standard Chartered's outage leads to a record HK$35.3 billion of discount-window lending in Hong Kong, a weak seven-year Treasury auction pushes the ten-year yield to 5.1%, and France's Constitutional Council is due to rule on the budget.",
@@ -115,14 +124,5 @@
   "pub": "Mon, 14 Dec 2026 05:12:52 +0000",
   "bytes": 11215769,
   "dur": 1401
- },
- {
-  "file": "Bank_Briefing_2026-12-11.mp3",
-  "title": "Friday 11 December: Wall Street rout, Fed capital relief",
-  "desc": "Wall Street's near-3% sell-off on sticky core inflation and AI-funding fears, the Fed's 4-3 vote to finalise Basel endgame and cut G-SIB surcharges, and UniCredit closing in on Commerzbank control.",
-  "date": "2026-12-11",
-  "pub": "Fri, 11 Dec 2026 05:17:26 +0000",
-  "bytes": 11585245,
-  "dur": 1448
  }
 ]
