@@ -1,0 +1,169 @@
+Good morning, and welcome to the Bank Credit Briefing for Thursday, the thirty-first of December, the last edition of the year. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning.
+
+First, Sumitomo Mitsui is taking control of Yes Bank. The plan is out, it is bigger than the press expected, and the Japanese group has told us what it costs in capital.
+
+Second, banks are switching themselves off. In Belgium and the Netherlands, several lenders have closed their online services as a precaution. In China, the largest banks are bringing back human checks on corporate payments.
+
+Third, the Fed minutes. Most members want higher rates, and a couple of members were ready to move in bigger steps. American regional bank shares are heading for their worst month since March twenty twenty-three.
+
+And fourth, a chip maker becomes a lender, for up to fifteen point seven billion dollars.
+
+Later: the French budget, a record year for new listings, our F T review, the cross-asset wrap, and the night when the Fed prepared for a disaster that never came.
+
+Let's start in Mumbai.
+
+Yesterday, the board of Yes Bank approved a deal in three parts. All three are at the same price, twenty-two rupees and ten paise per share. That is about one point three times book value.
+
+Part one is new money. S M B C, the banking arm of Sumitomo Mitsui, will subscribe for up to five hundred and thirty-two billion rupees of new shares. That is about five point seven billion dollars, or eight hundred and seventy billion yen.
+
+Part two is a merger. S M B C puts its four Indian branches into Yes Bank, and receives shares worth about one hundred and sixty-seven billion rupees.
+
+Part three is an offer to the other shareholders, for up to twenty-six per cent of the enlarged bank.
+
+At the end, the Japanese group would go from just under twenty-five per cent to at least sixty-two, and possibly as much as seventy-four. Shareholders vote on the twenty-third of January. Then come the Indian central bank, the competition authority and the Japanese regulator. Completion is expected during twenty twenty-seven.
+
+Now, the credit reading, and we have three points.
+
+First, for Yes Bank, this is a change of scale. Its net worth was about five hundred and thirty-three billion rupees. It would more than double. For the senior and tier two debt, a controlling shareholder of this quality is a very good answer to the question of support.
+
+But look at the small print. The new money is a maximum, not a promise. If many existing shareholders accept the offer, the subscription can be reduced. According to Indian press summaries of the filing, the floor is one hundred and sixty billion rupees. The difference matters, because money paid in the offer goes to the sellers, and not into the bank.
+
+Now compare that floor with the old problem. The additional tier one bonds that the Supreme Court has restored are worth about eighty-four billion. Against the maximum injection, that is roughly a sixth. Against the minimum, it is more than half. So if you hold any part of this capital structure, the number to follow is not the sixty-two per cent. It is how many shares are tendered.
+
+Second point, for Sumitomo Mitsui. The group says that the cost is at most half a percentage point of its core equity tier one ratio. It intends to compensate by selling some of its shareholdings in Japanese companies. That is manageable.
+
+Third point, control. In India, the voting rights of one shareholder in a private bank are limited to twenty-six per cent. So S M B C may own more than sixty per cent of the capital, and vote with twenty-six. According to a summary of the agreement, real control comes from the board, where it could name the majority. It is control by contract, and contracts are tested in bad years.
+
+And the market? The shares closed yesterday a little below the offer price. This morning in Mumbai, they fell by more than nine per cent. Our reading is that some people had bought for a higher bid, and nobody likes to wait a year for a price that is already known.
+
+Second story: the banks that close the door themselves.
+
+Reuters reports that several Belgian and Dutch banks limited their online services for a second day yesterday. The names are not the giants. Degroof Petercam, the Belgian private bank, and N I B C, in the Netherlands, kept online access closed. We found no report of restrictions at I N G, A B N Amro, Rabobank or K B C.
+
+But two other names deserve attention. Ayvens, the car leasing company controlled by Société Générale, has its website back, and was still repairing its application. And B N G, the Dutch bank that finances town halls, schools and hospitals, expected its problems to continue.
+
+In Malta, Bank of Valletta, the largest in the country, has reopened part of its services after three days. Some customer data was exposed. The bank says that no passwords were taken, and that there were no unauthorised transactions.
+
+And in China, according to four people who spoke to Reuters, the biggest banks are bringing back manual checks on some corporate payments. By this account, the attackers went around the banks. They entered the accounting software of the clients, and the companies that connect those clients to their bank. Then they sent payment orders that looked perfectly normal. The police say that the hackers used artificial intelligence to find the weak points.
+
+In Paris, the prime minister spoke of a wave of attacks without precedent, in size and intensity. And he added something unusual. The French will have to accept that digital services are sometimes interrupted, on purpose, to avoid something worse.
+
+Why does it matter for credit? Because this is a new kind of event. An outage caused by an attack is a loss. An outage chosen by the bank is a decision. It protects the capital, and it damages the franchise a little. And if many banks choose it on the same day, it becomes a liquidity question, as we saw on Monday in Hong Kong.
+
+For bondholders, there are two practical questions for January. How long can this bank live with its digital channels closed? And what happens to its short-term funding if corporate clients cannot move their cash? Start with the small specialised banks, because they have fewer branches.
+
+Third story: Washington.
+
+The minutes of the December meeting came out last night. The Fed had raised its range to between four and four and a quarter per cent. A solid majority thinks that more increases will be needed in twenty twenty-seven. Most members believe that progress on inflation has stalled. And a couple of them were ready to go faster than a quarter point at a time, if inflation does not improve.
+
+The median projection for the end of next year is four point six per cent. So the base case is about two more moves. The next meeting ends on the twenty-seventh of January, and before the minutes, the market already gave about eighty-five per cent to a hike.
+
+Now look at who suffers. The main fund that follows American regional banks had lost almost twelve per cent in December by Tuesday night. With two sessions left, it was heading for its worst month since March twenty twenty-three, the month of Silicon Valley Bank.
+
+But be careful with that comparison. In March twenty twenty-three, the same fund lost almost twenty-nine per cent, and deposits were running. We see no report of that today. What we see is a flat curve, higher funding costs, and bonds that lose value again.
+
+There is one more signal. In the latest survey by the Dallas Fed, bankers expect more problem loans over the next six months. That index more than doubled, from about thirteen to twenty-eight.
+
+For regional bank bonds, we would look at three things: unrealised losses compared with core capital, the share of commercial property, and the brokered deposits.
+
+Fourth story: when your supplier is your bank.
+
+The Information reported that Oracle has arranged to borrow up to fifteen point seven billion dollars, to buy chips designed by OpenAI. The lender is not a bank. It is Broadcom, the company that makes the chips.
+
+Neither company has confirmed the link. But the filings match. Oracle describes a secured loan from a supplier, for up to fifteen point seven billion, at a fixed rate of five and a half per cent. Broadcom describes a loan to a customer, in the same amount. Neither gives the name of the other. Oracle can draw until March twenty twenty-nine, and has five years to repay each drawing. At the end of November, nothing had been used, and Oracle says that the choice is entirely its own.
+
+Here is the credit point. In November, Oracle paid close to seven and a half per cent on its bonds, according to one analysis. The supplier asks five and a half. Of course, the loan is secured on the equipment, and the bonds are not. But a discount of two points also tells you that the lender has another reason to lend. It wants to sell the product.
+
+For the unsecured bondholder, the lesson is about ranking. Each new secured loan takes the best assets first.
+
+A quick word on Paris, because we promised you the result. The Constitutional Council has approved most of the budget. It rejected the accusation that the figures were not sincere. It removed several measures, including the penalty for patients who miss a medical appointment.
+
+The government should publish the laws by today. So France starts the year with a budget. That removes the bad scenario for French bank spreads. It does not create a good one. There are three hundred and forty billion euros of bonds to sell, and a presidential election in April. We have not found a reliable price for French bonds after the decision, so we give you no reaction.
+
+Who reports today? Nobody. We found no results from any bank on our list, yesterday or today. The season starts on the fourteenth of January, with JPMorgan.
+
+Now, regulators and supervisors.
+
+In Singapore, the Monetary Authority has fined the local branch of C I M B, the Malaysian bank, two point two million Singapore dollars. That is about one point seven million American. The failures go from twenty nineteen to twenty twenty-three. The interesting detail is this one. The bank's own system had flagged large and unusual transactions as suspicious. The follow-up was not good enough. The message is that a machine that rings is useless, if nobody answers.
+
+And two reminders. Today, S E B's additional requirement takes effect in Sweden, about ten billion kronor. Tomorrow, the final Basel rules begin in the United Kingdom, and the output floor goes to sixty per cent, there and in the European Union. The ratios that you will read in the spring will not be comparable with the ones that you know.
+
+A short tour of Europe. In Siena, Intesa's offer for Monte dei Paschi reached twenty-one point nine three per cent yesterday. The offer ends on the twenty-second of January, and the large holders are still silent.
+
+Now to Asia.
+
+Tokyo and Seoul are closed today. In Hong Kong, the half-day session is already over. The Hang Seng ended the year with a loss of ten points, almost nothing, and H S B C lost about zero point seven per cent.
+
+On Standard Chartered, there is still no public explanation of the technical fault. Hong Kong and Singapore are both waiting for it.
+
+And China Vanke has still given no terms for its thirteen bonds.
+
+Time for the I P O watch.
+
+We found no new listing in Hong Kong or New York today. So first, the final scores from yesterday. C V A Innovation, the chip designer from Shenzhen, closed at eighty-one dollars and fifty cents, Hong Kong. That is almost one hundred and ten per cent above its price of thirty-eight eighty-eight. X T X Technology did even better. It was sold at thirty-seven eighty-eight, and finished at eighty-one fifteen. That is up one hundred and fourteen per cent.
+
+Those were the last two of the year. According to E Y, Hong Kong had one hundred and forty deals, and raised about fifty-six billion dollars. That puts it second in the world, behind the Nasdaq. But Reuters adds a colder number. Across Asia, about one deal in four was abandoned this year, the highest share since the financial crisis.
+
+In New York, Renaissance Capital has published its review. One hundred and twenty-five companies raised two hundred and thirty billion dollars, a record. And here is the detail that changes the picture. Three of them, Anthropic, SpaceX and the Korean memory maker S K hynix, brought in one hundred and eighty-three billion. That is about eighty per cent of the total.
+
+Why it matters for banks: a record in underwriting fees that depends on three clients is not a trend. And Renaissance expects January to be slow, if conditions stay like this.
+
+In Mumbai, two offers closed yesterday. Oswal Cables, which makes electrical cables and conductors, was covered about six times. It should list on Monday, the fourth of January, with Transline Technologies.
+
+Also in the pipeline, Syngenta is expected in Hong Kong early in the year.
+
+Looking ahead. Today, America's bond market is advised to close at two in the afternoon, New York time, while Wall Street has a normal day. Friday is a holiday almost everywhere. On Monday, the fourth, the world comes back, and the new issue market with it.
+
+Then, on the fourteenth of January, JPMorgan. On the twenty-second, the end of Intesa's offer. On the twenty-third, the shareholders of Yes Bank. On the twenty-seventh, the Fed. And on the fourth of February, Commerzbank, the E C B and the Bank of England.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first four are recent. The fifth is from October, and we say so.
+
+First, hedge funds. The F T reports that they attracted an estimated one hundred and twenty-four billion dollars of new money this year, until November. That is the most since two thousand and seven. But ninety-two per cent of it went to the largest firms, those with more than five billion under management. One reason is fatigue with private equity, which is slow to return cash. Why it matters: these firms are the big clients of the prime brokerage desks, and the big users of repo. When the money goes to a tenth of the industry, the exposure of the banks concentrates too. Ask for the top ten counterparties, not for the total.
+
+Second, London homes. On Monday, the F T published its survey of fifteen housing specialists. Everyone who gave a number for London expects prices to fall again in twenty twenty-seven. For the country, most expect a change of one per cent or less, in either direction. In London, a first-time buyer now spends more than half of take-home pay on the mortgage. Nationally, it is about a third. Why it matters: for covered bonds and mortgage-backed securities, the regional split counts more than the national average. Look for London flats bought recently, with a small deposit.
+
+Third, the theft at Google. The F T reports that the F B I is investigating how somebody copied code from two of the company's Gemini models, over Christmas. Google has confirmed the intrusion. We do not know if the most sensitive part, the weights of the model, was taken. Why it matters: for a lender, intellectual property is the hardest collateral to protect.
+
+Fourth, in one line, because we covered the main article on Tuesday. The F T's story on OpenAI also said that the company is thinking of selling its own chip to outsiders. It is the same chip that Broadcom would finance for Oracle. Why it matters: if the chip has more than one buyer, the collateral behind that loan is worth more.
+
+And fifth, from early October, a story that explains a lot about next year's costs. The F T reported that H S B C plans to cut up to seventy per cent of the financial advisers in its British wealth business, and to give more of the work to artificial intelligence. The bank did not confirm the numbers. Why it matters: bondholders like lower costs. But put it next to this week's news. China's banks are putting people back into the payment process, while others are taking them out. Efficiency and resilience are not the same budget.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury is still above five per cent. The reports of last night's close do not agree, but most are between five point zero five and five point zero nine. The two-year is near four point eight six. Italy's ten-year pays about four point three six, with the spread to Germany at one hundred and seven, unchanged. So what for banks: the year-end marks on bond portfolios will be taken close to the highest yields of the month.
+
+Credit. We have no reliable index levels for yesterday. The last ones that we trust are from the twenty-third of December, with the main European index near fifty-seven, and the crossover near two hundred and seventy-seven. So what: credit ends the year far calmer than bank shares. One of the two is wrong.
+
+Currencies. The dollar index is close to one hundred and seven, its highest since March twenty twenty-five, and up about nine per cent this year. The yen is a little stronger, around one hundred and sixty-two thirty-five. So what: a strong dollar makes life harder for every borrower who earns something else.
+
+Commodities. Brent settled at about eighty-seven dollars, down more than two and a half per cent. Gold is near three thousand five hundred and thirty, its lowest since late November. So what: cheaper oil is the best news that a central banker has had this week.
+
+Equities. The S and P five hundred lost zero point eight per cent, to seven thousand three hundred and thirty-one, its third fall in a row. The Dow lost one per cent, and closed below fifty thousand. Europe lives in another world. The Stoxx six hundred gained about zero point two per cent, to six hundred and sixty-three. It was the ninth rise in a row, and the year finishes about twelve per cent higher.
+
+The standout move is oil, down more than two and a half per cent. And here is one interpretation, which is only our view. All of today's stories are about the price of safety. Sumitomo Mitsui gives up to half a point of capital, and Yes Bank gets a parent. Broadcom gives two points of interest, and gets a customer. The Belgian banks give up two days of service, to protect their data. For years, safety was cheap, because money was cheap. In twenty twenty-seven, we think that it will appear on the invoice. The good credits will be the ones that have already paid.
+
+Now for some market anecdotes.
+
+One. The best trade in Yes Bank. In March twenty twenty, State Bank of India led the rescue, and paid ten rupees per share. Last year, it sold a large part of its stake to S M B C, at twenty-one fifty. And it still has a holding of around ten per cent. Now there is an offer at twenty-two ten. So the rescuer has more than doubled its money. The holders of the additional tier one, who were supposed to be ahead of the shareholders, received zero, and then six years of lawyers.
+
+Two. This year broke a strange record. Gold and bitcoin are both going to finish with a loss of more than ten per cent. One year-end review says that this has never happened before in the same year. Bitcoin started at around eighty-eight thousand dollars, and last night it was near forty-eight thousand. The winner was oil, up more than forty per cent, which people buy because they need to drive to work.
+
+And now, this day in market history. Two New Year's Eves, one year apart.
+
+The first is Friday, the thirty-first of December, nineteen ninety-nine. The whole financial system was waiting for midnight. The fear was that computers would read the year two thousand as nineteen hundred, and stop.
+
+The Federal Reserve had prepared like an army. It planned to add fifty billion dollars of banknotes to its reserves, in case everybody went to the cash machine. It opened a special lending facility for banks. And it sold options to the bond dealers, which gave them the right to borrow at a fixed price around the date change. At the peak, those options covered four hundred and eighty-one billion dollars.
+
+And then, nothing happened. Not one of the options was exercised. The special facility reached its peak on the thirtieth of December, with only one point two billion. And on the first of January, the regulators announced that there had been more than enough cash.
+
+Was it a waste of money? Researchers at the New York Fed later studied the options, and the idea is more interesting. Dealers who know that they can borrow do not need to hoard.
+
+The link to today is this week's news. In nineteen ninety-nine, everybody knew the date of the attack, and they had years to prepare. In twenty twenty-six, nobody knows the date. So a bank that closes its website for two days, and finds nothing, has not failed. It has bought an option that was not exercised.
+
+The second story is exactly one year earlier. The thirty-first of December, nineteen ninety-eight, was also a Thursday. That day, Europe fixed forever the value of eleven currencies against the euro. One euro became one point nine five five eight three German marks. Five decimals, and no possibility to change your mind.
+
+That day, currency risk between Paris, Frankfurt and Rome disappeared. Many investors believed that credit risk had disappeared with it. It took about ten years to discover the difference. Just before Christmas, France was paying about one hundred and forty basis points more than Germany. Italy pays about one hundred and seven. In nineteen ninety-eight, nobody in this business would have believed that sentence.
+
+That's the Bank Credit Briefing for Thursday, the thirty-first of December. As always, check your terminal for late news before you act on anything. Thank you for listening this year. We wish you a very happy new year, with tight spreads, and long maturities. We will speak again soon.
