@@ -13,6 +13,16 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Friday 01 January: Basel rules go live</title>
+   <description>The final Basel rules start in the UK as the EU output floor rises to 60 per cent; oil, copper tariffs and a 5.2 per cent ten-year Treasury end the year badly; private credit funds keep limiting withdrawals.</description>
+   <itunes:summary>The final Basel rules start in the UK as the EU output floor rises to 60 per cent; oil, copper tariffs and a 5.2 per cent ten-year Treasury end the year badly; private credit funds keep limiting withdrawals.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2027-01-01.mp3" length="11108563" type="audio/mpeg"/>
+   <guid isPermaLink="false">bank-credit-briefing-2027-01-01</guid>
+   <pubDate>Fri, 01 Jan 2027 05:08:12 +0000</pubDate>
+   <itunes:duration>00:23:08</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Thursday 31 December: Sumitomo Mitsui takes Yes Bank</title>
    <description>Sumitomo Mitsui plans to take at least 62% of Yes Bank with up to 532 billion rupees of new capital, Belgian and Dutch lenders keep online services closed amid a cyber wave, and Fed minutes point to more hikes as US regional bank shares head for their worst month since March 2023.</description>
    <itunes:summary>Sumitomo Mitsui plans to take at least 62% of Yes Bank with up to 532 billion rupees of new capital, Belgian and Dutch lenders keep online services closed amid a cyber wave, and Fed minutes point to more hikes as US regional bank shares head for their worst month since March 2023.</itunes:summary>
@@ -140,16 +150,6 @@
    <guid isPermaLink="false">bank-credit-briefing-2026-12-15</guid>
    <pubDate>Tue, 15 Dec 2026 05:15:52 +0000</pubDate>
    <itunes:duration>00:23:58</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Monday 14 December: Supervisors probe AI lending</title>
-   <description>The ECB widens its review of banks' AI and data-centre exposures as chip-backed borrowing tops 200 billion dollars; the ECB, Bank of England and Bank of Japan are all expected to hike this week; UniCredit crosses 50 per cent of Commerzbank's voting rights.</description>
-   <itunes:summary>The ECB widens its review of banks' AI and data-centre exposures as chip-backed borrowing tops 200 billion dollars; the ECB, Bank of England and Bank of Japan are all expected to hike this week; UniCredit crosses 50 per cent of Commerzbank's voting rights.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/bank-credit-briefing/episodes/Bank_Briefing_2026-12-14.mp3" length="11215769" type="audio/mpeg"/>
-   <guid isPermaLink="false">bank-credit-briefing-2026-12-14</guid>
-   <pubDate>Mon, 14 Dec 2026 05:12:52 +0000</pubDate>
-   <itunes:duration>00:23:21</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
  </channel>
