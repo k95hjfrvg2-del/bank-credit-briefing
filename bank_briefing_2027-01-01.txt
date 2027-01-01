@@ -1,0 +1,171 @@
+Good morning, and happy new year. Welcome to the Bank Credit Briefing for Friday, the first of January, twenty twenty-seven. Banks, credit and markets across Europe, America and Asia, read for the fixed income desk.
+
+Here is what matters this morning.
+
+First, the rule book changed at midnight. The final Basel rules are now in force in the United Kingdom, and the European Union has tightened its own version. We look at what it does to the ratios that you use.
+
+Second, the last session of the year was a bad one. Oil jumped on a report about Iran, copper jumped on a tariff, and the ten-year Treasury finished at about five point two per cent. That is its highest year-end level since nineteen ninety-nine.
+
+Third, the queue at the exit of the private credit funds. Another deadline passed last night.
+
+And fourth, the Dutch central bank has looked at the week's cyber incidents, and for now it sees no common cause.
+
+Later: India's stress test, British house prices, the first listings of the year in Hong Kong, our F T review, the cross-asset wrap, and the day when bail-in became a law for everybody.
+
+Let's start with Basel.
+
+Most of the world is on holiday today, but not the capital rules. In Britain, the final Basel package has started, after several delays. One part is missing. Banks that use internal models for market risk have until January twenty twenty-eight. Everything else is live.
+
+The central piece is the output floor. A bank with internal models can no longer go below sixty per cent of the standardised calculation. The floor rises each January, until seventy-two and a half per cent in twenty thirty.
+
+In the European Union, the same floor goes from fifty-five to sixty per cent today. The new market risk rules also become binding, but with a cushion. A temporary multiplier can bring the charge back close to the old level, until the end of twenty twenty-nine.
+
+So what changes for a bondholder? Let's take the clearest real case that we found: NatWest.
+
+It expects about ten billion pounds of additional risk-weighted assets. That pushes the ratio down. But at the same moment, its minimum requirement for core equity tier one goes from eleven point six to eleven point one per cent. NatWest finished September at thirteen and a half.
+
+Here is an exercise with round numbers. They are ours, and not the bank's. Imagine a bank with two hundred billion of risk-weighted assets, and a ratio of thirteen and a half. Add ten billion to the assets. The ratio falls to about twelve point nine. That is a loss of roughly sixty-five basis points. Then reduce the requirement by fifty. The distance to the trigger for coupon restrictions shrinks by only about fifteen.
+
+That is the message of the day. In the spring, some headlines will say that British banks have less capital. Very often, the capital will be the same. What moves is the ruler.
+
+So, two practical points. One: stop comparing the ratio, and compare the distance to the requirement. For additional tier one, this is the number that protects your coupon. The Bank of England expects the bank-specific part of the minimum, pillar two A, to fall by around half a percentage point across the system. So the two movements should partly cancel each other, but not by the same amount for everybody.
+
+Two: watch the targets. Lloyds has said that it will distribute capital down to thirteen per cent. Barclays plans to review its range of thirteen to fourteen this year. If requirements go down and targets follow, the benefit goes to shareholders, not to you.
+
+Two more dates from the same family. In Switzerland, a change on valuation adjustments also starts today. But the big question for U B S is still a matter for parliament: the full deduction of its foreign subsidiaries, which the bank estimates at around twenty billion dollars of additional capital.
+
+And on the eleventh of January, a European rule becomes real for banks from outside the Union. To take deposits, to lend or to give guarantees in a member state, they will generally need an authorised branch there. There are exceptions, and loans signed before the eleventh of July last year can continue. For those of us in London, this is not a detail. If you sit in a syndicate, ask which legal entity is the lender of record.
+
+Second story: how the year ended.
+
+Yesterday should have been a quiet day. The New York Times reported that President Trump is seriously considering a return to major strikes on Iran. He told Axios that no decision had been made. Brent jumped. C N B C has the front contract up seven per cent, at ninety dollars and thirty-three cents.
+
+Then, copper. The White House announced a tariff of fifteen per cent on refined copper. It starts today, and it goes to thirty per cent in twenty twenty-eight.
+
+Oil and tariffs are both inflation. So the ten-year Treasury, which had closed near five point zero six on Wednesday, finished the year at about five point two. And the S and P five hundred lost zero point nine per cent, its fourth fall in a row.
+
+Why do we care? Because banks marked their bond portfolios after a jump of about fourteen basis points, on the very last day. Take ten billion dollars of bonds, with a duration of five years. That costs about seventy million, in one session. For a large bank, it is noise. For an American regional bank, with a big book of old mortgage bonds, it is not. Even if oil falls next week, those accounts are dated the thirty-first of December.
+
+And the Fed? The market gives about eighty-five per cent to another increase on the twenty-seventh of January. Ninety-dollar oil does not make that conversation easier.
+
+Third story: the queue at the exit.
+
+The non-traded private credit funds have a simple rule. Every quarter, they typically agree to buy back about five per cent of their shares. If more people want to leave, everybody receives a part, and then asks again three months later.
+
+Look at the last quarter. At Cliffwater's flagship fund, about fifteen per cent of the shares asked to leave. At Apollo Debt Solutions, more than thirteen. At the Ares fund, almost twelve. All three paid five. For Cliffwater, it was the fourth quarter in a row with a limit.
+
+And according to press reports, the two large Blue Owl funds were closing their books last night, on New Year's Eve. We do not have those results. But we know the previous ones. The credit income fund had requests of close to seventeen per cent, and the technology fund had about thirty-nine.
+
+Now, the bank credit angle. And it goes in two directions.
+
+The good side: the limit works. The fund does not need to sell its loans in a hurry, and the banks that lend to it stay ahead of the investors. In the short term, a closed door protects the senior lender.
+
+The less good side: the queue feeds itself, because people ask for more than they need. Meanwhile, new subscriptions can dry up. Then the fund has two sources of cash: repayments from its borrowers, and its credit lines from the banks.
+
+So when the big banks report in two weeks, do not ask only for the total exposure to private credit. Ask for the undrawn commitments to these funds, and how fast they are being used.
+
+Fourth story: the cyber week, continued.
+
+The Dutch central bank gave an update yesterday. For the moment, it sees no common cause behind the series of incidents.
+
+On the ground, the picture is mixed. B N G, the bank of the Dutch municipalities, has the most serious case. After a security incident, it switched off its systems. Some towns could not pay social benefits on time, in the week between Christmas and New Year. We have not found a confirmation that everything is back. N I B C reopened its savings platform, and then closed it again for a time on Wednesday, because of continued activity. Ayvens says that it sees no sign that money or data were touched.
+
+Why does that matter? If there is one cause, for example one software supplier, then this is a systemic event, and you should worry about all the clients of that supplier. If there are several causes, it is a bad week, with a lot of precaution. The regulator is pointing to the second story. But it says, for now.
+
+Who reports today? Nobody. We found no results from any bank on our list, yesterday or today. The season starts on the fourteenth of January, with JPMorgan.
+
+Now, regulators and supervisors.
+
+The Reserve Bank of India has published its financial stability report. The good news is spectacular. Bad loans are only one point six per cent of the total, the lowest level in decades.
+
+In the worst scenario, they rise to three point eight per cent, and the total capital ratio of the forty-six banks tested would go from about seventeen and a half to thirteen. The minimum is nine. But in a severe shock, one bank would fall below its requirement. The press reports that we saw do not name it. The report also warns about cyber attacks, and about gold-backed loans at non-bank lenders, where the share of bad loans almost doubled in one quarter.
+
+Then, France. The budget is now signed, and it was published in the official journal yesterday, so it applies from today. One tracking site shows the French ten-year at four point seven five per cent on Wednesday, against three point three for Germany. That is a gap of about one hundred and forty-five basis points. If it is right, the budget has brought no visible relief. The market is already looking at the election in April.
+
+A short tour of Europe.
+
+In Frankfurt, UniCredit wants to replace nine of the ten shareholder representatives on Commerzbank's supervisory board, at a meeting on the fourth of February. The present board recommends voting against. It says that the accounts for twenty twenty-six still have to be approved, and that the mandates end anyway on the nineteenth of May. For bondholders, the difference is about three months. But they are the months when the auditors sign.
+
+In Britain, Nationwide says that house prices fell by zero point four per cent in December. Over one year, they are down zero point one. It is tiny, but it is the first annual fall since January twenty twenty-four. For covered bonds, this is not a threat. For the newest mortgages, with a small deposit, the deposit is the only cushion.
+
+Now to Asia.
+
+Tokyo, Hong Kong and mainland China are closed. So we look at what arrived just before the holiday.
+
+China's official factory index rose slightly in December, from forty-nine point four to forty-nine point five. That is the third month in a row below fifty, which means contraction. But the interesting part is inside. Large companies are growing again, at fifty point eight. Small ones are at forty-seven. New orders are still falling.
+
+For the Chinese banks, that gap is the story. Policy pushes them to lend more to small companies, which is exactly where the economy is weakest. If you follow their tier two bonds, look at the small business portfolio as well as property.
+
+In Hong Kong, a postscript to Monday's record of thirty-five billion Hong Kong dollars at the emergency window. The banks repaid everything the next day. But according to Caixin, it was Standard Chartered's second big interruption in December. The Monetary Authority has ordered an investigation.
+
+And in Mumbai, Yes Bank shares fell yesterday to a low of around twenty rupees twenty. Sumitomo Mitsui's offer is at twenty-two ten. So at that price, the market wanted about eight and a half per cent to wait for the regulators. If the price stays below the offer, more holders will tender, and less new money may go into the bank. The share price is now part of the credit analysis.
+
+Time for the I P O watch.
+
+Nothing was listed in New York or Hong Kong, yesterday or today. But Hong Kong already has its first two names for twenty twenty-seven.
+
+Glorysoft, from Shanghai, should start trading on Monday, the eleventh of January. The next day, it is the turn of Haote Energy Saving, from Guangzhou. Together, they want to raise up to about eight hundred and thirty million Hong Kong dollars.
+
+Haote is the interesting one for us. It designs and installs cooling and power systems for data centres. Its clients are telecom operators and the owners of the buildings. The price range is from twenty dollars twenty-four to twenty-five forty-six, Hong Kong, for about twelve point four million shares. So at the top, it raises around three hundred and fifteen million, or about forty million American.
+
+By yesterday afternoon, the public part was already covered about thirty-seven times. But in the first half of twenty twenty-six, the sales of Haote fell by thirty-one per cent, and the profit by twenty-five.
+
+Why it matters: data centres are the most popular theme in the world, and here is a supplier whose business is shrinking. Your lending book may contain a few of these.
+
+In Mumbai, three companies should start trading on Monday. Oswal Cables raised about four point three five billion rupees. Transline Technologies sold about four point three billion, and all of it goes to the selling shareholders. Shriram Food Industry is the small one, at one and a half billion. The last two were both covered about twelve times. We have no reliable market values before the listing, so we give you none.
+
+In America, the calendar is empty for the moment. The two biggest names on file are a gold business carved out of Barrick, which could raise around six billion dollars, and S B Energy, which could raise about five. Renaissance Capital thinks that March is the realistic date for a broad reopening. For the investment banks, that means a thin first quarter in equity fees.
+
+Looking ahead. On Monday, the fourth of January, the markets come back, and the primary market with them. On Friday, the eighth, the American jobs report. On the eleventh, the new European rule on foreign branches. On the fourteenth, JPMorgan. On the twenty-second, the end of Intesa's offer for Monte dei Paschi. On the twenty-third, the shareholders of Yes Bank vote. On the twenty-seventh, the Fed decides, and on the same day, the grace period on one of China Vanke's notes runs out. Then comes the fourth of February, with Commerzbank's meeting, the E C B and the Bank of England. And Commerzbank publishes its results one week later, on the eleventh.
+
+Now, our F T review: what the Financial Times has been running that matters for bank credit. The usual note. Our research tools cannot open the F T's website, so this is F T reporting as relayed by other outlets. The first three are from the last forty-eight hours or so. The fourth is older, and we say so.
+
+First, offshore wind. The F T reported yesterday that several large European projects could be cancelled or delayed, if the developers do not get better terms. The wind venture of B P and the Japanese group Jera is considering giving back its German licences. The industry association estimates that thirty-two gigawatts are at risk, out of fifty-nine awarded since twenty nineteen.
+
+Why it matters: the projects at risk are mostly not built, so the direct loss for lenders should be limited. The real effect is on growth. If half of the pipeline disappears, so do the loans, the fees and the green bond assets that were planned with it.
+
+Second, the F T's twenty predictions for twenty twenty-seven, published today. We keep three. The Strait of Hormuz stays at least partly blocked. The yen gets stronger. And the big central banks may start to cut rates late in the year, if there is no new shock. Last year, the paper had fourteen correct answers out of twenty.
+
+Why it matters: the first prediction and the third are in conflict. If Hormuz stays blocked, oil stays expensive, and a cut becomes difficult. And the stronger yen is the one to respect. Many positions around the world are financed in yen, and they do not close politely.
+
+Third, George Soros. On Wednesday, the F T reported that he is reorganising his family office, which manages about twenty-eight billion dollars. From March, it will sit under the Open Society Foundations, with his son Alex in charge of the oversight. And an old name returns: Quantum.
+
+Why it matters: for a prime broker, a family office and a foundation are not the same client. Check who signs, and who guarantees, in every old trading agreement.
+
+And fourth, from the twentieth of December, a story that completes our Broadcom subject of yesterday. According to an article that relays the F T, some lenders want the debt that finances OpenAI's chips to be repaid in three years, and not in five. Broadcom has agreed to support most of that financing.
+
+Why it matters: this is a discussion about the life of the collateral. A lender who asks for three years expects the chip to be worth little in year four. The supplier's loan to Oracle gives five. So the longest risk is taken by the one who sells the chip. In the next data-centre deal, put two lines side by side: the repayment profile, and the economic life of the machine.
+
+Time for the cross-asset wrap.
+
+Rates. The ten-year Treasury finished at about five point two per cent, up around fourteen basis points on the day. The two-year is a little below five. In Europe, the last figures that we have are from Wednesday. The German ten-year is near three point three, Italy is at four point three six, and the spread between the two is at one hundred and seven. So what for banks: the American long end is again the source of the problem, and Europe imports it on Monday morning.
+
+Credit. We have no reliable index levels for the last two sessions. On the twenty-third of December, the main European index was near fifty-seven, and the crossover near two hundred and seventy-seven. So what: these levels were set before the oil jump. Do not treat them as a price.
+
+Currencies. The dollar index ended at about one hundred and seven, up more than nine per cent, its best year since twenty fifteen. The euro is around one dollar six, after losing almost ten per cent in the year. The yen is between one hundred and sixty-two and one hundred and sixty-three. So what: for European banks with American business, the dollar inflates the revenues, and also the risk-weighted assets.
+
+Commodities. Brent is around ninety dollars. One warning: yesterday we gave you eighty-seven, and the sources do not all use the same contract, so look at the direction more than the exact jump. Over the year, it gained more than forty-five per cent. Gold is close to three thousand five hundred and fifty. So what: energy lenders sleep better, and central bankers do not.
+
+Equities. The S and P five hundred closed at seven thousand two hundred and sixty-six. It gained about six per cent in the year, the weakest since twenty twenty-two. In Europe, the Stoxx six hundred was almost unchanged yesterday, and gained about twelve per cent in the year. Energy was the best sector, with forty-one per cent. The banks were not. In mid-December, they were on course to do worse than the general index, for the first time since twenty twenty. We have not found the final number.
+
+The standout move is oil, up around seven per cent in one session. And here is one interpretation, which is only our view. At midnight, the regulators changed the ruler. A few hours earlier, the market had changed the price. In twenty twenty-seven, we think that the ratios will look very precise, and that the risk will come from the things they do not measure: the time it takes to leave a fund, the time it takes to restart a system, and the distance between a tanker and a port.
+
+Now for some market anecdotes.
+
+One. The same metal, at two prices. After the tariff, copper in New York was up by more than eighteen per cent at one moment. It finished about eleven per cent higher. In London, the same copper gained less than three. The only difference was the side of the ocean. Somebody with a full warehouse in America had a very good New Year's Eve.
+
+Two. One text message. In mid-December, attackers moved about nine hundred and twenty-five million rupees out of Bank of Maharashtra. How was it discovered? According to the Indian press, one corporate customer had text alerts on its account, and saw a payment of four hundred and fifty thousand rupees that it did not recognise. The cheapest security system in the building was a client who reads the messages.
+
+And now, this day in market history. One date, and one rule.
+
+On the first of January, twenty sixteen, the bail-in tool of the European resolution directive became applicable across the Union. From that day, before a bank could receive public money in a resolution, its shareholders and its creditors had to absorb losses first. In theory, the taxpayer was no longer the first in line.
+
+But the best part of the story took place three days before. On the twenty-ninth of December, twenty fifteen, the Bank of Portugal needed to fill a hole in Novo Banco, the good bank that was created from the ruins of Banco Espírito Santo. The stress test had found a shortfall of one point four billion euros.
+
+Novo Banco had fifty-two series of senior bonds. The central bank chose five of them. It sent those five back to the old bad bank, where they were worth very little. They represented about two billion euros. The other forty-seven stayed in the good bank, and were safe.
+
+They were all senior, with the same rank on paper. And the holders of five series discovered, between Christmas and New Year, that equal was a word with exceptions. Many observers believed that the authorities wanted to finish before the new rules.
+
+The lesson for today? Rules give a structure, and they are useful. But the legal rank of a bond is only half of the answer. The other half is who decides, on which day, and under how much pressure.
+
+That's the Bank Credit Briefing for Friday, the first of January. As always, check your terminal for late news before you act on anything. Have a good holiday and a good weekend. Happy new year, and we will speak again soon.
